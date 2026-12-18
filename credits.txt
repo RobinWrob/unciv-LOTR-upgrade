@@ -1,3 +1,19 @@
+# Middle-earth Legendarium Overhaul — Credits & Attributions
+
+## Prior LOTR Unciv Works
+- Original LOTR Unciv Mod by Ravignir
+- LOTR-reworked fork by RealBamboolord (https://github.com/RealBamboolord/LOTR-reworked) — foundational Middle-earth maps, Mordor Plains/Mount Doom/Lonely Mountain terrain concepts, and reusable legacy unit/building icons.
+
+## Unciv Modding Inspirations
+- Fantasia (Fantasia-master) — inspiration for Hero summoning portals/events, custom Wonders, and FantasyHex tileset ruleVariants.
+- The Great Unciv Rework (The-Great-Unciv-Rework-main) — inspiration for Settler founding-distance restrictions and overseas puppet colonies.
+- RekMOD (RekMOD-master) & Leader Mission 2: Rising Power — inspiration for AI balance and faction design patterns.
+- Unciv (https://github.com/yairm210/Unciv) & Civ V - Gods & Kings base ruleset schemas.
+
+## Lore Sources
+- Inspired by J.R.R. Tolkien's The Hobbit, The Lord of the Rings, The Silmarillion, and The Rings of Power.
+
+## Noun Project Icons (CC BY 3.0)
 Eagle by m. turan ercan from <a href="https://thenounproject.com/browse/icons/term/eagle/" target="_blank" title="Eagle Icons">Noun Project</a> (CC BY 3.0)
 Axe by Nicky Spencer from <a href="https://thenounproject.com/browse/icons/term/axe/" target="_blank" title="Axe Icons">Noun Project</a> (CC BY 3.0)
 Bear by Chaiconator from <a href="https://thenounproject.com/browse/icons/term/bear/" target="_blank" title="Bear Icons">Noun Project</a> (CC BY 3.0)
