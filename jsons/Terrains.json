@@ -8,7 +8,9 @@
       33,
       66,
       108
-    ]
+    ],
+    "uniques": [],
+    "movementCost": 1
   },
   {
     "name": "Coast",
@@ -21,8 +23,12 @@
       165
     ],
     "uniques": [
-      "Considered [Desirable] when determining start locations"
-    ]
+      "[+2] to Fertility for Map Generation",
+      "Considered [Desirable] when determining start locations <on water maps>",
+      "Every [60] tiles with this terrain will receive a major deposit of a strategic resource.",
+      "Coastal Water"
+    ],
+    "movementCost": 1
   },
   {
     "name": "Grassland",
@@ -32,7 +38,28 @@
       95,
       163,
       72
-    ]
+    ],
+    "uniques": [
+      "Occurs at temperature between [-0.4] and [0.1] and humidity between [0.2] and [0.4]",
+      "Occurs at temperature between [0.1] and [0.2] and humidity between [0.3] and [0.4]",
+      "Occurs at temperature between [-0.5] and [0.5] and humidity between [0.6] and [0.8]",
+      "Occurs at temperature between [-0.5] and [1] and humidity between [0.9] and [1]",
+      "Occurs at temperature between [0.9] and [1] and humidity between [0.2] and [1]",
+      "Occurs at temperature between [0.8] and [0.9] and humidity between [0.6] and [1]",
+      "Occurs at temperature between [0.7] and [0.8] and humidity between [0.7] and [1]",
+      "Occurs at temperature between [0.6] and [0.8] and humidity between [0.4] and [0.6]",
+      "[+3] to Fertility for Map Generation",
+      "A Region is formed with at least [30]% [Grassland] tiles, with priority [7]",
+      "A Region can not contain more [Plains] tiles than [Grassland] tiles",
+      "Considered [Desirable] when determining start locations",
+      "Considered [Food] when determining start locations <in [Jungle] Regions>",
+      "Considered [Food] when determining start locations <in [Forest] Regions>",
+      "Considered [Food] when determining start locations <in [Hill] Regions>",
+      "Considered [Food] when determining start locations <in [Grassland] Regions>",
+      "Considered [Food] when determining start locations <in [Hybrid] Regions>",
+      "Every [33] tiles with this terrain will receive a major deposit of a strategic resource."
+    ],
+    "movementCost": 1
   },
   {
     "name": "Plains",
@@ -43,7 +70,30 @@
       168,
       170,
       92
-    ]
+    ],
+    "uniques": [
+      "Occurs at temperature between [-0.4] and [-0.1] and humidity between [0] and [0.2]",
+      "Occurs at temperature between [-0.4] and [0.4] and humidity between [0.4] and [0.6]",
+      "Occurs at temperature between [0.4] and [0.5] and humidity between [0.5] and [0.6]",
+      "Occurs at temperature between [-0.6] and [0.7] and humidity between [0.8] and [0.9]",
+      "Occurs at temperature between [-0.6] and [-0.5] and humidity between [0.9] and [1]",
+      "Occurs at temperature between [0.9] and [1] and humidity between [0] and [0.2]",
+      "Occurs at temperature between [0.8] and [0.9] and humidity between [0.2] and [0.6]",
+      "Occurs at temperature between [0.7] and [0.8] and humidity between [0.3] and [0.4]",
+      "Occurs at temperature between [0.6] and [0.8] and humidity between [0.6] and [0.7]",
+      "Occurs at temperature between [0.5] and [0.7] and humidity between [0.7] and [0.8]",
+      "[+4] to Fertility for Map Generation",
+      "A Region is formed with at least [30]% [Plains] tiles, with priority [6]",
+      "A Region can not contain more [Grassland] tiles than [Plains] tiles",
+      "Considered [Desirable] when determining start locations",
+      "Considered [Food] when determining start locations <in [Tundra] Regions>",
+      "Considered [Food] when determining start locations <in [Desert] Regions>",
+      "Considered [Food] when determining start locations <in [Hill] Regions>",
+      "Considered [Food] when determining start locations <in [Plains] Regions>",
+      "Considered [Food] when determining start locations <in [Hybrid] Regions>",
+      "Every [33] tiles with this terrain will receive a major deposit of a strategic resource."
+    ],
+    "movementCost": 1
   },
   {
     "name": "Mordor Plains",
@@ -53,6 +103,13 @@
       74,
       62,
       58
+    ],
+    "uniques": [
+      "Occurs at temperature between [0.75] and [1] and humidity between [0] and [0.25]",
+      "Occurs at temperature between [0.8] and [0.95] and humidity between [0.25] and [0.4]",
+      "[+2] to Fertility for Map Generation",
+      "A Region is formed with at least [25]% [Mordor Plains] tiles, with priority [4]",
+      "Every [18] tiles with this terrain will receive a major deposit of a strategic resource."
     ]
   },
   {
@@ -63,7 +120,21 @@
       150,
       165,
       160
-    ]
+    ],
+    "uniques": [
+      "Occurs at temperature between [-0.9] and [-0.6] and humidity between [0.8] and [1]",
+      "Occurs at temperature between [-0.8] and [-0.5] and humidity between [0.6] and [0.8]",
+      "Occurs at temperature between [-0.7] and [-0.4] and humidity between [0.4] and [0.6]",
+      "Occurs at temperature between [-0.6] and [-0.4] and humidity between [0.2] and [0.4]",
+      "Occurs at temperature between [-0.5] and [-0.4] and humidity between [0] and [0.2]",
+      "[+2] to Fertility for Map Generation",
+      "A Region is formed with at least [30]% [Tundra] tiles and [Snow] tiles, with priority [1]",
+      "Considered [Food] when determining start locations <in [Tundra] Regions>",
+      "Considered [Desirable] when determining start locations <in [Tundra] Regions>",
+      "Becomes [Plains] when adjacent to [River]",
+      "Every [16] tiles with this terrain will receive a major deposit of a strategic resource."
+    ],
+    "movementCost": 1
   },
   {
     "name": "Desert",
@@ -72,7 +143,20 @@
       224,
       206,
       148
-    ]
+    ],
+    "uniques": [
+      "Occurs at temperature between [-0.1] and [0.9] and humidity between [0] and [0.2]",
+      "Occurs at temperature between [0.1] and [0.8] and humidity between [0.2] and [0.3]",
+      "Occurs at temperature between [0.2] and [0.7] and humidity between [0.3] and [0.4]",
+      "Occurs at temperature between [0.4] and [0.6] and humidity between [0.4] and [0.5]",
+      "Occurs at temperature between [0.5] and [0.6] and humidity between [0.5] and [0.7]",
+      "[+1] to Fertility for Map Generation",
+      "A Region is formed with at least [25]% [Desert] tiles, with priority [4]",
+      "Becomes [Flood plains] when adjacent to [River]",
+      "Considered [Undesirable] when determining start locations <in all except [Desert] Regions>",
+      "Every [13] tiles with this terrain will receive a major deposit of a strategic resource."
+    ],
+    "movementCost": 1
   },
   {
     "name": "Lakes",
@@ -85,7 +169,9 @@
       185
     ],
     "uniques": [
-      "Fresh water"
+      "Fresh water",
+      "Considered [Food] when determining start locations",
+      "Considered [Desirable] when determining start locations"
     ]
   },
   {
@@ -99,7 +185,10 @@
     ],
     "uniques": [
       "Rough terrain",
-      "Has an elevation of [2] for visibility calculations"
+      "Has an elevation of [2] for visibility calculations",
+      "Occurs in chains at high elevations",
+      "Always Fertility [-2] for Map Generation",
+      "Considered [Undesirable] when determining start locations"
     ],
     "movementCost": 2,
     "defenceBonus": 0.25
@@ -111,7 +200,20 @@
       235,
       242,
       245
-    ]
+    ],
+    "uniques": [
+      "Occurs at temperature between [-1] and [-0.9] and humidity between [0] and [1]",
+      "Occurs at temperature between [-0.9] and [-0.8] and humidity between [0] and [0.8]",
+      "Occurs at temperature between [-0.8] and [-0.7] and humidity between [0] and [0.6]",
+      "Occurs at temperature between [-0.7] and [-0.6] and humidity between [0] and [0.4]",
+      "Occurs at temperature between [-0.6] and [-0.5] and humidity between [0] and [0.2]",
+      "Always Fertility [-1] for Map Generation",
+      "Considered [Undesirable] when determining start locations",
+      "Becomes [Tundra] when adjacent to [River]",
+      "Every [17] tiles with this terrain will receive a major deposit of a strategic resource.",
+      "Never receives any resources <in [Hill] tiles>"
+    ],
+    "movementCost": 1
   },
   {
     "name": "Hill",
@@ -135,7 +237,16 @@
     ],
     "uniques": [
       "Rough terrain",
-      "Has an elevation of [1] for visibility calculations"
+      "[+5] Strength for cities built on this terrain",
+      "Has an elevation of [1] for visibility calculations",
+      "Occurs in groups around high elevations",
+      "[+1] to Fertility for Map Generation",
+      "A Region is formed with at least [40]% [Hill] tiles, with priority [5]",
+      "Base Terrain on this tile is not counted for Region determination",
+      "Starts in regions of this type receive an extra [Sheep]",
+      "Considered [Desirable] when determining start locations",
+      "Considered [Production] when determining start locations",
+      "Every [22] tiles with this terrain will receive a major deposit of a strategic resource."
     ]
   },
   {
@@ -159,8 +270,20 @@
     ],
     "uniques": [
       "Rough terrain",
-      "Provides a one-time bonus of [+20 Production] to the closest city when cut down"
-    ]
+      "Vegetation",
+      "Provides a one-time bonus of [+20 Production] to the closest city when cut down",
+      "Blocks line-of-sight from tiles at same elevation",
+      "[25]% Chance to be destroyed by nukes",
+      "A Region is formed with at least [30]% [Forest] tiles, with priority [3]",
+      "A Region is formed with at least [35]% [Forest] tiles and [Jungle] tiles, with priority [3]",
+      "A Region can not contain more [Jungle] tiles than [Forest] tiles",
+      "Considered [Desirable] when determining start locations",
+      "Considered [Production] when determining start locations",
+      "Considered [Food] when determining start locations <in [Forest] Regions>",
+      "Considered [Food] when determining start locations <in [Tundra] Regions>",
+      "Every [39] tiles with this terrain will receive a major deposit of a strategic resource."
+    ],
+    "unbuildable": true
   },
   {
     "name": "Jungle",
@@ -179,14 +302,25 @@
       42
     ],
     "uniques": [
-      "Rough terrain"
-    ]
+      "Rough terrain",
+      "Vegetation",
+      "Blocks line-of-sight from tiles at same elevation",
+      "[25]% Chance to be destroyed by nukes",
+      "[-1] to Fertility for Map Generation",
+      "A Region is formed with at least [30]% [Jungle] tiles, with priority [2]",
+      "A Region is formed with at least [35]% [Jungle] tiles and [Forest] tiles, with priority [2]",
+      "A Region can not contain more [Forest] tiles than [Jungle] tiles",
+      "Considered [Food] when determining start locations <in all except [Grassland] Regions>",
+      "Considered [Desirable] when determining start locations <in all except [Grassland] Regions>",
+      "Every [33] tiles with this terrain will receive a major deposit of a strategic resource."
+    ],
+    "unbuildable": true
   },
   {
     "name": "Marsh",
     "type": "TerrainFeature",
     "food": -1,
-    "movementCost": 2,
+    "movementCost": 3,
     "defenceBonus": -0.15,
     "occursOn": [
       "Grassland"
@@ -195,7 +329,14 @@
       86,
       112,
       82
-    ]
+    ],
+    "uniques": [
+      "Rare feature",
+      "Vegetation",
+      "[-2] to Fertility for Map Generation",
+      "Every [9] tiles with this terrain will receive a major deposit of a strategic resource."
+    ],
+    "unbuildable": true
   },
   {
     "name": "Oasis",
@@ -212,8 +353,15 @@
     ],
     "uniques": [
       "Fresh water",
-      "Rare feature"
-    ]
+      "Rare feature",
+      "Only [All Road] improvements may be built on this tile",
+      "Always Fertility [4] for Map Generation",
+      "Considered [Food] when determining start locations",
+      "Considered [Desirable] when determining start locations"
+    ],
+    "movementCost": 1,
+    "defenceBonus": -0.1,
+    "unbuildable": true
   },
   {
     "name": "Flood plains",
@@ -226,7 +374,14 @@
       154,
       178,
       98
-    ]
+    ],
+    "uniques": [
+      "Always Fertility [5] for Map Generation",
+      "Considered [Food] when determining start locations",
+      "Considered [Desirable] when determining start locations"
+    ],
+    "movementCost": 1,
+    "defenceBonus": -0.1
   },
   {
     "name": "Ice",
@@ -240,6 +395,11 @@
       215,
       232,
       240
+    ],
+    "uniques": [
+      "Occurs at temperature between [-1] and [-0.8] and humidity between [0] and [1]",
+      "[-1] to Fertility for Map Generation",
+      "Considered [Undesirable] when determining start locations"
     ]
   },
   {
@@ -254,7 +414,11 @@
       95,
       168,
       152
-    ]
+    ],
+    "uniques": [
+      "Rare feature"
+    ],
+    "movementCost": 1
   },
   {
     "name": "Mount Doom",
