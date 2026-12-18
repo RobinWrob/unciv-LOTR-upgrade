@@ -15,14 +15,14 @@
   {
     "name": "Barbarians",
     "outerColor": [
-      130,
-      20,
-      20
+      175,
+      82,
+      82
     ],
     "innerColor": [
-      20,
-      20,
-      20
+      18,
+      18,
+      18
     ]
   },
   {
@@ -58,8 +58,8 @@
     "uniqueName": "Bulwark of the West",
     "uniqueText": "+20% City Strength from defensive buildings, +25% Combat Strength when defending in Friendly Land, and units adjacent to Gondorian cities heal +5 HP per turn.",
     "uniques": [
-      "Free Peoples <hidden from users>",
-      "Men <hidden from users>",
+      "Gain a free [Banner of the Free Peoples] [in all cities] <hidden from users>",
+      "Gain a free [Kindred of Men] [in all cities] <hidden from users>",
       "[+20]% City Strength from defensive buildings",
       "[+25]% Strength <when defending> <when fighting in [Friendly Land] tiles>",
       "[Military] Units adjacent to this city heal [5] HP per turn when healing"
@@ -120,8 +120,8 @@
     "uniqueName": "Light of the Golden Wood",
     "uniqueText": "+1 Culture from Forest tiles, +20% Ranged Combat Strength in Forests, and +25% Great Person generation in all cities.",
     "uniques": [
-      "Free Peoples <hidden from users>",
-      "Elves <hidden from users>",
+      "Gain a free [Banner of the Free Peoples] [in all cities] <hidden from users>",
+      "Gain a free [Kindred of Elves] [in all cities] <hidden from users>",
       "[+1 Culture] from [Forest] tiles [in all cities]",
       "[+20]% Strength <for [Ranged] units> <when fighting in [Forest] tiles>",
       "[+25]% Great Person generation [in all cities]"
@@ -182,14 +182,14 @@
     "uniqueName": "Lords of Mithril",
     "uniqueText": "+1 Production from Hills, double Mithril quantity, and +20% Production when constructing Wonders in all cities.",
     "uniques": [
-      "Free Peoples <hidden from users>",
-      "Dwarves <hidden from users>",
+      "Gain a free [Banner of the Free Peoples] [in all cities] <hidden from users>",
+      "Gain a free [Kindred of Dwarves] [in all cities] <hidden from users>",
       "[+1 Production] from [Hill] tiles [in all cities]",
       "[+100]% [Mithril] resource production",
       "[+20]% Production when constructing [All] wonders [in all cities]"
     ],
     "cities": [
-      "Khazad-dum",
+      "Halls of Khazad-dum",
       "Dwarrowdelf",
       "Azanulbizar",
       "Hollin Gate",
@@ -244,11 +244,10 @@
     "uniqueName": "Ashlands of the Dark Lord",
     "uniqueText": "+1 Food and +1 Production from Mordor Plains, +25% Production when constructing Melee units, and -25% Unhappiness from number of Cities.",
     "uniques": [
-      "Shadow <hidden from users>",
-      "Orcs & Beasts <hidden from users>",
+      "Gain a free [Banner of the Shadow] [in all cities] <hidden from users>",
       "[+1 Food, +1 Production] from [Mordor Plains] tiles [in all cities]",
       "[+25]% Production when constructing [Melee] units [in all cities]",
-      "[-25]% Unhappiness from [Cities] [in all cities]"
+      "[-25]% unhappiness from the number of cities"
     ],
     "cities": [
       "Barad-dur",
@@ -306,8 +305,8 @@
     "uniqueName": "Lords of the Great Sea",
     "uniqueText": "+1 Movement and +1 Sight for all Naval units, and +25% Production when constructing Naval units in all cities.",
     "uniques": [
-      "Free Peoples <hidden from users>",
-      "Men <hidden from users>",
+      "Gain a free [Banner of the Free Peoples] [in all cities] <hidden from users>",
+      "Gain a free [Kindred of Men] [in all cities] <hidden from users>",
       "[+1] Movement <for [Water] units>",
       "[+1] Sight <for [Water] units>",
       "[+25]% Production when constructing [Water] units [in all cities]"
@@ -321,7 +320,7 @@
       "Hyarastorni",
       "Almaida",
       "Vinyalonde",
-      "Lond Daer",
+      "Haven of Lond Daer",
       "Umbar Haven",
       "Meneltarma",
       "Mittalmar",
@@ -369,8 +368,8 @@
     "uniqueName": "Watch of the Dunedain",
     "uniqueText": "-25% Culture cost of border growth, +1 Sight for all Land units, and +15% Combat Strength for Land units in Rough terrain.",
     "uniques": [
-      "Free Peoples <hidden from users>",
-      "Men <hidden from users>",
+      "Gain a free [Banner of the Free Peoples] [in all cities] <hidden from users>",
+      "Gain a free [Kindred of Men] [in all cities] <hidden from users>",
       "[-25]% Culture cost of natural border growth [in all cities]",
       "[+1] Sight <for [Land] units>",
       "[+15]% Strength <for [Land] units> <when fighting in [Rough terrain] tiles>"
@@ -431,8 +430,8 @@
     "uniqueName": "Muster the Rohirrim",
     "uniqueText": "+1 Movement for Mounted units, double Horses quantity, and +1 Food and +1 Production from Pastures.",
     "uniques": [
-      "Free Peoples <hidden from users>",
-      "Men <hidden from users>",
+      "Gain a free [Banner of the Free Peoples] [in all cities] <hidden from users>",
+      "Gain a free [Kindred of Men] [in all cities] <hidden from users>",
       "[+1] Movement <for [Mounted] units>",
       "[+100]% [Horses] resource production",
       "[+1 Food, +1 Production] from [Pasture] tiles [in all cities]"
@@ -494,8 +493,8 @@
     "uniqueName": "Merchants of the Long Lake",
     "uniqueText": "+1 Gold from Water tiles in all cities, +25% Gold in Capital, and +1 Happiness from each type of Luxury resource.",
     "uniques": [
-      "Free Peoples <hidden from users>",
-      "Men <hidden from users>",
+      "Gain a free [Banner of the Free Peoples] [in all cities] <hidden from users>",
+      "Gain a free [Kindred of Men] [in all cities] <hidden from users>",
       "[+1 Gold] from [Water] tiles [in all cities]",
       "[+25]% [Gold] [in capital]",
       "[1] Happiness from each type of luxury resource"
@@ -556,14 +555,14 @@
     "uniqueName": "Wardens of the Carrock",
     "uniqueText": "+20% Combat Strength for Land units in Forests, +1 Food and +1 Production from Camps, and +15% Combat Strength when defending in Friendly Land.",
     "uniques": [
-      "Free Peoples <hidden from users>",
-      "Men <hidden from users>",
+      "Gain a free [Banner of the Free Peoples] [in all cities] <hidden from users>",
+      "Gain a free [Kindred of Men] [in all cities] <hidden from users>",
       "[+20]% Strength <for [Land] units> <when fighting in [Forest] tiles>",
       "[+1 Food, +1 Production] from [Camp] tiles [in all cities]",
       "[+15]% Strength <when defending> <when fighting in [Friendly Land] tiles>"
     ],
     "cities": [
-      "Beorn's Hall",
+      "Great House of Beorn",
       "The Carrock",
       "Old Ford",
       "High Pass Gate",
@@ -618,8 +617,8 @@
     "uniqueName": "Bounty of the Four Farthings",
     "uniqueText": "+15% Growth in all cities, +1 Food and +1 Gold from Farms, and +20% Combat Strength when defending in Friendly Land.",
     "uniques": [
-      "Free Peoples <hidden from users>",
-      "Hobbits <hidden from users>",
+      "Gain a free [Banner of the Free Peoples] [in all cities] <hidden from users>",
+      "Gain a free [Kindred of Hobbits] [in all cities] <hidden from users>",
       "[+15]% growth [in all cities]",
       "[+1 Food, +1 Gold] from [Farm] tiles [in all cities]",
       "[+20]% Strength <when defending> <when fighting in [Friendly Land] tiles>"
@@ -681,14 +680,14 @@
     "uniqueName": "Craft of the Hidden City",
     "uniqueText": "+10% Science in all cities, +25% Great Person generation, and +20% City Strength from defensive buildings.",
     "uniques": [
-      "Free Peoples <hidden from users>",
-      "Elves <hidden from users>",
+      "Gain a free [Banner of the Free Peoples] [in all cities] <hidden from users>",
+      "Gain a free [Kindred of Elves] [in all cities] <hidden from users>",
       "[+10]% [Science] [in all cities]",
       "[+25]% Great Person generation [in all cities]",
       "[+20]% City Strength from defensive buildings"
     ],
     "cities": [
-      "Gondolin",
+      "Caras Gondolin",
       "Tumladen",
       "Vinyamar",
       "Echoriath",
@@ -731,20 +730,20 @@
     "hateHello": "Leave our woods before the Girdle ensnares you.",
     "tradeRequest": "The Thousand Caves offer rare Sindarin treasures.",
     "outerColor": [
-      115,
-      138,
-      152
+      78,
+      102,
+      118
     ],
     "innerColor": [
-      242,
-      232,
-      195
+      248,
+      240,
+      208
     ],
     "uniqueName": "Girdle of Melian",
     "uniqueText": "Enemy Military units must spend 1 extra movement point inside your territory, +20% Combat Strength when defending in Friendly Land, and +1 Culture from Forest tiles.",
     "uniques": [
-      "Free Peoples <hidden from users>",
-      "Elves <hidden from users>",
+      "Gain a free [Banner of the Free Peoples] [in all cities] <hidden from users>",
+      "Gain a free [Kindred of Elves] [in all cities] <hidden from users>",
       "Enemy [Military] units must spend [1] extra movement points when inside your territory",
       "[+20]% Strength <when defending> <when fighting in [Friendly Land] tiles>",
       "[+1 Culture] from [Forest] tiles [in all cities]"
@@ -805,8 +804,8 @@
     "uniqueName": "Haven of the White Ships",
     "uniqueText": "+1 Culture from Water tiles in all cities, +15% Production when constructing Wonders, and +1 Movement for Embarked units.",
     "uniques": [
-      "Free Peoples <hidden from users>",
-      "Elves <hidden from users>",
+      "Gain a free [Banner of the Free Peoples] [in all cities] <hidden from users>",
+      "Gain a free [Kindred of Elves] [in all cities] <hidden from users>",
       "[+1 Culture] from [Water] tiles [in all cities]",
       "[+15]% Production when constructing [All] wonders [in all cities]",
       "[+1] Movement <for [Embarked] units>"
@@ -867,8 +866,8 @@
     "uniqueName": "Gwaith-i-Mirdain",
     "uniqueText": "+1 Production and +1 Science from Mines, +15% Production when constructing Wonders, and +25% Great Person generation.",
     "uniques": [
-      "Free Peoples <hidden from users>",
-      "Elves <hidden from users>",
+      "Gain a free [Banner of the Free Peoples] [in all cities] <hidden from users>",
+      "Gain a free [Kindred of Elves] [in all cities] <hidden from users>",
       "[+1 Production, +1 Science] from [Mine] tiles [in all cities]",
       "[+15]% Production when constructing [All] wonders [in all cities]",
       "[+25]% Great Person generation [in all cities]"
@@ -930,14 +929,14 @@
     "uniqueName": "Sanctuary of Imladris",
     "uniqueText": "+2 Science from Mountain tiles in all cities, units adjacent to Rivendell cities heal +10 HP per turn, and +10% Growth in all cities.",
     "uniques": [
-      "Free Peoples <hidden from users>",
-      "Elves <hidden from users>",
+      "Gain a free [Banner of the Free Peoples] [in all cities] <hidden from users>",
+      "Gain a free [Kindred of Elves] [in all cities] <hidden from users>",
       "[+2 Science] from [Mountain] tiles [in all cities]",
       "[Military] Units adjacent to this city heal [10] HP per turn when healing",
       "[+10]% growth [in all cities]"
     ],
     "cities": [
-      "Rivendell",
+      "Caras Imladris",
       "Imladris",
       "Ford of Bruinen",
       "Trollshaws",
@@ -992,14 +991,14 @@
     "uniqueName": "Shadows of Greenwood",
     "uniqueText": "Units move through friendly Forests as if they have roads, +20% Combat Strength when attacking in Forests, and +1 Gold and +1 Culture from Camps.",
     "uniques": [
-      "Free Peoples <hidden from users>",
-      "Elves <hidden from users>",
+      "Gain a free [Banner of the Free Peoples] [in all cities] <hidden from users>",
+      "Gain a free [Kindred of Elves] [in all cities] <hidden from users>",
       "All units move through Forest and Jungle Tiles in friendly territory as if they have roads. These tiles can be used to establish City Connections upon researching the Wheel.",
       "[+20]% Strength <when attacking> <when fighting in [Forest] tiles>",
       "[+1 Gold, +1 Culture] from [Camp] tiles [in all cities]"
     ],
     "cities": [
-      "Elvenking's Halls",
+      "Halls of Thranduil",
       "Thranduil's Caverns",
       "Forest River",
       "Enchanted River",
@@ -1054,14 +1053,14 @@
     "uniqueName": "Hoard of the Lonely Mountain",
     "uniqueText": "+1 Gold from Mines in all cities, +25% Gold in Capital, and double Gold Ore quantity.",
     "uniques": [
-      "Free Peoples <hidden from users>",
-      "Dwarves <hidden from users>",
+      "Gain a free [Banner of the Free Peoples] [in all cities] <hidden from users>",
+      "Gain a free [Kindred of Dwarves] [in all cities] <hidden from users>",
       "[+1 Gold] from [Mine] tiles [in all cities]",
       "[+25]% [Gold] [in capital]",
       "[+100]% [Gold Ore] resource production"
     ],
     "cities": [
-      "Erebor",
+      "Gate of Erebor",
       "Front Gate",
       "Ravenhill",
       "Hall of Thror",
@@ -1116,14 +1115,14 @@
     "uniqueName": "Foundries of Gror",
     "uniqueText": "Double Iron quantity, +20% Production when constructing Melee units, and +25% Combat Strength for Melee units vs Mounted units.",
     "uniques": [
-      "Free Peoples <hidden from users>",
-      "Dwarves <hidden from users>",
+      "Gain a free [Banner of the Free Peoples] [in all cities] <hidden from users>",
+      "Gain a free [Kindred of Dwarves] [in all cities] <hidden from users>",
       "[+100]% [Iron] resource production",
       "[+20]% Production when constructing [Melee] units [in all cities]",
       "[+25]% Strength <for [Melee] units> <vs [Mounted] units>"
     ],
     "cities": [
-      "Iron Hills",
+      "Baruk Gror",
       "Gror's Hall",
       "Red-ore Deep",
       "Mattock Hold",
@@ -1137,7 +1136,7 @@
       "Deep-shaft",
       "Iron-stream",
       "Hammer-hall",
-      "Shield-wall",
+      "Iron-shield Hold",
       "Dain's Bastion"
     ],
     "civilopediaText": [
@@ -1178,8 +1177,8 @@
     "uniqueName": "Guilds of Belegost & Nogrod",
     "uniqueText": "+1 Production and +1 Gold from every Strategic resource, +15% Production when constructing Buildings, and double Copper quantity.",
     "uniques": [
-      "Free Peoples <hidden from users>",
-      "Dwarves <hidden from users>",
+      "Gain a free [Banner of the Free Peoples] [in all cities] <hidden from users>",
+      "Gain a free [Kindred of Dwarves] [in all cities] <hidden from users>",
       "[+1 Production, +1 Gold] from every [Strategic resource]",
       "[+15]% Production when constructing [All] buildings [in all cities]",
       "[+100]% [Copper] resource production"
@@ -1191,7 +1190,7 @@
       "Tumunzahar",
       "Mount Dolmed",
       "Thorin's Halls",
-      "Ered Luin",
+      "Halls of Ered Luin",
       "Sarn Athrad East",
       "Dwarf-road",
       "Telchar's Forge",
@@ -1241,14 +1240,14 @@
     "uniqueName": "Lords of the Orocarni",
     "uniqueText": "Units ignore terrain costs when moving into Hills, +1 Food and +1 Production from Tundra tiles, and +25% Production when constructing Settlers.",
     "uniques": [
-      "Independent <hidden from users>",
-      "Dwarves <hidden from users>",
+      "Gain a free [Banner of the Independent] [in all cities] <hidden from users>",
+      "Gain a free [Kindred of Dwarves] [in all cities] <hidden from users>",
       "Units ignore terrain costs when moving into any tile with Hills",
       "[+1 Food, +1 Production] from [Tundra] tiles [in all cities]",
       "[+25]% Production when constructing [Settler] units [in all cities]"
     ],
     "cities": [
-      "Orocarni",
+      "Citadel of Orocarni",
       "Red-peak Hall",
       "Ironfist Deep",
       "Stiffbeard Hold",
@@ -1303,8 +1302,8 @@
     "uniqueName": "Exiles of Andunie",
     "uniqueText": "+1 Movement for Embarked units, +15% Combat Strength in Foreign Land, and +2 Faith and +1 Culture in all coastal cities.",
     "uniques": [
-      "Free Peoples <hidden from users>",
-      "Men <hidden from users>",
+      "Gain a free [Banner of the Free Peoples] [in all cities] <hidden from users>",
+      "Gain a free [Kindred of Men] [in all cities] <hidden from users>",
       "[+1] Movement <for [Embarked] units>",
       "[+15]% Strength <for [Military] units> <when fighting in [Foreign Land] tiles>",
       "[+2 Faith, +1 Culture] [in all coastal cities]"
@@ -1366,14 +1365,13 @@
     "uniqueName": "Forges of Thangorodrim",
     "uniqueText": "+15% Production in all cities, enemy Military units adjacent to your units suffer -10% Combat Strength, and double Morgul-steel quantity.",
     "uniques": [
-      "Shadow <hidden from users>",
-      "Orcs & Beasts <hidden from users>",
+      "Gain a free [Banner of the Shadow] [in all cities] <hidden from users>",
       "[+15]% [Production] [in all cities]",
-      "[-10]% Strength for enemy [Military] units in adjacent [All] tiles",
+      "[Military] units gain the [Aura of Dread] promotion",
       "[+100]% [Morgul-steel] resource production"
     ],
     "cities": [
-      "Angband",
+      "Pits of Angband",
       "Thangorodrim",
       "Utumno",
       "Ard-galen",
@@ -1429,15 +1427,14 @@
     "uniqueName": "Fires of Industry",
     "uniqueText": "+25% Production when constructing Land units in Capital, +20% Production in Capital, and Melee units gain +50% XP from combat.",
     "uniques": [
-      "Shadow <hidden from users>",
-      "Orcs & Beasts <hidden from users>",
+      "Gain a free [Banner of the Shadow] [in all cities] <hidden from users>",
       "[+25]% Production when constructing [Land] units [in capital]",
       "[+20]% [Production] [in capital]",
       "[+50]% XP gained from combat <for [Melee] units>"
     ],
     "cities": [
       "Orthanc",
-      "Isengard",
+      "Fortress of Isengard",
       "Nan Curunir",
       "Ring of Isengard",
       "Angrenost",
@@ -1492,14 +1489,13 @@
     "uniqueName": "Hill of Dark Sorcery",
     "uniqueText": "Military units heal 15 HP upon killing an enemy, +15% Combat Strength for Land units in Forests, and +1 Faith from Forest tiles.",
     "uniques": [
-      "Shadow <hidden from users>",
-      "Orcs & Beasts <hidden from users>",
+      "Gain a free [Banner of the Shadow] [in all cities] <hidden from users>",
       "Heals [15] damage if it kills a unit <for [Military] units>",
       "[+15]% Strength <for [Land] units> <when fighting in [Forest] tiles>",
       "[+1 Faith] from [Forest] tiles [in all cities]"
     ],
     "cities": [
-      "Dol Guldur",
+      "Keep of Dol Guldur",
       "Amon Lanc",
       "Southern Mirkwood",
       "Emyn-nu-Fuin",
@@ -1554,11 +1550,10 @@
     "uniqueName": "Frost & Dread of Carn Dum",
     "uniqueText": "+20% Combat Strength for Land units in Tundra, +1 Food and +1 Production from Tundra tiles, and enemy Military units adjacent to yours suffer -10% Strength.",
     "uniques": [
-      "Shadow <hidden from users>",
-      "Orcs & Beasts <hidden from users>",
+      "Gain a free [Banner of the Shadow] [in all cities] <hidden from users>",
       "[+20]% Strength <for [Land] units> <when fighting in [Tundra] tiles>",
       "[+1 Food, +1 Production] from [Tundra] tiles [in all cities]",
-      "[-10]% Strength for enemy [Military] units in adjacent [All] tiles"
+      "[Military] units gain the [Aura of Dread] promotion"
     ],
     "cities": [
       "Carn Dum",
@@ -1616,8 +1611,7 @@
     "uniqueName": "Tunnels of the Misty Mountains",
     "uniqueText": "Units ignore terrain costs when moving into Hills, Melee units pillage without spending movement, and Melee units gain +50% XP from combat.",
     "uniques": [
-      "Shadow <hidden from users>",
-      "Orcs & Beasts <hidden from users>",
+      "Gain a free [Banner of the Shadow] [in all cities] <hidden from users>",
       "Units ignore terrain costs when moving into any tile with Hills",
       "No movement cost to pillage <for [Melee] units>",
       "[+50]% XP gained from combat <for [Melee] units>"
@@ -1679,11 +1673,10 @@
     "uniqueName": "Snare of Torech Ungol",
     "uniqueText": "+20% Combat Strength when attacking in Rough terrain, Melee units heal 20 HP upon killing a unit, and enemy Military units adjacent to yours suffer -10% Strength.",
     "uniques": [
-      "Shadow <hidden from users>",
-      "Orcs & Beasts <hidden from users>",
+      "Gain a free [Banner of the Shadow] [in all cities] <hidden from users>",
       "[+20]% Strength <when attacking> <when fighting in [Rough terrain] tiles>",
       "Heals [20] damage if it kills a unit <for [Melee] units>",
-      "[-10]% Strength for enemy [Military] units in adjacent [All] tiles"
+      "[Military] units gain the [Aura of Dread] promotion"
     ],
     "cities": [
       "Cirith Ungol",
@@ -1742,8 +1735,7 @@
     "uniqueName": "Oath of the Ash-vale",
     "uniqueText": "-25% Unhappiness from Population in all cities, +15% Combat Strength for Land units in Hills, and +1 Production from Mordor Plains.",
     "uniques": [
-      "Shadow <hidden from users>",
-      "Orcs & Beasts <hidden from users>",
+      "Gain a free [Banner of the Shadow] [in all cities] <hidden from users>",
       "[-25]% Unhappiness from [Population] [in all cities]",
       "[+15]% Strength <for [Land] units> <when fighting in [Hill] tiles>",
       "[+1 Production] from [Mordor Plains] tiles [in all cities]"
@@ -1804,8 +1796,8 @@
     "uniqueName": "Lords of the Sunlands",
     "uniqueText": "+1 Food and +1 Gold from Desert tiles, +20% Combat Strength for Land units in Desert, and double Ivory quantity.",
     "uniques": [
-      "Shadow <hidden from users>",
-      "Men <hidden from users>",
+      "Gain a free [Banner of the Shadow] [in all cities] <hidden from users>",
+      "Gain a free [Kindred of Men] [in all cities] <hidden from users>",
       "[+1 Food, +1 Gold] from [Desert] tiles [in all cities]",
       "[+20]% Strength <for [Land] units> <when fighting in [Desert] tiles>",
       "[+100]% [Ivory] resource production"
@@ -1866,14 +1858,14 @@
     "uniqueName": "Scourge of the Coasts",
     "uniqueText": "Earn 50% of damage dealt to Military units as Gold, +1 Movement for Naval units, and Military units pillage without spending movement.",
     "uniques": [
-      "Independent <hidden from users>",
-      "Men <hidden from users>",
+      "Gain a free [Banner of the Independent] [in all cities] <hidden from users>",
+      "Gain a free [Kindred of Men] [in all cities] <hidden from users>",
       "Earn [50]% of the damage done to [Military] units as [Gold]",
       "[+1] Movement <for [Water] units>",
       "No movement cost to pillage <for [Military] units>"
     ],
     "cities": [
-      "Umbar",
+      "Port of Umbar",
       "Haven of the Corsairs",
       "Cape of Umbar",
       "Black-sail Quay",
@@ -1928,14 +1920,14 @@
     "uniqueName": "Wainriders of the Sea of Rhun",
     "uniqueText": "+1 Gold and +1 Science from Trading Posts, +20% Combat Strength for Mounted units in Plains, and +15% Production when constructing Mounted units.",
     "uniques": [
-      "Shadow <hidden from users>",
-      "Men <hidden from users>",
+      "Gain a free [Banner of the Shadow] [in all cities] <hidden from users>",
+      "Gain a free [Kindred of Men] [in all cities] <hidden from users>",
       "[+1 Gold, +1 Science] from [Trading post] tiles [in all cities]",
       "[+20]% Strength <for [Mounted] units> <when fighting in [Plains] tiles>",
       "[+15]% Production when constructing [Mounted] units [in all cities]"
     ],
     "cities": [
-      "Rhun",
+      "Kelepar of Rhun",
       "Sea of Rhun",
       "Mistrand",
       "Kelepar",
@@ -1991,14 +1983,14 @@
     "uniqueName": "Swift Arrows of the Plateau",
     "uniqueText": "+1 Movement for Archery units, +15% Combat Strength for Ranged units in Open terrain, and +1 Gold and +1 Production from Pastures.",
     "uniques": [
-      "Independent <hidden from users>",
-      "Men <hidden from users>",
+      "Gain a free [Banner of the Independent] [in all cities] <hidden from users>",
+      "Gain a free [Kindred of Men] [in all cities] <hidden from users>",
       "[+1] Movement <for [Archery] units>",
       "[+15]% Strength <for [Ranged] units> <when fighting in [Open terrain] tiles>",
       "[+1 Gold, +1 Production] from [Pasture] tiles [in all cities]"
     ],
     "cities": [
-      "Khand",
+      "Stronghold of Khand",
       "Sturlurtsa",
       "Amrun",
       "Upper Khand",
@@ -2053,14 +2045,14 @@
     "uniqueName": "Vengeance of the Hill-clans",
     "uniqueText": "+20% Combat Strength against civilizations with more Cities than you, Military units pillage without spending movement, and +15% Strength for Melee units in Hills.",
     "uniques": [
-      "Independent <hidden from users>",
-      "Men <hidden from users>",
+      "Gain a free [Banner of the Independent] [in all cities] <hidden from users>",
+      "Gain a free [Kindred of Men] [in all cities] <hidden from users>",
       "[+20]% Strength <when fighting units from a Civilization with more Cities than you>",
       "No movement cost to pillage <for [Military] units>",
       "[+15]% Strength <for [Melee] units> <when fighting in [Hill] tiles>"
     ],
     "cities": [
-      "Dunland",
+      "Dunfearn",
       "Freca's Hold",
       "Galtrev",
       "Lhanuch",
@@ -2115,14 +2107,14 @@
     "uniqueName": "Secrets of Druadan Forest",
     "uniqueText": "Units move through friendly Forests as if they have roads, +25% Combat Strength when defending in Forests, and +1 Food and +1 Faith from Forest tiles.",
     "uniques": [
-      "Independent <hidden from users>",
-      "Men <hidden from users>",
+      "Gain a free [Banner of the Independent] [in all cities] <hidden from users>",
+      "Gain a free [Kindred of Men] [in all cities] <hidden from users>",
       "All units move through Forest and Jungle Tiles in friendly territory as if they have roads. These tiles can be used to establish City Connections upon researching the Wheel.",
       "[+25]% Strength <when defending> <when fighting in [Forest] tiles>",
       "[+1 Food, +1 Faith] from [Forest] tiles [in all cities]"
     ],
     "cities": [
-      "Druadan Forest",
+      "Glade of Druadan",
       "Stonewain Valley",
       "Eilenach",
       "Druwaith Iaur",
@@ -2162,7 +2154,7 @@
       62
     ],
     "cities": [
-      "Bree",
+      "Bree-town",
       "Staddle",
       "Combe",
       "Archet"
@@ -2170,7 +2162,7 @@
   },
   {
     "name": "Entwood",
-    "cityStateType": "Entwood",
+    "cityStateType": "Forest Wardens",
     "declaringWar": "Entwood takes up arms to defend its independence!",
     "attacked": "You will regret striking Entwood!",
     "defeated": "Entwood has fallen.",
@@ -2192,7 +2184,7 @@
   },
   {
     "name": "Eagle's Eyrie",
-    "cityStateType": "Eagle's Eyrie",
+    "cityStateType": "Sky Wardens",
     "declaringWar": "Eagle's Eyrie takes up arms to defend its independence!",
     "attacked": "You will regret striking Eagle's Eyrie!",
     "defeated": "Eagle's Eyrie has fallen.",
@@ -2207,13 +2199,13 @@
       42
     ],
     "cities": [
-      "Eagle's Eyrie",
+      "Great Eyrie",
       "Carrock Peak"
     ]
   },
   {
     "name": "Paths of the Dead",
-    "cityStateType": "Paths of the Dead",
+    "cityStateType": "Oathbound",
     "declaringWar": "Paths of the Dead takes up arms to defend its independence!",
     "attacked": "You will regret striking Paths of the Dead!",
     "defeated": "Paths of the Dead has fallen.",
@@ -2260,17 +2252,17 @@
     "attacked": "You will regret striking Dorwinion!",
     "defeated": "Dorwinion has fallen.",
     "outerColor": [
-      0,
-      0,
-      0
+      10,
+      10,
+      12
     ],
     "innerColor": [
-      148,
-      38,
-      92
+      205,
+      92,
+      145
     ],
     "cities": [
-      "Dorwinion",
+      "Vines of Dorwinion",
       "Vine-haven"
     ]
   },
@@ -2312,7 +2304,7 @@
       72
     ],
     "cities": [
-      "Rhosgobel",
+      "Hall of Rhosgobel",
       "Radagast's Glade"
     ]
   },
@@ -2333,7 +2325,7 @@
       128
     ],
     "cities": [
-      "Crissaegrim",
+      "Peaks of Crissaegrim",
       "Thorondor's Spire"
     ]
   },
@@ -2354,7 +2346,7 @@
       168
     ],
     "cities": [
-      "Tol Morwen",
+      "Isle of Morwen",
       "Western Isle"
     ]
   },
@@ -2375,7 +2367,7 @@
       172
     ],
     "cities": [
-      "Himling",
+      "Fortress of Himling",
       "Maedhros' Crag"
     ]
   },
@@ -2386,17 +2378,17 @@
     "attacked": "You will regret striking Avathar!",
     "defeated": "Avathar has fallen.",
     "outerColor": [
-      0,
-      0,
-      0
+      10,
+      10,
+      12
     ],
     "innerColor": [
-      68,
-      52,
-      88
+      155,
+      138,
+      185
     ],
     "cities": [
-      "Avathar",
+      "Shores of Avathar",
       "Pelori Shadow"
     ]
   },
@@ -2417,7 +2409,7 @@
       72
     ],
     "cities": [
-      "Rhovanion",
+      "Plains of Rhovanion",
       "Vidugavia's Hall"
     ]
   },
@@ -2438,7 +2430,7 @@
       68
     ],
     "cities": [
-      "Ephel Brandir",
+      "Stockade of Brandir",
       "Amon Obel"
     ]
   },
@@ -2459,7 +2451,7 @@
       82
     ],
     "cities": [
-      "Tharbad",
+      "Port of Tharbad",
       "Gwathlo Bridge"
     ]
   },
@@ -2480,7 +2472,7 @@
       152
     ],
     "cities": [
-      "Lond Daer",
+      "Haven of Lond Daer",
       "Vinyalonde Quay"
     ]
   },
@@ -2512,17 +2504,17 @@
     "attacked": "You will regret striking Old Forest!",
     "defeated": "Old Forest has fallen.",
     "outerColor": [
-      0,
-      0,
-      0
+      10,
+      10,
+      12
     ],
     "innerColor": [
-      38,
       88,
-      52
+      158,
+      104
     ],
     "cities": [
-      "Old Forest",
+      "Withywindle Woods",
       "Bonfire Glade"
     ]
   }

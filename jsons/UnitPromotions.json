@@ -1,177 +1,401 @@
 [
   {
     "name": "Heal Instantly",
-    "uniques": ["[This Unit] heals [50] HP", "Doing so will consume this opportunity to choose a Promotion"],
-    "unitTypes": ["Sword", "Archery", "Mounted", "Siege", "Scout", "Melee Water", "Ranged Water", "Flying"]
+    "uniques": [
+      "[This Unit] heals [50] HP",
+      "Doing so will consume this opportunity to choose a Promotion"
+    ],
+    "unitTypes": [
+      "Sword",
+      "Archery",
+      "Mounted",
+      "Siege",
+      "Recon",
+      "Melee Water",
+      "Ranged Water",
+      "Flying"
+    ]
   },
   {
     "name": "Shock I",
-    "uniques": ["[+15]% Strength <when fighting in [Open terrain] tiles>"],
-    "unitTypes": ["Sword", "Mounted", "Flying"]
+    "uniques": [
+      "[+15]% Strength <when fighting in [Open terrain] tiles>"
+    ],
+    "unitTypes": [
+      "Sword",
+      "Mounted",
+      "Flying"
+    ]
   },
   {
     "name": "Shock II",
-    "prerequisites": ["Shock I"],
-    "uniques": ["[+15]% Strength <when fighting in [Open terrain] tiles>"],
-    "unitTypes": ["Sword", "Mounted", "Flying"]
+    "prerequisites": [
+      "Shock I"
+    ],
+    "uniques": [
+      "[+15]% Strength <when fighting in [Open terrain] tiles>"
+    ],
+    "unitTypes": [
+      "Sword",
+      "Mounted",
+      "Flying"
+    ]
   },
   {
     "name": "Shock III",
-    "prerequisites": ["Shock II"],
-    "uniques": ["[+15]% Strength <when fighting in [Open terrain] tiles>"],
-    "unitTypes": ["Sword", "Mounted", "Flying"]
+    "prerequisites": [
+      "Shock II"
+    ],
+    "uniques": [
+      "[+15]% Strength <when fighting in [Open terrain] tiles>"
+    ],
+    "unitTypes": [
+      "Sword",
+      "Mounted",
+      "Flying"
+    ]
   },
   {
     "name": "Drill I",
-    "uniques": ["[+15]% Strength <when fighting in [Rough terrain] tiles>"],
-    "unitTypes": ["Sword", "Mounted", "Flying"]
+    "uniques": [
+      "[+15]% Strength <when fighting in [Rough terrain] tiles>"
+    ],
+    "unitTypes": [
+      "Sword",
+      "Mounted",
+      "Flying"
+    ]
   },
   {
     "name": "Drill II",
-    "prerequisites": ["Drill I"],
-    "uniques": ["[+15]% Strength <when fighting in [Rough terrain] tiles>"],
-    "unitTypes": ["Sword", "Mounted", "Flying"]
+    "prerequisites": [
+      "Drill I"
+    ],
+    "uniques": [
+      "[+15]% Strength <when fighting in [Rough terrain] tiles>"
+    ],
+    "unitTypes": [
+      "Sword",
+      "Mounted",
+      "Flying"
+    ]
   },
   {
     "name": "Drill III",
-    "prerequisites": ["Drill II"],
-    "uniques": ["[+15]% Strength <when fighting in [Rough terrain] tiles>"],
-    "unitTypes": ["Sword", "Mounted", "Flying"]
+    "prerequisites": [
+      "Drill II"
+    ],
+    "uniques": [
+      "[+15]% Strength <when fighting in [Rough terrain] tiles>"
+    ],
+    "unitTypes": [
+      "Sword",
+      "Mounted",
+      "Flying"
+    ]
   },
   {
     "name": "Accuracy I",
-    "uniques": ["[+15]% Strength <when fighting in [Open terrain] tiles>"],
-    "unitTypes": ["Archery", "Siege"]
+    "uniques": [
+      "[+15]% Strength <when fighting in [Open terrain] tiles>"
+    ],
+    "unitTypes": [
+      "Archery",
+      "Siege"
+    ]
   },
   {
     "name": "Accuracy II",
-    "prerequisites": ["Accuracy I"],
-    "uniques": ["[+15]% Strength <when fighting in [Open terrain] tiles>"],
-    "unitTypes": ["Archery", "Siege"]
+    "prerequisites": [
+      "Accuracy I"
+    ],
+    "uniques": [
+      "[+15]% Strength <when fighting in [Open terrain] tiles>"
+    ],
+    "unitTypes": [
+      "Archery",
+      "Siege"
+    ]
   },
   {
     "name": "Accuracy III",
-    "prerequisites": ["Accuracy II"],
-    "uniques": ["[+15]% Strength <when fighting in [Open terrain] tiles>"],
-    "unitTypes": ["Archery", "Siege"]
+    "prerequisites": [
+      "Accuracy II"
+    ],
+    "uniques": [
+      "[+15]% Strength <when fighting in [Open terrain] tiles>"
+    ],
+    "unitTypes": [
+      "Archery",
+      "Siege"
+    ]
   },
   {
     "name": "Barrage I",
-    "uniques": ["[+15]% Strength <when fighting in [Rough terrain] tiles>"],
-    "unitTypes": ["Archery", "Siege"]
+    "uniques": [
+      "[+15]% Strength <when fighting in [Rough terrain] tiles>"
+    ],
+    "unitTypes": [
+      "Archery",
+      "Siege"
+    ]
   },
   {
     "name": "Barrage II",
-    "prerequisites": ["Barrage I"],
-    "uniques": ["[+15]% Strength <when fighting in [Rough terrain] tiles>"],
-    "unitTypes": ["Archery", "Siege"]
+    "prerequisites": [
+      "Barrage I"
+    ],
+    "uniques": [
+      "[+15]% Strength <when fighting in [Rough terrain] tiles>"
+    ],
+    "unitTypes": [
+      "Archery",
+      "Siege"
+    ]
   },
   {
     "name": "Barrage III",
-    "prerequisites": ["Barrage II"],
-    "uniques": ["[+15]% Strength <when fighting in [Rough terrain] tiles>"],
-    "unitTypes": ["Archery", "Siege"]
+    "prerequisites": [
+      "Barrage II"
+    ],
+    "uniques": [
+      "[+15]% Strength <when fighting in [Rough terrain] tiles>"
+    ],
+    "unitTypes": [
+      "Archery",
+      "Siege"
+    ]
   },
   {
     "name": "Cover I",
-    "prerequisites": ["Shock I", "Drill I", "Accuracy I", "Barrage I"],
-    "uniques": ["[+33]% Strength <when defending> <vs [Ranged] units>"],
-    "unitTypes": ["Sword", "Archery", "Mounted", "Siege"]
+    "prerequisites": [
+      "Shock I",
+      "Drill I",
+      "Accuracy I",
+      "Barrage I"
+    ],
+    "uniques": [
+      "[+33]% Strength <when defending> <vs [Ranged] units>"
+    ],
+    "unitTypes": [
+      "Sword",
+      "Archery",
+      "Mounted",
+      "Siege"
+    ]
   },
   {
     "name": "Cover II",
-    "prerequisites": ["Cover I"],
-    "uniques": ["[+33]% Strength <when defending> <vs [Ranged] units>"],
-    "unitTypes": ["Sword", "Archery", "Mounted", "Siege"]
+    "prerequisites": [
+      "Cover I"
+    ],
+    "uniques": [
+      "[+33]% Strength <when defending> <vs [Ranged] units>"
+    ],
+    "unitTypes": [
+      "Sword",
+      "Archery",
+      "Mounted",
+      "Siege"
+    ]
   },
   {
-    "name": "Siege",
-    "prerequisites": ["Shock II", "Drill II", "Accuracy II", "Barrage II"],
-    "uniques": ["[+50]% Strength <vs cities>"],
-    "unitTypes": ["Sword", "Siege"]
+    "name": "Wall-breaker",
+    "prerequisites": [
+      "Shock II",
+      "Drill II",
+      "Accuracy II",
+      "Barrage II"
+    ],
+    "uniques": [
+      "[+50]% Strength <vs cities>"
+    ],
+    "unitTypes": [
+      "Sword",
+      "Siege"
+    ]
   },
   {
     "name": "Medic",
-    "prerequisites": ["Shock I", "Drill I", "Scouting I"],
-    "uniques": ["All adjacent units heal [+5] HP when healing"],
-    "unitTypes": ["Sword", "Mounted", "Scout"]
+    "prerequisites": [
+      "Shock I",
+      "Drill I",
+      "Scouting I"
+    ],
+    "uniques": [
+      "All adjacent units heal [+5] HP when healing"
+    ],
+    "unitTypes": [
+      "Sword",
+      "Mounted",
+      "Recon"
+    ]
   },
   {
     "name": "March",
-    "prerequisites": ["Shock III", "Drill III", "Accuracy III", "Barrage III"],
-    "uniques": ["Unit will heal every turn, even if it performs an action"],
-    "unitTypes": ["Sword", "Archery", "Mounted", "Flying"]
+    "prerequisites": [
+      "Shock III",
+      "Drill III",
+      "Accuracy III",
+      "Barrage III"
+    ],
+    "uniques": [
+      "Unit will heal every turn, even if it performs an action"
+    ],
+    "unitTypes": [
+      "Sword",
+      "Archery",
+      "Mounted",
+      "Flying"
+    ]
   },
   {
     "name": "Blitz",
-    "prerequisites": ["Shock III", "Drill III"],
-    "uniques": ["[1] additional attacks per turn", "Can move after attacking"],
-    "unitTypes": ["Sword", "Mounted", "Flying"]
+    "prerequisites": [
+      "Shock III",
+      "Drill III"
+    ],
+    "uniques": [
+      "[1] additional attacks per turn",
+      "Can move after attacking"
+    ],
+    "unitTypes": [
+      "Sword",
+      "Mounted",
+      "Flying"
+    ]
   },
   {
     "name": "Logistics",
-    "prerequisites": ["Accuracy III", "Barrage III"],
-    "uniques": ["[1] additional attacks per turn", "Can move after attacking"],
-    "unitTypes": ["Archery", "Siege", "Ranged Water"]
+    "prerequisites": [
+      "Accuracy III",
+      "Barrage III"
+    ],
+    "uniques": [
+      "[1] additional attacks per turn",
+      "Can move after attacking"
+    ],
+    "unitTypes": [
+      "Archery",
+      "Siege",
+      "Ranged Water"
+    ]
   },
   {
     "name": "Range",
-    "prerequisites": ["Accuracy II", "Barrage II"],
-    "uniques": ["[+1] Range"],
-    "unitTypes": ["Archery", "Siege", "Ranged Water"]
+    "prerequisites": [
+      "Accuracy II",
+      "Barrage II"
+    ],
+    "uniques": [
+      "[+1] Range"
+    ],
+    "unitTypes": [
+      "Archery",
+      "Siege",
+      "Ranged Water"
+    ]
   },
   {
     "name": "Scouting I",
-    "uniques": ["[+1] Sight"],
-    "unitTypes": ["Scout"]
+    "uniques": [
+      "[+1] Sight"
+    ],
+    "unitTypes": [
+      "Recon"
+    ]
   },
   {
     "name": "Scouting II",
-    "prerequisites": ["Scouting I"],
-    "uniques": ["[+1] Sight"],
-    "unitTypes": ["Scout"]
+    "prerequisites": [
+      "Scouting I"
+    ],
+    "uniques": [
+      "[+1] Sight"
+    ],
+    "unitTypes": [
+      "Recon"
+    ]
   },
   {
     "name": "Survivalism I",
-    "uniques": ["[+5] HP when healing <in [Foreign Land] tiles>", "[+25]% Strength <when defending>"],
-    "unitTypes": ["Scout"]
+    "uniques": [
+      "[+5] HP when healing <in [Foreign Land] tiles>",
+      "[+25]% Strength <when defending>"
+    ],
+    "unitTypes": [
+      "Recon"
+    ]
   },
   {
     "name": "Survivalism II",
-    "prerequisites": ["Survivalism I"],
-    "uniques": ["[+5] HP when healing <in [Foreign Land] tiles>", "[+25]% Strength <when defending>"],
-    "unitTypes": ["Scout"]
+    "prerequisites": [
+      "Survivalism I"
+    ],
+    "uniques": [
+      "[+5] HP when healing <in [Foreign Land] tiles>",
+      "[+25]% Strength <when defending>"
+    ],
+    "unitTypes": [
+      "Recon"
+    ]
   },
   {
     "name": "Targeting I",
-    "uniques": ["[+15]% Strength <vs [Water] units>"],
-    "unitTypes": ["Melee Water", "Ranged Water"]
+    "uniques": [
+      "[+15]% Strength <vs [Water] units>"
+    ],
+    "unitTypes": [
+      "Melee Water",
+      "Ranged Water"
+    ]
   },
   {
     "name": "Targeting II",
-    "prerequisites": ["Targeting I"],
-    "uniques": ["[+15]% Strength <vs [Water] units>"],
-    "unitTypes": ["Melee Water", "Ranged Water"]
+    "prerequisites": [
+      "Targeting I"
+    ],
+    "uniques": [
+      "[+15]% Strength <vs [Water] units>"
+    ],
+    "unitTypes": [
+      "Melee Water",
+      "Ranged Water"
+    ]
   },
   {
     "name": "Boarding Party I",
-    "uniques": ["[+15]% Strength <vs [Water] units>"],
-    "unitTypes": ["Melee Water"]
+    "uniques": [
+      "[+15]% Strength <vs [Water] units>"
+    ],
+    "unitTypes": [
+      "Melee Water"
+    ]
   },
   {
     "name": "Bombardment I",
-    "uniques": ["[+33]% Strength <vs [Land] units>"],
-    "unitTypes": ["Ranged Water"]
+    "uniques": [
+      "[+33]% Strength <vs [Land] units>"
+    ],
+    "unitTypes": [
+      "Ranged Water"
+    ]
   },
   {
     "name": "Woodsman",
-    "uniques": ["Double movement in [Forest]", "Double movement in [Jungle]"],
-    "unitTypes": ["Sword", "Archery", "Scout"]
+    "uniques": [
+      "Double movement in [Forest]",
+      "Double movement in [Jungle]"
+    ],
+    "unitTypes": [
+      "Sword",
+      "Archery",
+      "Recon"
+    ]
   },
   {
     "name": "Hero",
     "uniques": [
-      "Hero",
       "[+15]% Strength <when fighting in [All] tiles>",
       "Unit will heal every turn, even if it performs an action",
       "[+15]% Strength bonus for [Military] units within [2] tiles"
@@ -179,14 +403,40 @@
   },
   {
     "name": "Bane of Shadow",
-    "prerequisites": ["Hero"],
-    "uniques": ["[+25]% Strength <when attacking> <vs [Military] units>", "[+1] Movement"],
-    "unitTypes": ["Sword", "Archery", "Mounted", "Flying"]
+    "prerequisites": [
+      "Hero"
+    ],
+    "uniques": [
+      "[+25]% Strength <when attacking> <vs [Military] units>",
+      "[+1] Movement"
+    ],
+    "unitTypes": [
+      "Sword",
+      "Archery",
+      "Mounted",
+      "Flying"
+    ]
   },
   {
     "name": "Terror of Darkness",
-    "prerequisites": ["Hero"],
-    "uniques": ["[-15]% Strength for enemy [Military] units in adjacent [All] tiles", "[+1] Movement"],
-    "unitTypes": ["Sword", "Archery", "Mounted", "Flying"]
+    "prerequisites": [
+      "Hero"
+    ],
+    "uniques": [
+      "[-15]% Strength for enemy [Military] units in adjacent [All] tiles",
+      "[+1] Movement"
+    ],
+    "unitTypes": [
+      "Sword",
+      "Archery",
+      "Mounted",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Aura of Dread",
+    "uniques": [
+      "[-10]% Strength for enemy [Military] units in adjacent [All] tiles"
+    ]
   }
 ]

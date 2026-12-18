@@ -29,7 +29,7 @@
     ]
   },
   {
-    "name": "Scout",
+    "name": "Recon",
     "movementType": "Land",
     "uniques": [
       "Ignores terrain cost"

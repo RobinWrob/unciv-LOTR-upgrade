@@ -22,22 +22,30 @@
       {
         "name": "Hearthcraft",
         "row": 2,
-        "prerequisites": ["Awakening"]
+        "prerequisites": [
+          "Awakening"
+        ]
       },
       {
         "name": "Herding",
         "row": 4,
-        "prerequisites": ["Awakening"]
+        "prerequisites": [
+          "Awakening"
+        ]
       },
       {
         "name": "Woodcraft",
         "row": 6,
-        "prerequisites": ["Awakening"]
+        "prerequisites": [
+          "Awakening"
+        ]
       },
       {
         "name": "Stone-hewing",
         "row": 8,
-        "prerequisites": ["Awakening"]
+        "prerequisites": [
+          "Awakening"
+        ]
       }
     ]
   },
@@ -51,22 +59,32 @@
       {
         "name": "Star-sailing",
         "row": 1,
-        "prerequisites": ["Hearthcraft"]
+        "prerequisites": [
+          "Hearthcraft"
+        ]
       },
       {
         "name": "Herb-lore",
         "row": 3,
-        "prerequisites": ["Hearthcraft"]
+        "prerequisites": [
+          "Hearthcraft"
+        ]
       },
       {
         "name": "Runecraft",
         "row": 5,
-        "prerequisites": ["Hearthcraft", "Herding"]
+        "prerequisites": [
+          "Hearthcraft",
+          "Herding"
+        ]
       },
       {
         "name": "Timber-working",
         "row": 7,
-        "prerequisites": ["Herding", "Woodcraft"]
+        "prerequisites": [
+          "Herding",
+          "Woodcraft"
+        ]
       }
     ]
   },
@@ -80,23 +98,34 @@
       {
         "name": "Wayfaring",
         "row": 1,
-        "prerequisites": ["Star-sailing"],
-        "uniques": ["Enables embarkation for land units"]
+        "prerequisites": [
+          "Star-sailing"
+        ],
+        "uniques": [
+          "Enables embarkation for land units"
+        ]
       },
       {
         "name": "Masonry",
         "row": 4,
-        "prerequisites": ["Stone-hewing", "Herb-lore"]
+        "prerequisites": [
+          "Stone-hewing",
+          "Herb-lore"
+        ]
       },
       {
         "name": "Riding",
         "row": 6,
-        "prerequisites": ["Timber-working"]
+        "prerequisites": [
+          "Timber-working"
+        ]
       },
       {
         "name": "Bronze-forging",
         "row": 8,
-        "prerequisites": ["Stone-hewing"]
+        "prerequisites": [
+          "Stone-hewing"
+        ]
       }
     ]
   },
@@ -110,22 +139,33 @@
       {
         "name": "Elven Lore",
         "row": 2,
-        "prerequisites": ["Runecraft", "Herb-lore"]
+        "prerequisites": [
+          "Runecraft",
+          "Herb-lore"
+        ]
       },
       {
         "name": "Trade Guilds",
         "row": 4,
-        "prerequisites": ["Runecraft", "Timber-working"]
+        "prerequisites": [
+          "Runecraft",
+          "Timber-working"
+        ]
       },
       {
         "name": "Engineering",
         "row": 6,
-        "prerequisites": ["Masonry", "Timber-working"]
+        "prerequisites": [
+          "Masonry",
+          "Timber-working"
+        ]
       },
       {
         "name": "Iron-forging",
         "row": 8,
-        "prerequisites": ["Bronze-forging"]
+        "prerequisites": [
+          "Bronze-forging"
+        ]
       }
     ]
   },
@@ -139,22 +179,31 @@
       {
         "name": "Cosmology",
         "row": 2,
-        "prerequisites": ["Elven Lore"]
+        "prerequisites": [
+          "Elven Lore"
+        ]
       },
       {
         "name": "Fealty & Law",
         "row": 4,
-        "prerequisites": ["Elven Lore", "Trade Guilds"]
+        "prerequisites": [
+          "Elven Lore",
+          "Trade Guilds"
+        ]
       },
       {
         "name": "Siegecraft",
         "row": 6,
-        "prerequisites": ["Engineering"]
+        "prerequisites": [
+          "Engineering"
+        ]
       },
       {
         "name": "Deep Mining",
         "row": 8,
-        "prerequisites": ["Iron-forging"]
+        "prerequisites": [
+          "Iron-forging"
+        ]
       }
     ]
   },
@@ -168,22 +217,34 @@
       {
         "name": "Seafaring",
         "row": 1,
-        "prerequisites": ["Wayfaring", "Trade Guilds"]
+        "prerequisites": [
+          "Wayfaring",
+          "Trade Guilds"
+        ]
       },
       {
         "name": "Lore-mastery",
         "row": 3,
-        "prerequisites": ["Cosmology", "Fealty & Law"]
+        "prerequisites": [
+          "Cosmology",
+          "Fealty & Law"
+        ]
       },
       {
         "name": "Knighthood",
         "row": 5,
-        "prerequisites": ["Fealty & Law", "Riding"]
+        "prerequisites": [
+          "Fealty & Law",
+          "Riding"
+        ]
       },
       {
         "name": "Steel-forging",
         "row": 7,
-        "prerequisites": ["Siegecraft", "Deep Mining"]
+        "prerequisites": [
+          "Siegecraft",
+          "Deep Mining"
+        ]
       }
     ]
   },
@@ -197,23 +258,33 @@
       {
         "name": "Great Navigation",
         "row": 1,
-        "prerequisites": ["Seafaring"],
-        "uniques": ["Enables [All] units to enter ocean tiles"]
+        "prerequisites": [
+          "Seafaring"
+        ],
+        "uniques": [
+          "Enables [All] units to enter ocean tiles"
+        ]
       },
       {
         "name": "Ring-lore",
         "row": 3,
-        "prerequisites": ["Lore-mastery"]
+        "prerequisites": [
+          "Lore-mastery"
+        ]
       },
       {
         "name": "Coinage & Trade",
         "row": 5,
-        "prerequisites": ["Fealty & Law", "Knighthood"]
+        "prerequisites": [
+          "Knighthood"
+        ]
       },
       {
         "name": "Mithril-working",
         "row": 7,
-        "prerequisites": ["Steel-forging"]
+        "prerequisites": [
+          "Steel-forging"
+        ]
       }
     ]
   },
@@ -227,22 +298,32 @@
       {
         "name": "High Architecture",
         "row": 2,
-        "prerequisites": ["Ring-lore", "Coinage & Trade"]
+        "prerequisites": [
+          "Ring-lore",
+          "Coinage & Trade"
+        ]
       },
       {
         "name": "Beacon Networks",
         "row": 4,
-        "prerequisites": ["Coinage & Trade"]
+        "prerequisites": [
+          "Coinage & Trade"
+        ]
       },
       {
         "name": "Black Powder",
         "row": 6,
-        "prerequisites": ["Mithril-working"]
+        "prerequisites": [
+          "Mithril-working"
+        ]
       },
       {
         "name": "Dark Sorcery",
         "row": 8,
-        "prerequisites": ["Ring-lore", "Mithril-working"]
+        "prerequisites": [
+          "Ring-lore",
+          "Mithril-working"
+        ]
       }
     ]
   },
@@ -256,22 +337,34 @@
       {
         "name": "Grand Armada",
         "row": 1,
-        "prerequisites": ["Great Navigation", "High Architecture"]
+        "prerequisites": [
+          "Great Navigation",
+          "High Architecture"
+        ]
       },
       {
         "name": "Palantir Sight",
         "row": 3,
-        "prerequisites": ["High Architecture", "Beacon Networks"]
+        "prerequisites": [
+          "High Architecture",
+          "Beacon Networks"
+        ]
       },
       {
         "name": "Mastery of Craft",
         "row": 5,
-        "prerequisites": ["Beacon Networks", "Black Powder"]
+        "prerequisites": [
+          "Beacon Networks",
+          "Black Powder"
+        ]
       },
       {
         "name": "War of the Ring",
         "row": 7,
-        "prerequisites": ["Black Powder", "Dark Sorcery"]
+        "prerequisites": [
+          "Black Powder",
+          "Dark Sorcery"
+        ]
       }
     ]
   },
@@ -285,17 +378,26 @@
       {
         "name": "White Council",
         "row": 2,
-        "prerequisites": ["Palantir Sight", "Grand Armada"]
+        "prerequisites": [
+          "Palantir Sight",
+          "Grand Armada"
+        ]
       },
       {
         "name": "Forging of the Rings",
         "row": 5,
-        "prerequisites": ["Palantir Sight", "Mastery of Craft"]
+        "prerequisites": [
+          "Palantir Sight",
+          "Mastery of Craft"
+        ]
       },
       {
         "name": "High Stewardship",
         "row": 7,
-        "prerequisites": ["Mastery of Craft", "War of the Ring"]
+        "prerequisites": [
+          "Mastery of Craft",
+          "War of the Ring"
+        ]
       }
     ]
   },
@@ -309,13 +411,21 @@
       {
         "name": "Dominion of the One",
         "row": 4,
-        "prerequisites": ["White Council", "Forging of the Rings", "High Stewardship"]
+        "prerequisites": [
+          "White Council",
+          "Forging of the Rings",
+          "High Stewardship"
+        ]
       },
       {
         "name": "Ages Beyond",
         "row": 6,
-        "prerequisites": ["Dominion of the One"],
-        "uniques": ["Can be continually researched"]
+        "prerequisites": [
+          "Dominion of the One"
+        ],
+        "uniques": [
+          "Can be continually researched"
+        ]
       }
     ]
   }

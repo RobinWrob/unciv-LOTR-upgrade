@@ -32,7 +32,7 @@
   },
   {
     "name": "Scout",
-    "unitType": "Scout",
+    "unitType": "Recon",
     "movement": 2,
     "strength": 5,
     "cost": 25,
@@ -43,7 +43,7 @@
   },
   {
     "name": "Pathfinder",
-    "unitType": "Scout",
+    "unitType": "Recon",
     "movement": 3,
     "strength": 11,
     "cost": 60,
@@ -56,7 +56,7 @@
   },
   {
     "name": "Warden Scout",
-    "unitType": "Scout",
+    "unitType": "Recon",
     "movement": 3,
     "strength": 24,
     "cost": 140,
@@ -942,7 +942,7 @@
     "requiredResource": "Iron",
     "uniques": [
       "Limited to [2] per Civilization",
-      "Units ignore terrain costs when moving into any tile with Hills",
+      "Double movement in [Hill]",
       "[+25]% Strength <when fighting in [Hill] tiles>"
     ]
   },
@@ -1308,7 +1308,6 @@
       "Bane of Shadow"
     ],
     "uniques": [
-      "Hero",
       "Uncapturable",
       "Limited to [1] per Civilization",
       "Only available <if [Council of the Istari] is constructed>",
@@ -1317,7 +1316,7 @@
   },
   {
     "name": "Radagast the Brown",
-    "unitType": "Scout",
+    "unitType": "Recon",
     "movement": 4,
     "strength": 24,
     "cost": 220,
@@ -1327,7 +1326,6 @@
       "Woodsman"
     ],
     "uniques": [
-      "Hero",
       "Uncapturable",
       "Limited to [1] per Civilization",
       "Only available <if [Council of the Istari] is constructed>",
@@ -1347,7 +1345,6 @@
       "Woodsman"
     ],
     "uniques": [
-      "Hero",
       "Uncapturable",
       "Limited to [1] per Civilization",
       "Only available <if [Hall of Western Kings] is constructed>",
@@ -1365,7 +1362,6 @@
       "Hero"
     ],
     "uniques": [
-      "Hero",
       "Uncapturable",
       "Limited to [1] per Civilization",
       "Only available <if [Hall of Western Kings] is constructed>",
@@ -1384,7 +1380,6 @@
       "Bane of Shadow"
     ],
     "uniques": [
-      "Hero",
       "Uncapturable",
       "Limited to [1] per Civilization",
       "Only available <if [Court of the Eldar] is constructed>"
@@ -1403,7 +1398,6 @@
       "Woodsman"
     ],
     "uniques": [
-      "Hero",
       "Uncapturable",
       "Limited to [1] per Civilization",
       "Only available <if [Court of the Eldar] is constructed>",
@@ -1421,7 +1415,6 @@
       "Hero"
     ],
     "uniques": [
-      "Hero",
       "Uncapturable",
       "Limited to [1] per Civilization",
       "Only available <if [Hall of Durin's Heirs] is constructed>",
@@ -1441,7 +1434,6 @@
       "Terror of Darkness"
     ],
     "uniques": [
-      "Hero",
       "Uncapturable",
       "Limited to [1] per Civilization",
       "Only available <if [Citadel of Dark Champions] is constructed>",
@@ -1460,7 +1452,6 @@
       "Terror of Darkness"
     ],
     "uniques": [
-      "Hero",
       "Uncapturable",
       "Limited to [1] per Civilization",
       "Only available <if [Citadel of Dark Champions] is constructed>"
@@ -1478,7 +1469,6 @@
       "Terror of Darkness"
     ],
     "uniques": [
-      "Hero",
       "Uncapturable",
       "Limited to [1] per Civilization",
       "Only available <if [Citadel of Dark Champions] is constructed>",
@@ -1496,7 +1486,6 @@
       "Hero"
     ],
     "uniques": [
-      "Hero",
       "Uncapturable",
       "Limited to [1] per Civilization",
       "Only available <if [Wilderness Cairn] is constructed>",
@@ -1514,7 +1503,6 @@
       "Hero"
     ],
     "uniques": [
-      "Hero",
       "Uncapturable",
       "Limited to [1] per Civilization",
       "Only available <if [Wilderness Cairn] is constructed>",
@@ -1533,7 +1521,6 @@
       "Terror of Darkness"
     ],
     "uniques": [
-      "Hero",
       "Uncapturable",
       "Limited to [1] per Civilization",
       "Only available <if [Hall of Dark Captains] is constructed>",
@@ -1552,7 +1539,6 @@
       "Terror of Darkness"
     ],
     "uniques": [
-      "Hero",
       "Uncapturable",
       "Limited to [1] per Civilization",
       "Only available <if [Hall of Dark Captains] is constructed>",
@@ -1571,7 +1557,6 @@
       "Bane of Shadow"
     ],
     "uniques": [
-      "Hero",
       "Uncapturable",
       "Limited to [1] per Civilization",
       "Only available <if [Wilderness Cairn] is constructed>",
@@ -1589,11 +1574,10 @@
       "Hero"
     ],
     "uniques": [
-      "Hero",
       "Uncapturable",
       "Limited to [1] per Civilization",
       "Only available <if [Council of the Istari] is constructed>",
-      "Only available <for [Hobbits] Civilizations>",
+      "Only available <if [Kindred of Hobbits] is constructed>",
       "All adjacent units heal [+10] HP when healing",
       "[+25]% Strength <when defending>"
     ]

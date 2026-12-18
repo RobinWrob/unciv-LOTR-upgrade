@@ -1,6 +1,6 @@
 [
   {
-    "name": "Settler",
+    "name": "Pilgrim",
     "baseHappiness": 15,
     "extraHappinessPerLuxury": 1,
     "researchCostModifier": 0.9,
@@ -12,7 +12,10 @@
     "unhappinessModifier": 0.4,
     "barbarianBonus": 0.75,
     "barbarianSpawnDelay": 8,
-    "playerBonusStartingUnits": ["Settler", "Worker"],
+    "playerBonusStartingUnits": [
+      "Settler",
+      "Worker"
+    ],
     "aiCityGrowthModifier": 1.6,
     "aiUnitCostModifier": 1.75,
     "aiBuildingCostModifier": 1.6,
@@ -132,8 +135,12 @@
     "aiBuildingMaintenanceModifier": 0.85,
     "aiUnitMaintenanceModifier": 0.85,
     "aiUnitSupplyModifier": 0.2,
-    "aiFreeTechs": ["Hearthcraft"],
-    "aiMajorCivBonusStartingUnits": ["Warrior"],
+    "aiFreeTechs": [
+      "Hearthcraft"
+    ],
+    "aiMajorCivBonusStartingUnits": [
+      "Warrior"
+    ],
     "aiCityStateBonusStartingUnits": [],
     "aiUnhappinessModifier": 0.9,
     "turnBarbariansCanEnterPlayerTiles": 30,
@@ -160,9 +167,17 @@
     "aiBuildingMaintenanceModifier": 0.8,
     "aiUnitMaintenanceModifier": 0.8,
     "aiUnitSupplyModifier": 0.3,
-    "aiFreeTechs": ["Hearthcraft", "Herding"],
-    "aiMajorCivBonusStartingUnits": ["Warrior", "Scout"],
-    "aiCityStateBonusStartingUnits": ["Warrior"],
+    "aiFreeTechs": [
+      "Hearthcraft",
+      "Herding"
+    ],
+    "aiMajorCivBonusStartingUnits": [
+      "Warrior",
+      "Scout"
+    ],
+    "aiCityStateBonusStartingUnits": [
+      "Warrior"
+    ],
     "aiUnhappinessModifier": 0.85,
     "turnBarbariansCanEnterPlayerTiles": 25,
     "clearBarbarianCampReward": 25
@@ -188,9 +203,20 @@
     "aiBuildingMaintenanceModifier": 0.65,
     "aiUnitMaintenanceModifier": 0.65,
     "aiUnitSupplyModifier": 0.4,
-    "aiFreeTechs": ["Hearthcraft", "Herding", "Stone-hewing"],
-    "aiMajorCivBonusStartingUnits": ["Warrior", "Warrior", "Scout", "Worker"],
-    "aiCityStateBonusStartingUnits": ["Warrior"],
+    "aiFreeTechs": [
+      "Hearthcraft",
+      "Herding",
+      "Stone-hewing"
+    ],
+    "aiMajorCivBonusStartingUnits": [
+      "Warrior",
+      "Warrior",
+      "Scout",
+      "Worker"
+    ],
+    "aiCityStateBonusStartingUnits": [
+      "Warrior"
+    ],
     "aiUnhappinessModifier": 0.75,
     "turnBarbariansCanEnterPlayerTiles": 20,
     "clearBarbarianCampReward": 25
@@ -216,9 +242,23 @@
     "aiBuildingMaintenanceModifier": 0.5,
     "aiUnitMaintenanceModifier": 0.5,
     "aiUnitSupplyModifier": 0.5,
-    "aiFreeTechs": ["Hearthcraft", "Herding", "Stone-hewing", "Woodcraft"],
-    "aiMajorCivBonusStartingUnits": ["Settler", "Warrior", "Warrior", "Scout", "Worker"],
-    "aiCityStateBonusStartingUnits": ["Warrior", "Warrior"],
+    "aiFreeTechs": [
+      "Hearthcraft",
+      "Herding",
+      "Stone-hewing",
+      "Woodcraft"
+    ],
+    "aiMajorCivBonusStartingUnits": [
+      "Settler",
+      "Warrior",
+      "Warrior",
+      "Scout",
+      "Worker"
+    ],
+    "aiCityStateBonusStartingUnits": [
+      "Warrior",
+      "Warrior"
+    ],
     "aiUnhappinessModifier": 0.6,
     "turnBarbariansCanEnterPlayerTiles": 10,
     "clearBarbarianCampReward": 25

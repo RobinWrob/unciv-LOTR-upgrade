@@ -7,11 +7,9 @@
     "gold": 3,
     "culture": 1,
     "cityStrength": 3,
-    "cost": 1,
+    "cost": 0,
     "uniques": [
-      "Indicates the capital city",
-      "Irremovable",
-      "Unbuildable"
+      "Indicates the capital city"
     ]
   },
   {
@@ -875,7 +873,7 @@
     "maintenance": 1,
     "requiredTech": "Elven Lore",
     "uniques": [
-      "Only available <for [Free Peoples] Civilizations>",
+      "Only available <if [Banner of the Free Peoples] is constructed>",
       "[Military] Units adjacent to this city heal [10] HP per turn when healing"
     ]
   },
@@ -887,7 +885,7 @@
     "maintenance": 1,
     "requiredTech": "Beacon Networks",
     "uniques": [
-      "Only available <for [Free Peoples] Civilizations>",
+      "Only available <if [Banner of the Free Peoples] is constructed>",
       "[+15]% Production when constructing [Military] units [in this city]"
     ]
   },
@@ -899,7 +897,7 @@
     "maintenance": 2,
     "requiredTech": "Lore-mastery",
     "uniques": [
-      "Only available <for [Free Peoples] Civilizations>",
+      "Only available <if [Banner of the Free Peoples] is constructed>",
       "[+15]% Great Person generation [in this city]"
     ]
   },
@@ -909,7 +907,7 @@
     "cost": 90,
     "requiredTech": "Masonry",
     "uniques": [
-      "Only available <for [Shadow] Civilizations>",
+      "Only available <if [Banner of the Shadow] is constructed>",
       "[+15]% Production when constructing [Land] units [in this city]"
     ]
   },
@@ -923,7 +921,7 @@
     "maintenance": 2,
     "requiredTech": "Deep Mining",
     "uniques": [
-      "Only available <for [Shadow] Civilizations>",
+      "Only available <if [Banner of the Shadow] is constructed>",
       "[+20]% Production when constructing [Melee] units [in this city]"
     ]
   },
@@ -935,7 +933,7 @@
     "maintenance": 2,
     "requiredTech": "Dark Sorcery",
     "uniques": [
-      "Only available <for [Shadow] Civilizations>",
+      "Only available <if [Banner of the Shadow] is constructed>",
       "New [Military] units start with [15] XP [in this city]"
     ]
   },
@@ -947,7 +945,7 @@
     "maintenance": 1,
     "requiredTech": "Masonry",
     "uniques": [
-      "Only available <for [Independent] Civilizations>",
+      "Only available <if [Banner of the Independent] is constructed>",
       "[+15]% Production when constructing [Land] units [in this city]"
     ]
   },
@@ -961,7 +959,7 @@
     "cost": 130,
     "requiredTech": "Trade Guilds",
     "uniques": [
-      "Only available <for [Independent] Civilizations>"
+      "Only available <if [Banner of the Independent] is constructed>"
     ]
   },
   {
@@ -971,7 +969,7 @@
     "maintenance": 1,
     "requiredTech": "Knighthood",
     "uniques": [
-      "Only available <for [Independent] Civilizations>",
+      "Only available <if [Banner of the Independent] is constructed>",
       "New [Military] units start with [15] XP [in this city]",
       "[Gold] cost of purchasing [Military] units [-15]%"
     ]
@@ -984,7 +982,7 @@
     "cost": 280,
     "requiredTech": "Elven Lore",
     "uniques": [
-      "Only available <for [Free Peoples] Civilizations>",
+      "Only available <if [Banner of the Free Peoples] is constructed>",
       "[+15]% growth [in all cities]",
       "Empire enters golden age"
     ]
@@ -1045,7 +1043,7 @@
     ]
   },
   {
-    "name": "Minas Tirith",
+    "name": "White Citadel of Minas Tirith",
     "isWonder": true,
     "cityStrength": 15,
     "cityHealth": 100,
@@ -1053,12 +1051,12 @@
     "cost": 620,
     "requiredTech": "High Architecture",
     "uniques": [
-      "Only available <for [Free Peoples] Civilizations>",
+      "Only available <if [Banner of the Free Peoples] is constructed>",
       "[+25]% City Strength from defensive buildings"
     ]
   },
   {
-    "name": "Orthanc",
+    "name": "Black Spire of Orthanc",
     "isWonder": true,
     "cityStrength": 10,
     "production": 5,
@@ -1066,12 +1064,12 @@
     "cost": 600,
     "requiredTech": "Black Powder",
     "uniques": [
-      "Only available <for [Shadow] Civilizations>",
+      "Only available <if [Banner of the Shadow] is constructed>",
       "[+20]% [Production] [in capital]"
     ]
   },
   {
-    "name": "Barad-dur",
+    "name": "Great Eye of Barad-dur",
     "isWonder": true,
     "cityStrength": 15,
     "cityHealth": 100,
@@ -1079,7 +1077,7 @@
     "cost": 650,
     "requiredTech": "Dark Sorcery",
     "uniques": [
-      "Only available <for [Shadow] Civilizations>",
+      "Only available <if [Banner of the Shadow] is constructed>",
       "[+25]% Production when constructing [Military] units [in all cities]"
     ]
   },
@@ -1102,7 +1100,7 @@
     "cost": 180,
     "requiredTech": "Elven Lore",
     "uniques": [
-      "Only available <for [Free Peoples] Civilizations>"
+      "Only available <if [Banner of the Free Peoples] is constructed>"
     ]
   },
   {
@@ -1113,8 +1111,8 @@
     "cost": 220,
     "requiredTech": "Knighthood",
     "uniques": [
-      "Only available <for [Free Peoples] Civilizations>",
-      "Only available <for [Men] Civilizations>"
+      "Only available <if [Banner of the Free Peoples] is constructed>",
+      "Only available <if [Kindred of Men] is constructed>"
     ]
   },
   {
@@ -1125,7 +1123,7 @@
     "cost": 220,
     "requiredTech": "Lore-mastery",
     "uniques": [
-      "Only available <for [Elves] Civilizations>"
+      "Only available <if [Kindred of Elves] is constructed>"
     ]
   },
   {
@@ -1136,7 +1134,7 @@
     "cost": 200,
     "requiredTech": "Deep Mining",
     "uniques": [
-      "Only available <for [Dwarves] Civilizations>"
+      "Only available <if [Kindred of Dwarves] is constructed>"
     ]
   },
   {
@@ -1147,7 +1145,7 @@
     "cost": 260,
     "requiredTech": "Dark Sorcery",
     "uniques": [
-      "Only available <for [Shadow] Civilizations>"
+      "Only available <if [Banner of the Shadow] is constructed>"
     ]
   },
   {
@@ -1158,7 +1156,7 @@
     "cost": 200,
     "requiredTech": "Fealty & Law",
     "uniques": [
-      "Only available <for [Independent] Civilizations>"
+      "Only available <if [Banner of the Independent] is constructed>"
     ]
   },
   {
@@ -1169,7 +1167,70 @@
     "cost": 210,
     "requiredTech": "Knighthood",
     "uniques": [
-      "Only available <for [Shadow] Civilizations>"
+      "Only available <if [Banner of the Shadow] is constructed>"
+    ]
+  },
+  {
+    "name": "Banner of the Free Peoples",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Unsellable",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Banner of the Shadow",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Unsellable",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Banner of the Independent",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Unsellable",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Kindred of Men",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Unsellable",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Kindred of Elves",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Unsellable",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Kindred of Dwarves",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Unsellable",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Kindred of Hobbits",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Unsellable",
+      "Will not be displayed in Civilopedia"
     ]
   }
 ]

@@ -4,65 +4,111 @@
     "type": "Water",
     "food": 1,
     "gold": 1,
-    "RGB": [33, 66, 108]
+    "RGB": [
+      33,
+      66,
+      108
+    ]
   },
   {
     "name": "Coast",
     "type": "Water",
     "food": 1,
     "gold": 1,
-    "RGB": [62, 114, 165],
-    "uniques": ["Considered [Desirable] when determining start locations"]
+    "RGB": [
+      62,
+      114,
+      165
+    ],
+    "uniques": [
+      "Considered [Desirable] when determining start locations"
+    ]
   },
   {
     "name": "Grassland",
     "type": "Land",
     "food": 2,
-    "RGB": [95, 163, 72]
+    "RGB": [
+      95,
+      163,
+      72
+    ]
   },
   {
     "name": "Plains",
     "type": "Land",
     "food": 1,
     "production": 1,
-    "RGB": [168, 170, 92]
+    "RGB": [
+      168,
+      170,
+      92
+    ]
   },
   {
     "name": "Mordor Plains",
     "type": "Land",
     "production": 2,
-    "RGB": [74, 62, 58]
+    "RGB": [
+      74,
+      62,
+      58
+    ]
   },
   {
     "name": "Tundra",
     "type": "Land",
     "food": 1,
-    "RGB": [150, 165, 160]
+    "RGB": [
+      150,
+      165,
+      160
+    ]
   },
   {
     "name": "Desert",
     "type": "Land",
-    "RGB": [224, 206, 148]
+    "RGB": [
+      224,
+      206,
+      148
+    ]
   },
   {
     "name": "Lakes",
     "type": "Water",
     "food": 2,
     "gold": 1,
-    "RGB": [62, 134, 185],
-    "uniques": ["Fresh water"]
+    "RGB": [
+      62,
+      134,
+      185
+    ],
+    "uniques": [
+      "Fresh water"
+    ]
   },
   {
     "name": "Mountain",
     "type": "Land",
     "impassable": true,
-    "RGB": [110, 105, 100],
-    "uniques": ["Rough terrain"]
+    "RGB": [
+      110,
+      105,
+      100
+    ],
+    "uniques": [
+      "Rough terrain"
+    ]
   },
   {
     "name": "Snow",
     "type": "Land",
-    "RGB": [235, 242, 245]
+    "RGB": [
+      235,
+      242,
+      245
+    ]
   },
   {
     "name": "Hill",
@@ -71,9 +117,23 @@
     "movementCost": 2,
     "overrideStats": true,
     "defenceBonus": 0.25,
-    "occursOn": ["Grassland", "Plains", "Mordor Plains", "Desert", "Tundra", "Snow"],
-    "RGB": [132, 116, 86],
-    "uniques": ["Rough terrain", "Has an elevation of [1] for visibility calculations"]
+    "occursOn": [
+      "Grassland",
+      "Plains",
+      "Mordor Plains",
+      "Desert",
+      "Tundra",
+      "Snow"
+    ],
+    "RGB": [
+      132,
+      116,
+      86
+    ],
+    "uniques": [
+      "Rough terrain",
+      "Has an elevation of [1] for visibility calculations"
+    ]
   },
   {
     "name": "Forest",
@@ -83,9 +143,21 @@
     "movementCost": 2,
     "overrideStats": true,
     "defenceBonus": 0.25,
-    "occursOn": ["Tundra", "Plains", "Grassland", "Hill"],
-    "RGB": [44, 102, 52],
-    "uniques": ["Rough terrain", "Provides a one-time bonus of [+20 Production] to the closest city when cut down"]
+    "occursOn": [
+      "Tundra",
+      "Plains",
+      "Grassland",
+      "Hill"
+    ],
+    "RGB": [
+      44,
+      102,
+      52
+    ],
+    "uniques": [
+      "Rough terrain",
+      "Provides a one-time bonus of [+20 Production] to the closest city when cut down"
+    ]
   },
   {
     "name": "Jungle",
@@ -94,9 +166,18 @@
     "movementCost": 2,
     "overrideStats": true,
     "defenceBonus": 0.25,
-    "occursOn": ["Plains", "Hill"],
-    "RGB": [38, 92, 42],
-    "uniques": ["Rough terrain"]
+    "occursOn": [
+      "Plains",
+      "Hill"
+    ],
+    "RGB": [
+      38,
+      92,
+      42
+    ],
+    "uniques": [
+      "Rough terrain"
+    ]
   },
   {
     "name": "Marsh",
@@ -104,39 +185,73 @@
     "food": -1,
     "movementCost": 2,
     "defenceBonus": -0.15,
-    "occursOn": ["Grassland"],
-    "RGB": [86, 112, 82]
+    "occursOn": [
+      "Grassland"
+    ],
+    "RGB": [
+      86,
+      112,
+      82
+    ]
   },
   {
     "name": "Oasis",
     "type": "TerrainFeature",
     "food": 3,
     "gold": 1,
-    "occursOn": ["Desert"],
-    "RGB": [108, 178, 128],
-    "uniques": ["Fresh water", "Rare feature"]
+    "occursOn": [
+      "Desert"
+    ],
+    "RGB": [
+      108,
+      178,
+      128
+    ],
+    "uniques": [
+      "Fresh water",
+      "Rare feature"
+    ]
   },
   {
     "name": "Flood plains",
     "type": "TerrainFeature",
     "food": 2,
-    "occursOn": ["Desert"],
-    "RGB": [154, 178, 98]
+    "occursOn": [
+      "Desert"
+    ],
+    "RGB": [
+      154,
+      178,
+      98
+    ]
   },
   {
     "name": "Ice",
     "type": "TerrainFeature",
     "impassable": true,
-    "occursOn": ["Ocean", "Coast"],
-    "RGB": [215, 232, 240]
+    "occursOn": [
+      "Ocean",
+      "Coast"
+    ],
+    "RGB": [
+      215,
+      232,
+      240
+    ]
   },
   {
     "name": "Atoll",
     "type": "TerrainFeature",
     "food": 1,
     "production": 1,
-    "occursOn": ["Coast"],
-    "RGB": [95, 168, 152]
+    "occursOn": [
+      "Coast"
+    ],
+    "RGB": [
+      95,
+      168,
+      152
+    ]
   },
   {
     "name": "Mount Doom",
@@ -144,10 +259,17 @@
     "production": 4,
     "science": 3,
     "turnsInto": "Mountain",
-    "occursOn": ["Mordor Plains", "Plains", "Hill"],
+    "occursOn": [
+      "Mordor Plains",
+      "Plains",
+      "Hill"
+    ],
     "impassable": true,
     "weight": 10,
-    "uniques": ["Must be adjacent to [1] to [6] [Land] tiles"]
+    "uniques": [
+      "Must be adjacent to [1] to [6] [Land] tiles"
+    ],
+    "unbuildable": true
   },
   {
     "name": "The Lonely Mountain",
@@ -155,21 +277,34 @@
     "production": 3,
     "gold": 5,
     "turnsInto": "Mountain",
-    "occursOn": ["Plains", "Tundra", "Hill"],
+    "occursOn": [
+      "Plains",
+      "Tundra",
+      "Hill"
+    ],
     "impassable": true,
     "weight": 10,
-    "uniques": ["Must be adjacent to [1] to [6] [Land] tiles"]
+    "uniques": [
+      "Must be adjacent to [1] to [6] [Land] tiles"
+    ],
+    "unbuildable": true
   },
   {
     "name": "Mount Weathertop",
     "type": "NaturalWonder",
     "culture": 3,
     "faith": 3,
-    "turnsInto": "Hill",
-    "occursOn": ["Grassland", "Plains"],
+    "turnsInto": "Mountain",
+    "occursOn": [
+      "Grassland",
+      "Plains"
+    ],
     "impassable": true,
     "weight": 10,
-    "uniques": ["Must be adjacent to [1] to [6] [Land] tiles"]
+    "uniques": [
+      "Must be adjacent to [1] to [6] [Land] tiles"
+    ],
+    "unbuildable": true
   },
   {
     "name": "Caradhras",
@@ -177,10 +312,17 @@
     "production": 4,
     "faith": 3,
     "turnsInto": "Mountain",
-    "occursOn": ["Tundra", "Snow", "Hill"],
+    "occursOn": [
+      "Tundra",
+      "Snow",
+      "Hill"
+    ],
     "impassable": true,
     "weight": 10,
-    "uniques": ["Must be adjacent to [1] to [6] [Land] tiles"]
+    "uniques": [
+      "Must be adjacent to [1] to [6] [Land] tiles"
+    ],
+    "unbuildable": true
   },
   {
     "name": "Argonath",
@@ -188,10 +330,16 @@
     "culture": 4,
     "gold": 3,
     "turnsInto": "Mountain",
-    "occursOn": ["Grassland", "Plains"],
+    "occursOn": [
+      "Grassland",
+      "Plains"
+    ],
     "impassable": true,
     "weight": 10,
-    "uniques": ["Must be adjacent to [1] to [6] [Land] tiles"]
+    "uniques": [
+      "Must be adjacent to [1] to [6] [Land] tiles"
+    ],
+    "unbuildable": true
   },
   {
     "name": "Mirror of Kheled-zaram",
@@ -199,10 +347,18 @@
     "science": 4,
     "faith": 4,
     "turnsInto": "Lakes",
-    "occursOn": ["Tundra", "Plains", "Grassland"],
+    "occursOn": [
+      "Tundra",
+      "Plains",
+      "Grassland"
+    ],
     "impassable": true,
     "weight": 10,
-    "uniques": ["Fresh water", "Must be adjacent to [1] to [6] [Land] tiles"]
+    "uniques": [
+      "Fresh water",
+      "Must be adjacent to [1] to [6] [Land] tiles"
+    ],
+    "unbuildable": true
   },
   {
     "name": "Taniquetil Spire",
@@ -210,10 +366,17 @@
     "faith": 6,
     "culture": 2,
     "turnsInto": "Mountain",
-    "occursOn": ["Plains", "Grassland", "Tundra"],
+    "occursOn": [
+      "Plains",
+      "Grassland",
+      "Tundra"
+    ],
     "impassable": true,
     "weight": 8,
-    "uniques": ["Must be adjacent to [1] to [6] [Land] tiles"]
+    "uniques": [
+      "Must be adjacent to [1] to [6] [Land] tiles"
+    ],
+    "unbuildable": true
   },
   {
     "name": "White Tree Glade",
@@ -221,10 +384,16 @@
     "food": 3,
     "culture": 4,
     "turnsInto": "Grassland",
-    "occursOn": ["Grassland", "Plains"],
+    "occursOn": [
+      "Grassland",
+      "Plains"
+    ],
     "impassable": true,
     "weight": 8,
-    "uniques": ["Must be adjacent to [1] to [6] [Land] tiles"]
+    "uniques": [
+      "Must be adjacent to [1] to [6] [Land] tiles"
+    ],
+    "unbuildable": true
   },
   {
     "name": "Fangorn Heartwood",
@@ -232,21 +401,33 @@
     "food": 3,
     "production": 3,
     "faith": 2,
-    "turnsInto": "Forest",
-    "occursOn": ["Grassland", "Plains"],
+    "turnsInto": "Grassland",
+    "occursOn": [
+      "Grassland",
+      "Plains"
+    ],
     "impassable": true,
     "weight": 10,
-    "uniques": ["Must be adjacent to [1] to [6] [Land] tiles"]
+    "uniques": [
+      "Must be adjacent to [1] to [6] [Land] tiles"
+    ],
+    "unbuildable": true
   },
   {
     "name": "Dead Marshes",
     "type": "NaturalWonder",
     "science": 3,
     "faith": 4,
-    "turnsInto": "Marsh",
-    "occursOn": ["Grassland", "Mordor Plains"],
+    "turnsInto": "Plains",
+    "occursOn": [
+      "Grassland",
+      "Mordor Plains"
+    ],
     "impassable": true,
     "weight": 10,
-    "uniques": ["Must be adjacent to [1] to [6] [Land] tiles"]
+    "uniques": [
+      "Must be adjacent to [1] to [6] [Land] tiles"
+    ],
+    "unbuildable": true
   }
 ]

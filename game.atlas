@@ -4,1863 +4,1311 @@ size: 2048, 2048
 format: RGBA8888
 filter: MipMapLinearLinear, MipMapLinearLinear
 repeat: none
-UnitIcons/Wormtongue
+BuildingIcons/Citadel of Dark Champions
   rotate: false
   xy: 2, 2
-  size: 780, 780
-  orig: 780, 780
-  offset: 0, 0
-  index: -1
-BuildingIcons/Summon Smaug
-  rotate: false
-  xy: 784, 2
   size: 250, 250
   orig: 250, 250
   offset: 0, 0
   index: -1
-UnitIcons/Smaug
+UnitIcons/Smaug the Golden
   rotate: false
-  xy: 1036, 2
+  xy: 254, 2
   size: 250, 250
   orig: 250, 250
   offset: 0, 0
   index: -1
-UnitIcons/Warg Rider
+UnitIcons/Warg-rider
   rotate: false
-  xy: 1288, 2
+  xy: 506, 2
   size: 238, 238
   orig: 238, 238
   offset: 0, 0
   index: -1
-UnitIcons/Watchtower Guard
+BuildingIcons/Beacon Tower
   rotate: false
-  xy: 1528, 2
-  size: 225, 225
-  orig: 225, 225
-  offset: 0, 0
-  index: -1
-BuildingIcons/Barricade
-  rotate: false
-  xy: 1755, 2
+  xy: 746, 2
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
-BuildingIcons/Barrow
+BuildingIcons/Dark Forge
   rotate: false
-  xy: 2, 784
-  size: 200, 200
-  orig: 200, 200
-  offset: 0, 0
-  index: -1
-BuildingIcons/Black Ice Walls
-  rotate: false
-  xy: 204, 784
+  xy: 948, 2
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 BuildingIcons/Elvenking's Halls
   rotate: false
-  xy: 406, 784
+  xy: 1150, 2
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
-BuildingIcons/Eregion Forge
+BuildingIcons/Forge of Ost-in-Edhil
   rotate: false
-  xy: 608, 784
+  xy: 1352, 2
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
-BuildingIcons/Furnace
+BuildingIcons/Hill-fort
   rotate: false
-  xy: 810, 784
+  xy: 1554, 2
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
-BuildingIcons/Lockholes
+BuildingIcons/Iron Crown Citadel
   rotate: false
-  xy: 1012, 784
+  xy: 1756, 2
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
-BuildingIcons/Mearas Stable
+BuildingIcons/Mead Hall
   rotate: false
-  xy: 1214, 784
+  xy: 2, 254
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
-BuildingIcons/Oath of the Mountain
+BuildingIcons/Wilderness Cairn
   rotate: false
-  xy: 1416, 784
-  size: 200, 200
-  orig: 200, 200
-  offset: 0, 0
-  index: -1
-BuildingIcons/Stone of Erech
-  rotate: false
-  xy: 1618, 784
-  size: 200, 200
-  orig: 200, 200
-  offset: 0, 0
-  index: -1
-BuildingIcons/Watchtower
-  rotate: false
-  xy: 1820, 784
-  size: 200, 200
-  orig: 200, 200
-  offset: 0, 0
-  index: -1
-ImprovementIcons/Encampment
-  rotate: false
-  xy: 2, 986
+  xy: 204, 254
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 ImprovementIcons/Mallorn Grove
   rotate: false
-  xy: 204, 986
-  size: 200, 200
-  orig: 200, 200
-  offset: 0, 0
-  index: -1
-ImprovementIcons/Mill
-  rotate: false
-  xy: 406, 986
+  xy: 406, 254
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 ImprovementIcons/Pipe Weed Farm
   rotate: false
-  xy: 608, 986
+  xy: 608, 254
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 NationIcons/Angband
   rotate: false
-  xy: 810, 986
+  xy: 810, 254
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 NationIcons/Angmar
   rotate: false
-  xy: 1012, 986
+  xy: 1012, 254
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 NationIcons/Arnor
   rotate: false
-  xy: 1214, 986
+  xy: 1214, 254
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 NationIcons/Blue Mountains
   rotate: false
-  xy: 1416, 986
+  xy: 1416, 254
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 NationIcons/Corsairs of Umbar
   rotate: false
-  xy: 1618, 986
+  xy: 1618, 254
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 NationIcons/Dale & Lake-town
   rotate: false
-  xy: 1820, 986
+  xy: 1820, 254
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 NationIcons/Dol Guldur
   rotate: false
-  xy: 2, 1188
+  xy: 2, 456
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 NationIcons/Doriath
   rotate: false
-  xy: 204, 1188
+  xy: 204, 456
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 NationIcons/Dunland
   rotate: false
-  xy: 406, 1188
-  size: 200, 200
-  orig: 200, 200
-  offset: 0, 0
-  index: -1
-NationIcons/Dwarves
-  rotate: false
-  xy: 608, 1188
+  xy: 406, 456
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 NationIcons/Easterlings of Rhun
   rotate: false
-  xy: 810, 1188
+  xy: 608, 456
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 NationIcons/Erebor
   rotate: false
-  xy: 1012, 1188
+  xy: 810, 456
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 NationIcons/Eregion
   rotate: false
-  xy: 1214, 1188
-  size: 200, 200
-  orig: 200, 200
-  offset: 0, 0
-  index: -1
-NationIcons/Goblins
-  rotate: false
-  xy: 1416, 1188
+  xy: 1012, 456
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 NationIcons/Gondor
   rotate: false
-  xy: 1618, 1188
+  xy: 1214, 456
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 NationIcons/Gundabad
   rotate: false
-  xy: 1820, 1188
-  size: 200, 200
-  orig: 200, 200
-  offset: 0, 0
-  index: -1
-NationIcons/Harad
-  rotate: false
-  xy: 2, 1390
+  xy: 1416, 456
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 NationIcons/Haradrim
   rotate: false
-  xy: 204, 1390
+  xy: 1618, 456
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 NationIcons/House of Beorn
   rotate: false
-  xy: 406, 1390
+  xy: 1820, 456
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 NationIcons/Iron Hills
   rotate: false
-  xy: 608, 1390
+  xy: 2, 658
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 NationIcons/Isengard
   rotate: false
-  xy: 810, 1390
+  xy: 204, 658
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 NationIcons/Khazad-dum
   rotate: false
-  xy: 1012, 1390
+  xy: 406, 658
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 NationIcons/Lindon
   rotate: false
-  xy: 1214, 1390
+  xy: 608, 658
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 NationIcons/Lothlorien
   rotate: false
-  xy: 1416, 1390
+  xy: 810, 658
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 NationIcons/Mordor
   rotate: false
-  xy: 1618, 1390
-  size: 200, 200
-  orig: 200, 200
-  offset: 0, 0
-  index: -1
-NationIcons/Noldor Elves
-  rotate: false
-  xy: 1820, 1390
+  xy: 1012, 658
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 NationIcons/Noldor of Gondolin
   rotate: false
-  xy: 2, 1592
+  xy: 1214, 658
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 NationIcons/Numenor
   rotate: false
-  xy: 204, 1592
+  xy: 1416, 658
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 NationIcons/Red Mountains
   rotate: false
-  xy: 406, 1592
-  size: 200, 200
-  orig: 200, 200
-  offset: 0, 0
-  index: -1
-NationIcons/Rhun
-  rotate: false
-  xy: 608, 1592
+  xy: 1618, 658
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 NationIcons/Rivendell
   rotate: false
-  xy: 810, 1592
+  xy: 1820, 658
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 NationIcons/Rohan
   rotate: false
-  xy: 1012, 1592
+  xy: 2, 860
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 NationIcons/Shelob's Brood
   rotate: false
-  xy: 1214, 1592
-  size: 200, 200
-  orig: 200, 200
-  offset: 0, 0
-  index: -1
-NationIcons/Sindar Elves
-  rotate: false
-  xy: 1416, 1592
+  xy: 204, 860
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 NationIcons/The Faithful
   rotate: false
-  xy: 1618, 1592
+  xy: 406, 860
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 NationIcons/The Shire
   rotate: false
-  xy: 1820, 1592
+  xy: 608, 860
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 NationIcons/The Southlands
   rotate: false
-  xy: 2, 1794
+  xy: 810, 860
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 NationIcons/Variags of Khand
   rotate: false
-  xy: 204, 1794
+  xy: 1012, 860
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 NationIcons/Woodland Realm
   rotate: false
-  xy: 406, 1794
+  xy: 1214, 860
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 NationIcons/Woses
   rotate: false
-  xy: 608, 1794
+  xy: 1416, 860
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 ResourceIcons/Mithril
   rotate: false
-  xy: 810, 1794
+  xy: 1618, 860
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
-UnitIcons/Axe Thrower
+UnitIcons/Beorning Axe-bearer
   rotate: false
-  xy: 1012, 1794
+  xy: 1820, 860
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
-UnitIcons/Barricade Archer
+UnitIcons/Bounder
   rotate: false
-  xy: 1214, 1794
+  xy: 2, 1062
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
-UnitIcons/Battle Troll
+UnitIcons/Dunlending Huscarl
   rotate: false
-  xy: 1416, 1794
+  xy: 204, 1062
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
-UnitIcons/Bear Form
+UnitIcons/Gondolin Blade
   rotate: false
-  xy: 1618, 1794
+  xy: 406, 1062
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
-UnitIcons/Beorning
+UnitIcons/Gwaihir the Windlord
   rotate: false
-  xy: 1820, 1794
+  xy: 608, 1062
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
-
-game2.png
-size: 2048, 2048
-format: RGBA8888
-filter: MipMapLinearLinear, MipMapLinearLinear
-repeat: none
-UnitIcons/Black Numenorean
+UnitIcons/Haradrim Serpent-guard
   rotate: false
-  xy: 2, 2
+  xy: 810, 1062
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
-UnitIcons/Bombardment Archer
+UnitIcons/Khandish Horse-archer
   rotate: false
-  xy: 204, 2
+  xy: 1012, 1062
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
-UnitIcons/Cave Troll
+UnitIcons/Nazgul Fell Beast
   rotate: false
-  xy: 406, 2
+  xy: 1214, 1062
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
-UnitIcons/Dol Amroth Knight
+UnitIcons/Olog-hai
   rotate: false
-  xy: 608, 2
+  xy: 1416, 1062
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
-UnitIcons/Dunlending
+UnitIcons/Orthanc Sapper
   rotate: false
-  xy: 810, 2
-  size: 200, 200
-  orig: 200, 200
-  offset: 0, 0
-  index: -1
-UnitIcons/Easterling
-  rotate: false
-  xy: 1012, 2
-  size: 200, 200
-  orig: 200, 200
-  offset: 0, 0
-  index: -1
-UnitIcons/Ent
-  rotate: false
-  xy: 1214, 2
-  size: 200, 200
-  orig: 200, 200
-  offset: 0, 0
-  index: -1
-UnitIcons/Explosive Mine
-  rotate: false
-  xy: 1416, 2
-  size: 200, 200
-  orig: 200, 200
-  offset: 0, 0
-  index: -1
-UnitIcons/Great Eagle
-  rotate: false
-  xy: 1618, 2
-  size: 200, 200
-  orig: 200, 200
-  offset: 0, 0
-  index: -1
-UnitIcons/Haradrim Archer
-  rotate: false
-  xy: 1820, 2
-  size: 200, 200
-  orig: 200, 200
-  offset: 0, 0
-  index: -1
-UnitIcons/Haradrim Lancer
-  rotate: false
-  xy: 2, 204
-  size: 200, 200
-  orig: 200, 200
-  offset: 0, 0
-  index: -1
-UnitIcons/Lightning Bolt
-  rotate: false
-  xy: 204, 204
-  size: 200, 200
-  orig: 200, 200
-  offset: 0, 0
-  index: -1
-UnitIcons/Man of the Mountains FA
-  rotate: false
-  xy: 406, 204
-  size: 200, 200
-  orig: 200, 200
-  offset: 0, 0
-  index: -1
-UnitIcons/Man of the Mountains SA
-  rotate: false
-  xy: 608, 204
-  size: 200, 200
-  orig: 200, 200
-  offset: 0, 0
-  index: -1
-UnitIcons/Mirkwood Spider
-  rotate: false
-  xy: 810, 204
-  size: 200, 200
-  orig: 200, 200
-  offset: 0, 0
-  index: -1
-UnitIcons/Mumakil Tower Archer
-  rotate: false
-  xy: 1012, 204
-  size: 200, 200
-  orig: 200, 200
-  offset: 0, 0
-  index: -1
-UnitIcons/Nazgul
-  rotate: false
-  xy: 1214, 204
-  size: 200, 200
-  orig: 200, 200
-  offset: 0, 0
-  index: -1
-UnitIcons/Nazgul-Fellbeast
-  rotate: false
-  xy: 1416, 204
-  size: 200, 200
-  orig: 200, 200
-  offset: 0, 0
-  index: -1
-UnitIcons/Noldor Warrior
-  rotate: false
-  xy: 1618, 204
-  size: 200, 200
-  orig: 200, 200
-  offset: 0, 0
-  index: -1
-UnitIcons/Noldor Warriors
-  rotate: false
-  xy: 1820, 204
-  size: 200, 200
-  orig: 200, 200
-  offset: 0, 0
-  index: -1
-UnitIcons/Primitive Bomb
-  rotate: false
-  xy: 2, 406
+  xy: 1618, 1062
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Rivendell Lancer
   rotate: false
-  xy: 204, 406
+  xy: 1820, 1062
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
-UnitIcons/Scavenger
+UnitIcons/Skin-changer
   rotate: false
-  xy: 406, 406
+  xy: 2, 1264
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
-UnitIcons/Shirriff
+UnitIcons/Swan Knight of Dol Amroth
   rotate: false
-  xy: 608, 406
-  size: 200, 200
-  orig: 200, 200
-  offset: 0, 0
-  index: -1
-UnitIcons/Spider Rider
-  rotate: false
-  xy: 810, 406
-  size: 200, 200
-  orig: 200, 200
-  offset: 0, 0
-  index: -1
-UnitIcons/Strider
-  rotate: false
-  xy: 1012, 406
+  xy: 204, 1264
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Tower Guard
   rotate: false
-  xy: 1214, 406
+  xy: 406, 1264
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
-UnitIcons/Uruk-Hai
+UnitIcons/Uruk-hai Berserker
   rotate: false
-  xy: 1416, 406
+  xy: 608, 1264
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
-UnitIcons/Wainrider
+UnitIcons/Wainrider Kataphrakt
   rotate: false
-  xy: 1618, 406
+  xy: 810, 1264
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
-UnitIcons/watcher
+UnitIcons/Web-stalker
   rotate: false
-  xy: 1820, 406
+  xy: 1012, 1264
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
-BuildingIcons/Dwarven Ring1
+UnitIcons/Wraith-knight
   rotate: false
-  xy: 2, 608
+  xy: 1214, 1264
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+BuildingIcons/Council of the Istari
+  rotate: false
+  xy: 1416, 1264
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-BuildingIcons/Dwarven Ring10
+BuildingIcons/Great Forge of the Rings
   rotate: false
-  xy: 104, 608
+  xy: 1518, 1264
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-BuildingIcons/Dwarven Ring11
+BuildingIcons/Hall of Chronicles
   rotate: false
-  xy: 206, 608
+  xy: 1620, 1264
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-BuildingIcons/Dwarven Ring12
+BuildingIcons/Hall of Dark Captains
   rotate: false
-  xy: 308, 608
+  xy: 1722, 1264
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-BuildingIcons/Dwarven Ring13
+BuildingIcons/Hall of Western Kings
   rotate: false
-  xy: 410, 608
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Dwarven Ring14
-  rotate: false
-  xy: 512, 608
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Dwarven Ring15
-  rotate: false
-  xy: 614, 608
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Dwarven Ring16
-  rotate: false
-  xy: 716, 608
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Dwarven Ring17
-  rotate: false
-  xy: 818, 608
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Dwarven Ring18
-  rotate: false
-  xy: 920, 608
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Dwarven Ring19
-  rotate: false
-  xy: 1022, 608
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Dwarven Ring2
-  rotate: false
-  xy: 1124, 608
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Dwarven Ring20
-  rotate: false
-  xy: 1226, 608
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Dwarven Ring21
-  rotate: false
-  xy: 1328, 608
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Dwarven Ring22
-  rotate: false
-  xy: 1430, 608
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Dwarven Ring23
-  rotate: false
-  xy: 1532, 608
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Dwarven Ring24
-  rotate: false
-  xy: 1634, 608
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Dwarven Ring3
-  rotate: false
-  xy: 1736, 608
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Dwarven Ring4
-  rotate: false
-  xy: 1838, 608
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Dwarven Ring5
-  rotate: false
-  xy: 1940, 608
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Dwarven Ring6
-  rotate: false
-  xy: 2, 710
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Dwarven Ring7
-  rotate: false
-  xy: 104, 710
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Dwarven Ring8
-  rotate: false
-  xy: 206, 710
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Dwarven Ring9
-  rotate: false
-  xy: 308, 710
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Elven Ring1
-  rotate: false
-  xy: 410, 710
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Elven Ring2
-  rotate: false
-  xy: 512, 710
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Elven Ring3
-  rotate: false
-  xy: 614, 710
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Men Ring1
-  rotate: false
-  xy: 716, 710
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Men Ring2
-  rotate: false
-  xy: 818, 710
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Men Ring3
-  rotate: false
-  xy: 920, 710
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Men Ring4
-  rotate: false
-  xy: 1022, 710
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Men Ring5
-  rotate: false
-  xy: 1124, 710
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Men Ring6
-  rotate: false
-  xy: 1226, 710
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Men Ring7
-  rotate: false
-  xy: 1328, 710
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Men Ring8
-  rotate: false
-  xy: 1430, 710
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Men Ring9
-  rotate: false
-  xy: 1532, 710
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Summon Aragorn
-  rotate: false
-  xy: 1634, 710
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Summon Azog
-  rotate: false
-  xy: 1736, 710
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Summon Gandalf
-  rotate: false
-  xy: 1838, 710
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Summon Lord Gothmog
-  rotate: false
-  xy: 1940, 710
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Summon Wormtoungue
-  rotate: false
-  xy: 2, 812
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/The Great Archive
-  rotate: false
-  xy: 104, 812
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/The One Ring to rule them all
-  rotate: false
-  xy: 206, 812
+  xy: 1824, 1264
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 ResourceIcons/Bison
   rotate: false
-  xy: 308, 812
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-ResourceIcons/Citrus
-  rotate: false
-  xy: 410, 812
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-ResourceIcons/Cocoa
-  rotate: false
-  xy: 512, 812
+  xy: 1926, 1264
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 ResourceIcons/Copper
   rotate: false
-  xy: 614, 812
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-ResourceIcons/Crab
-  rotate: false
-  xy: 716, 812
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-ResourceIcons/Dwarven Rings
-  rotate: false
-  xy: 818, 812
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-ResourceIcons/Elven Rings
-  rotate: false
-  xy: 920, 812
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-ResourceIcons/Men Rings
-  rotate: false
-  xy: 1022, 812
+  xy: 2, 1466
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 ResourceIcons/Niter
   rotate: false
-  xy: 1124, 812
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-ResourceIcons/Ring
-  rotate: false
-  xy: 1226, 812
+  xy: 104, 1466
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 ResourceIcons/Salt
   rotate: false
-  xy: 1328, 812
+  xy: 206, 1466
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-ResourceIcons/Truffles
+UnitIcons/Aragorn, Strider
   rotate: false
-  xy: 1430, 812
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-UnitIcons/Aragorn
-  rotate: false
-  xy: 1532, 812
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-UnitIcons/Azog
-  rotate: false
-  xy: 1634, 812
+  xy: 308, 1466
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Balrog
   rotate: false
-  xy: 1736, 812
+  xy: 410, 1466
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Black Dromond
+  rotate: false
+  xy: 512, 1466
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Composite Bowman
   rotate: false
-  xy: 1838, 812
+  xy: 614, 1466
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-UnitIcons/Corsair
+UnitIcons/Dunedain Ranger
   rotate: false
-  xy: 1940, 812
+  xy: 716, 1466
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-UnitIcons/Galley
+UnitIcons/Eorlingas Rider
   rotate: false
-  xy: 2, 914
+  xy: 818, 1466
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-UnitIcons/Gandalf, the Grey
+UnitIcons/Gandalf the Grey
   rotate: false
-  xy: 104, 914
+  xy: 920, 1466
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-UnitIcons/Gandalf, the White
+UnitIcons/Ironfoot Phalanx
   rotate: false
-  xy: 206, 914
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-UnitIcons/Goblin Archer
-  rotate: false
-  xy: 308, 914
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-UnitIcons/Guardian
-  rotate: false
-  xy: 410, 914
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-UnitIcons/Ithilien Ranger
-  rotate: false
-  xy: 512, 914
+  xy: 1022, 1466
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Lord Gothmog
   rotate: false
-  xy: 614, 914
+  xy: 1124, 1466
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-UnitIcons/Mirkwood Archer
+UnitIcons/Mirkwood Sentinel
   rotate: false
-  xy: 716, 914
+  xy: 1226, 1466
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Mumakil
   rotate: false
-  xy: 818, 914
+  xy: 1328, 1466
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-UnitIcons/Orc Marauder
+UnitIcons/Narya, Ring of Fire
   rotate: false
-  xy: 920, 914
+  xy: 1430, 1466
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-UnitIcons/Phalanx
+UnitIcons/Nenya, Ring of Water
   rotate: false
-  xy: 1022, 914
+  xy: 1532, 1466
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-UnitIcons/Rhudaur Spearman
+UnitIcons/The Nine Rings
   rotate: false
-  xy: 1124, 914
+  xy: 1634, 1466
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-UnitIcons/Rohirrim
+UnitIcons/The One Ring
   rotate: false
-  xy: 1226, 914
+  xy: 1736, 1466
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-UnitIcons/Rohirrim Archer
+UnitIcons/The Seven Rings
   rotate: false
-  xy: 1328, 914
+  xy: 1838, 1466
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-UnitIcons/Wildman of Dunland
+UnitIcons/Vilya, Ring of Air
   rotate: false
-  xy: 1430, 914
+  xy: 1940, 1466
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-BuildingIcons/Summon Gimli
+UnitIcons/War Galley
   rotate: false
-  xy: 1532, 914
+  xy: 2, 1568
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Hall of Durin's Heirs
+  rotate: false
+  xy: 104, 1568
   size: 75, 75
   orig: 75, 75
   offset: 0, 0
   index: -1
-UnitIcons/Gimli
+UnitIcons/Gimli son of Gloin
   rotate: false
-  xy: 1609, 914
+  xy: 181, 1568
   size: 75, 75
   orig: 75, 75
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Mill
   rotate: false
-  xy: 1686, 914
+  xy: 258, 1568
   size: 32, 40
   orig: 32, 40
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Mountains
   rotate: false
-  xy: 1720, 914
+  xy: 292, 1568
   size: 32, 36
   orig: 32, 36
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Encampment
   rotate: false
-  xy: 1754, 914
+  xy: 326, 1568
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Fountain of Youth
   rotate: false
-  xy: 1788, 914
+  xy: 360, 1568
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Grand Mesa
   rotate: false
-  xy: 1822, 914
+  xy: 394, 1568
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Mallorn Grove
   rotate: false
-  xy: 1856, 914
+  xy: 428, 1568
   size: 32, 31
   orig: 32, 31
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Great General
   rotate: false
-  xy: 1890, 914
+  xy: 462, 1568
   size: 32, 31
   orig: 32, 31
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Nazgul
   rotate: false
-  xy: 1924, 914
+  xy: 496, 1568
   size: 32, 31
   orig: 32, 31
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Krakatoa
   rotate: false
-  xy: 1958, 914
+  xy: 530, 1568
   size: 32, 30
   orig: 32, 30
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Mount Doom
   rotate: false
-  xy: 1992, 914
+  xy: 564, 1568
   size: 32, 30
   orig: 32, 30
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Niter
   rotate: false
-  xy: 2, 1016
+  xy: 598, 1568
   size: 32, 29
   orig: 32, 29
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Settler
   rotate: false
-  xy: 36, 1016
+  xy: 632, 1568
   size: 32, 29
   orig: 32, 29
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Settler-Dwarven
   rotate: false
-  xy: 70, 1016
+  xy: 666, 1568
   size: 32, 29
   orig: 32, 29
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Settler-Elven
   rotate: false
-  xy: 104, 1016
+  xy: 700, 1568
   size: 32, 29
   orig: 32, 29
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Settler-Mote
   rotate: false
-  xy: 138, 1016
+  xy: 734, 1568
   size: 32, 29
   orig: 32, 29
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Settler-Orc
   rotate: false
-  xy: 172, 1016
+  xy: 768, 1568
   size: 32, 29
   orig: 32, 29
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Cerro de Potosi
   rotate: false
-  xy: 206, 1016
+  xy: 802, 1568
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Citrus
   rotate: false
-  xy: 240, 1016
+  xy: 836, 1568
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Cocoa
   rotate: false
-  xy: 274, 1016
+  xy: 870, 1568
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Copper
   rotate: false
-  xy: 308, 1016
+  xy: 904, 1568
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Crabs
   rotate: false
-  xy: 342, 1016
+  xy: 938, 1568
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Mithril
   rotate: false
-  xy: 376, 1016
+  xy: 972, 1568
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Mordor Plains
   rotate: false
-  xy: 410, 1016
+  xy: 1006, 1568
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Mordor Plains+Farm
   rotate: false
-  xy: 444, 1016
+  xy: 1040, 1568
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Mount Weathertop
   rotate: false
-  xy: 478, 1016
+  xy: 1074, 1568
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Pipe Weed Farm
   rotate: false
-  xy: 512, 1016
+  xy: 1108, 1568
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Salt
   rotate: false
-  xy: 546, 1016
+  xy: 1142, 1568
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/The Lonely Mountain
   rotate: false
-  xy: 580, 1016
+  xy: 1176, 1568
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Truffles
   rotate: false
-  xy: 614, 1016
+  xy: 1210, 1568
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Aragorn
   rotate: false
-  xy: 648, 1016
+  xy: 1244, 1568
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Axe Thrower
   rotate: false
-  xy: 682, 1016
+  xy: 1278, 1568
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Azog
   rotate: false
-  xy: 716, 1016
+  xy: 1312, 1568
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Balrog
   rotate: false
-  xy: 750, 1016
+  xy: 1346, 1568
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Battle Troll
   rotate: false
-  xy: 784, 1016
+  xy: 1380, 1568
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Caravel
   rotate: false
-  xy: 818, 1016
+  xy: 1414, 1568
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Cave Troll
   rotate: false
-  xy: 852, 1016
+  xy: 1448, 1568
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Composite Bowman
   rotate: false
-  xy: 886, 1016
+  xy: 1482, 1568
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Dwarf Archer
   rotate: false
-  xy: 920, 1016
+  xy: 1516, 1568
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Dwarven Chariot Archer
   rotate: false
-  xy: 954, 1016
+  xy: 1550, 1568
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Easterling
   rotate: false
-  xy: 988, 1016
+  xy: 1584, 1568
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Elrond
   rotate: false
-  xy: 1022, 1016
+  xy: 1618, 1568
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Elven Archer
   rotate: false
-  xy: 1056, 1016
+  xy: 1652, 1568
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Elven Chariot Archer
   rotate: false
-  xy: 1090, 1016
+  xy: 1686, 1568
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Ent
   rotate: false
-  xy: 1124, 1016
+  xy: 1720, 1568
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Eowyn
   rotate: false
-  xy: 1158, 1016
+  xy: 1754, 1568
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Faramir
   rotate: false
-  xy: 1192, 1016
+  xy: 1788, 1568
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Galadriel
   rotate: false
-  xy: 1226, 1016
+  xy: 1822, 1568
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Galleass
   rotate: false
-  xy: 1260, 1016
+  xy: 1856, 1568
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Gandalf, the Grey
   rotate: false
-  xy: 1294, 1016
+  xy: 1890, 1568
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Gandalf, the White
   rotate: false
-  xy: 1328, 1016
+  xy: 1924, 1568
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Gandalf, the White-motw
   rotate: false
-  xy: 1362, 1016
+  xy: 1958, 1568
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Gimli
   rotate: false
-  xy: 1396, 1016
+  xy: 1992, 1568
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Gothmog
   rotate: false
-  xy: 1430, 1016
+  xy: 2, 1670
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Great Artist
   rotate: false
-  xy: 1464, 1016
+  xy: 36, 1670
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Great Engineer
   rotate: false
-  xy: 1498, 1016
+  xy: 70, 1670
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Great Merchant
   rotate: false
-  xy: 1532, 1016
+  xy: 104, 1670
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Great Scientist
   rotate: false
-  xy: 1566, 1016
+  xy: 138, 1670
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Guardian
   rotate: false
-  xy: 1600, 1016
+  xy: 172, 1670
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Hand-Axe
   rotate: false
-  xy: 1634, 1016
+  xy: 206, 1670
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Haradrim Archer
   rotate: false
-  xy: 1668, 1016
+  xy: 240, 1670
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Horseman
   rotate: false
-  xy: 1702, 1016
+  xy: 274, 1670
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Legolas
   rotate: false
-  xy: 1736, 1016
+  xy: 308, 1670
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Mouth of Sauron
   rotate: false
-  xy: 1770, 1016
+  xy: 342, 1670
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Nazgul-Fellbeast
   rotate: false
-  xy: 1804, 1016
+  xy: 376, 1670
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Orc Archer
   rotate: false
-  xy: 1838, 1016
+  xy: 410, 1670
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Orc Chariot Archer
   rotate: false
-  xy: 1872, 1016
+  xy: 444, 1670
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Outlaw Acher
   rotate: false
-  xy: 1906, 1016
+  xy: 478, 1670
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Phalanx
   rotate: false
-  xy: 1940, 1016
+  xy: 512, 1670
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Rohirrim
   rotate: false
-  xy: 1974, 1016
+  xy: 546, 1670
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Saruman
   rotate: false
-  xy: 2008, 1016
+  xy: 580, 1670
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Scavenger
   rotate: false
-  xy: 2, 1047
+  xy: 614, 1670
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Scout
   rotate: false
-  xy: 36, 1047
+  xy: 648, 1670
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Scout-Dwarven
   rotate: false
-  xy: 70, 1047
+  xy: 682, 1670
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Scout-Elven
   rotate: false
-  xy: 104, 1047
+  xy: 716, 1670
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Scout-Mote
   rotate: false
-  xy: 138, 1047
+  xy: 750, 1670
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Scout-Orc
   rotate: false
-  xy: 172, 1047
+  xy: 784, 1670
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Shelob
   rotate: false
-  xy: 206, 1047
+  xy: 818, 1670
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Smaug
   rotate: false
-  xy: 240, 1047
+  xy: 852, 1670
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Spider Rider
   rotate: false
-  xy: 274, 1047
+  xy: 886, 1670
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Strider
   rotate: false
-  xy: 308, 1047
+  xy: 920, 1670
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Theoden
   rotate: false
-  xy: 342, 1047
+  xy: 954, 1670
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Trireme
   rotate: false
-  xy: 376, 1047
+  xy: 988, 1670
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Uruk-Hai
   rotate: false
-  xy: 410, 1047
+  xy: 1022, 1670
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Wainrider
   rotate: false
-  xy: 444, 1047
+  xy: 1056, 1670
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Warrior
   rotate: false
-  xy: 478, 1047
+  xy: 1090, 1670
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Witch-King
   rotate: false
-  xy: 512, 1047
+  xy: 1124, 1670
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Worker
   rotate: false
-  xy: 546, 1047
+  xy: 1158, 1670
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Worker-Dwarven
   rotate: false
-  xy: 580, 1047
+  xy: 1192, 1670
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Worker-Elven
   rotate: false
-  xy: 614, 1047
+  xy: 1226, 1670
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Worker-Mote
   rotate: false
-  xy: 648, 1047
+  xy: 1260, 1670
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Worker-Orc
   rotate: false
-  xy: 682, 1047
+  xy: 1294, 1670
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Wormtongue
   rotate: false
-  xy: 716, 1047
+  xy: 1328, 1670
   size: 32, 28
   orig: 32, 28
   offset: 0, 0

@@ -51,7 +51,7 @@
     "name": "Ancient Map",
     "notification": "You found a map revealing the surrounding lands of Middle-earth!",
     "uniques": [
-      "Reveal up to [12] [All] tiles within a [4] tile radius"
+      "Reveal up to [12] [All] within a [4] tile radius"
     ],
     "color": "#a5d6a7"
   }

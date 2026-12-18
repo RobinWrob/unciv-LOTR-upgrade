@@ -1,8 +1,8 @@
 {
   "isBaseRuleset": true,
-  "modUrl": "https://github.com/RealBamboolord/LOTR-reworked",
+  "modUrl": "https://github.com/RobinWrob/unciv-LOTR-upgrade",
   "defaultBranch": "main",
-  "author": "Middle-earth Legendarium Overhaul",
+  "author": "RobinWrob",
   "topics": [
     "unciv-mod",
     "unciv-mod-rulesets",
