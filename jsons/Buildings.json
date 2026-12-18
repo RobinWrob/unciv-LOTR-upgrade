@@ -1844,15 +1844,23 @@
   },
   {
     "name": "Dragon's Hoard Lair",
-    "cityStrength": 30,
+    "cityStrength": 18,
     "cityHealth": 150,
-    "gold": 15,
+    "gold": 40,
     "cost": 0,
     "uniques": [
       "Unbuildable",
       "Unsellable",
-      "Will not be displayed in Civilopedia"
-    ]
+      "Provides [2] [Arkenstone Gems]",
+      "Provides [2] [Gold Ore]",
+      "[+5 Gold] from [Land] tiles [in this city]"
+    ],
+    "isWonder": true,
+    "culture": 4,
+    "happiness": 4,
+    "percentStatBonus": {
+      "gold": 50
+    }
   },
   {
     "name": "Dark Throne of Sauron",

@@ -2623,7 +2623,11 @@
     "uniques": [
       "Gain a free [Dragon's Hoard Lair] [in capital] <hidden from users>",
       "Free [Great Wyrm of the Hoard] appears <upon constructing [Palace]> <hidden from users>",
-      "Enemy [Military] units must spend [2] extra movement points when inside your territory"
+      "Cannot build [Military] units <hidden from users>",
+      "Enemy [Military] units must spend [2] extra movement points when inside your territory",
+      "[+35]% Strength for cities <starting from the [First Age]> <hidden from users>",
+      "[+45]% Strength for cities <starting from the [Second Age]> <hidden from users>",
+      "[+60]% Strength for cities <starting from the [Third Age]> <hidden from users>"
     ],
     "cities": [
       "Withered Lair",

@@ -181,12 +181,12 @@
       0
     ],
     "friendBonusUniques": [
-      "[+8 Gold] [in capital]"
+      "[+12 Gold] [in capital]"
     ],
     "allyBonusUniques": [
-      "[+18 Gold, +4 Production] [in capital]",
-      "Provides [1] [Arkenstone Gems]",
-      "Provides [{non-[Recon]} {Military} {Land}] units every ≈[16] turns"
+      "[+28 Gold, +5 Production] [in capital]",
+      "Provides [2] [Arkenstone Gems]",
+      "Provides [1] [Mithril]"
     ]
   }
 ]

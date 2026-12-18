@@ -1564,8 +1564,8 @@
     "name": "Great Wyrm of the Hoard",
     "unitType": "Archery",
     "movement": 1,
-    "strength": 65,
-    "rangedStrength": 55,
+    "strength": 30,
+    "rangedStrength": 26,
     "range": 2,
     "cost": 500,
     "promotions": [
@@ -1575,8 +1575,12 @@
       "Unbuildable",
       "Uncapturable",
       "Cannot move",
+      "No damage penalty for wounded units",
       "Unit will heal every turn, even if it performs an action",
-      "[-20]% Strength for enemy [Military] units in adjacent [All] tiles"
+      "[-20]% Strength for enemy [Military] units in adjacent [All] tiles",
+      "[+50]% Strength <starting from the [First Age]>",
+      "[+60]% Strength <starting from the [Second Age]>",
+      "[+80]% Strength <starting from the [Third Age]>"
     ]
   },
   {

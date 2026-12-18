@@ -5,18 +5,25 @@
   },
   {
     "name": "Sword",
-    "movementType": "Land"
+    "movementType": "Land",
+    "uniques": [
+      "[This Unit] takes [200] damage <upon turn start> <for [Desolation of Smaug] Civilizations> <for [non-[Great Wyrm of the Hoard]] units> <hidden from users>"
+    ]
   },
   {
     "name": "Archery",
-    "movementType": "Land"
+    "movementType": "Land",
+    "uniques": [
+      "[This Unit] takes [200] damage <upon turn start> <for [Desolation of Smaug] Civilizations> <for [non-[Great Wyrm of the Hoard]] units> <hidden from users>"
+    ]
   },
   {
     "name": "Mounted",
     "movementType": "Land",
     "uniques": [
       "No defensive terrain bonus",
-      "Can move after attacking"
+      "Can move after attacking",
+      "[This Unit] takes [200] damage <upon turn start> <for [Desolation of Smaug] Civilizations> <for [non-[Great Wyrm of the Hoard]] units> <hidden from users>"
     ]
   },
   {
@@ -25,28 +32,32 @@
     "uniques": [
       "No defensive terrain bonus",
       "Must set up to ranged attack",
-      "[+150]% Strength <vs cities> <when attacking>"
+      "[+150]% Strength <vs cities> <when attacking>",
+      "[This Unit] takes [200] damage <upon turn start> <for [Desolation of Smaug] Civilizations> <for [non-[Great Wyrm of the Hoard]] units> <hidden from users>"
     ]
   },
   {
     "name": "Recon",
     "movementType": "Land",
     "uniques": [
-      "Ignores terrain cost"
+      "Ignores terrain cost",
+      "[This Unit] takes [200] damage <upon turn start> <for [Desolation of Smaug] Civilizations> <for [non-[Great Wyrm of the Hoard]] units> <hidden from users>"
     ]
   },
   {
     "name": "Melee Water",
     "movementType": "Water",
     "uniques": [
-      "Cannot enter ocean tiles <before discovering [Great Navigation]>"
+      "Cannot enter ocean tiles <before discovering [Great Navigation]>",
+      "[This Unit] takes [200] damage <upon turn start> <for [Desolation of Smaug] Civilizations> <for [non-[Great Wyrm of the Hoard]] units> <hidden from users>"
     ]
   },
   {
     "name": "Ranged Water",
     "movementType": "Water",
     "uniques": [
-      "Cannot enter ocean tiles <before discovering [Great Navigation]>"
+      "Cannot enter ocean tiles <before discovering [Great Navigation]>",
+      "[This Unit] takes [200] damage <upon turn start> <for [Desolation of Smaug] Civilizations> <for [non-[Great Wyrm of the Hoard]] units> <hidden from users>"
     ]
   },
   {
@@ -63,7 +74,8 @@
       "Ignores terrain cost",
       "Can pass through impassable tiles",
       "No defensive terrain bonus",
-      "Can move after attacking"
+      "Can move after attacking",
+      "[This Unit] takes [200] damage <upon turn start> <for [Desolation of Smaug] Civilizations> <for [non-[Great Wyrm of the Hoard]] units> <hidden from users>"
     ]
   }
 ]
