@@ -1,0 +1,69 @@
+[
+  {
+    "name": "Civilian",
+    "movementType": "Land"
+  },
+  {
+    "name": "Sword",
+    "movementType": "Land"
+  },
+  {
+    "name": "Archery",
+    "movementType": "Land"
+  },
+  {
+    "name": "Mounted",
+    "movementType": "Land",
+    "uniques": [
+      "No defensive terrain bonus",
+      "Can move after attacking"
+    ]
+  },
+  {
+    "name": "Siege",
+    "movementType": "Land",
+    "uniques": [
+      "No defensive terrain bonus",
+      "Must set up to ranged attack",
+      "[+150]% Strength <vs cities> <when attacking>"
+    ]
+  },
+  {
+    "name": "Scout",
+    "movementType": "Land",
+    "uniques": [
+      "Ignores terrain cost"
+    ]
+  },
+  {
+    "name": "Melee Water",
+    "movementType": "Water",
+    "uniques": [
+      "Cannot enter ocean tiles <before discovering [Great Navigation]>"
+    ]
+  },
+  {
+    "name": "Ranged Water",
+    "movementType": "Water",
+    "uniques": [
+      "Cannot enter ocean tiles <before discovering [Great Navigation]>"
+    ]
+  },
+  {
+    "name": "Civilian Water",
+    "movementType": "Water",
+    "uniques": [
+      "Cannot enter ocean tiles <before discovering [Great Navigation]>"
+    ]
+  },
+  {
+    "name": "Flying",
+    "movementType": "Land",
+    "uniques": [
+      "Ignores terrain cost",
+      "Can pass through impassable tiles",
+      "No defensive terrain bonus",
+      "Can move after attacking"
+    ]
+  }
+]

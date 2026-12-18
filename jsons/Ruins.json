@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Ancient Lore-scrolls",
+    "notification": "Your scouts uncovered ancient scrolls of the Elder Days! (+20 Culture)",
+    "uniques": [
+      "Gain [20] [Culture] <(modified by game speed)>"
+    ],
+    "color": "#cf8ff7"
+  },
+  {
+    "name": "Wandering Folk",
+    "notification": "Wandering folk from the wilds have joined your nearest settlement! (+1 Population)",
+    "uniques": [
+      "[1] population [in this city]"
+    ],
+    "color": "#80ff80"
+  },
+  {
+    "name": "Lost Lore",
+    "notification": "Ancient inscriptions reveal forgotten craft! (Free Technology)",
+    "uniques": [
+      "Free Technology"
+    ],
+    "color": "#64b5f6"
+  },
+  {
+    "name": "Hoard of Gold",
+    "notification": "Your scouts discovered a forgotten hoard of gold! (+75 Gold)",
+    "uniques": [
+      "Gain [75] [Gold]"
+    ],
+    "color": "#ffd54f"
+  },
+  {
+    "name": "Barrow Weapons",
+    "notification": "Your unit found blades of Westernesse in the ruins and upgraded!",
+    "uniques": [
+      "[This Unit] upgrades for free including special upgrades"
+    ],
+    "color": "#ef5350"
+  },
+  {
+    "name": "Starlit Shrine",
+    "notification": "You discovered a hidden shrine of the Valar! (+25 Faith)",
+    "uniques": [
+      "Gain [25] [Faith] <(modified by game speed)>"
+    ],
+    "color": "#e0f7fa"
+  },
+  {
+    "name": "Ancient Map",
+    "notification": "You found a map revealing the surrounding lands of Middle-earth!",
+    "uniques": [
+      "Reveal up to [12] [All] tiles within a [4] tile radius"
+    ],
+    "color": "#a5d6a7"
+  }
+]

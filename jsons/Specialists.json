@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Lore-master",
+    "science": 3,
+    "greatPersonPoints": { "Great Lore-master": 3 },
+    "color": [45, 130, 220]
+  },
+  {
+    "name": "Merchant",
+    "gold": 3,
+    "greatPersonPoints": { "Great Merchant": 3 },
+    "color": [230, 190, 40]
+  },
+  {
+    "name": "Minstrel",
+    "culture": 3,
+    "greatPersonPoints": { "Great Minstrel": 3 },
+    "color": [175, 75, 225]
+  },
+  {
+    "name": "Smith",
+    "production": 3,
+    "greatPersonPoints": { "Great Smith": 3 },
+    "color": [210, 115, 30]
+  }
+]

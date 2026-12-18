@@ -1,0 +1,2529 @@
+[
+  {
+    "name": "Spectator",
+    "outerColor": [
+      255,
+      255,
+      255
+    ],
+    "innerColor": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "Barbarians",
+    "outerColor": [
+      130,
+      20,
+      20
+    ],
+    "innerColor": [
+      20,
+      20,
+      20
+    ]
+  },
+  {
+    "name": "Gondor",
+    "leaderName": "Aragorn Elessar",
+    "adjective": [
+      "Gondorian"
+    ],
+    "startBias": [
+      "Grassland",
+      "Hill"
+    ],
+    "preferredVictoryType": "Council of Arda",
+    "startIntroPart1": "Hail Aragorn Elessar, Heir of Isildur and King of the Reunited Kingdom!",
+    "startIntroPart2": "Minas Tirith stands as the great bulwark of the West. Light the beacons, rally the fiefdoms, and hold the line against the gathering Shadow.",
+    "declaringWar": "The White Tree blooms in defiance — Gondor rides to war!",
+    "attacked": "The blood of Númenor is not spent. You shall break upon our walls!",
+    "defeated": "The White City falls, yet hope endures beyond the West.",
+    "introduction": "I am Aragorn, son of Arathorn, King of Gondor. Stand with the Free Peoples.",
+    "neutralHello": "Well met, traveller.",
+    "hateHello": "Speak swiftly, servant of shadow.",
+    "tradeRequest": "Gondor offers fair terms of trade.",
+    "outerColor": [
+      20,
+      35,
+      95
+    ],
+    "innerColor": [
+      240,
+      245,
+      255
+    ],
+    "uniqueName": "Bulwark of the West",
+    "uniqueText": "+20% City Strength from defensive buildings, +25% Combat Strength when defending in Friendly Land, and units adjacent to Gondorian cities heal +5 HP per turn.",
+    "uniques": [
+      "Free Peoples <hidden from users>",
+      "Men <hidden from users>",
+      "[+20]% City Strength from defensive buildings",
+      "[+25]% Strength <when defending> <when fighting in [Friendly Land] tiles>",
+      "[Military] Units adjacent to this city heal [5] HP per turn when healing"
+    ],
+    "cities": [
+      "Minas Tirith",
+      "Osgiliath",
+      "Dol Amroth",
+      "Pelargir",
+      "Cair Andros",
+      "Linhir",
+      "Calembel",
+      "Ethring",
+      "Tarnost",
+      "Henneth Annun",
+      "Lossarnach",
+      "Lebennin",
+      "Anfalas",
+      "Lamedon",
+      "Belfalas",
+      "Ringlo Vale"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Founded by Isildur and Anárion after the Downfall of Númenor, Gondor is the chief bastion of Men in the West, guarding the crossings of the Anduin against Mordor."
+      }
+    ]
+  },
+  {
+    "name": "Lothlorien",
+    "leaderName": "Lady Galadriel",
+    "adjective": [
+      "Galadhrim"
+    ],
+    "startBias": [
+      "Forest"
+    ],
+    "preferredVictoryType": "Song of the Ages",
+    "startIntroPart1": "Greetings, Lady Galadriel, Keeper of Nenya and Light of the Golden Wood!",
+    "startIntroPart2": "Beneath the silver boughs of the Mallorn trees, timeless grace endures. Guard the hidden realm and preserve the beauty of the Elder Days.",
+    "declaringWar": "The Mirror has shown your doom. The Galadhrim march!",
+    "attacked": "Foolish intruder — none trespass beneath the Mallorn boughs unscathed.",
+    "defeated": "Our time in Middle-earth fades; we sail at last to the Undying Lands.",
+    "introduction": "I am Galadriel of Lothlórien. Tread softly within the Golden Wood.",
+    "neutralHello": "May the stars shine upon your path.",
+    "hateHello": "Your shadow darkens these eaves.",
+    "tradeRequest": "Will you exchange gifts with the Golden Wood?",
+    "outerColor": [
+      222,
+      184,
+      52
+    ],
+    "innerColor": [
+      26,
+      78,
+      42
+    ],
+    "uniqueName": "Light of the Golden Wood",
+    "uniqueText": "+1 Culture from Forest tiles, +20% Ranged Combat Strength in Forests, and +25% Great Person generation in all cities.",
+    "uniques": [
+      "Free Peoples <hidden from users>",
+      "Elves <hidden from users>",
+      "[+1 Culture] from [Forest] tiles [in all cities]",
+      "[+20]% Strength <for [Ranged] units> <when fighting in [Forest] tiles>",
+      "[+25]% Great Person generation [in all cities]"
+    ],
+    "cities": [
+      "Caras Galadhon",
+      "Cerin Amroth",
+      "Nimrodel",
+      "Celebrant",
+      "Naith",
+      "Egladil",
+      "Parth Celebrant",
+      "Dimrill Dale",
+      "Silverlode",
+      "Lothlorien Eaves",
+      "Talas Galadhon",
+      "Mirrormere",
+      "Laurelindorenan",
+      "Talan Haldir",
+      "Anduin Ford",
+      "Golden Bough"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Protected by Nenya, the Ring of Adamant, Lothlórien is the fairest realm of the Elves remaining in Middle-earth, hidden amidst towering golden Mallorn trees."
+      }
+    ]
+  },
+  {
+    "name": "Khazad-dum",
+    "leaderName": "Durin IV",
+    "adjective": [
+      "Khazad"
+    ],
+    "startBias": [
+      "Hill"
+    ],
+    "preferredVictoryType": "Mastery of the Rings",
+    "startIntroPart1": "Baruk Khazâd! Hail Durin, Lord of the Mansion of the Khazad!",
+    "startIntroPart2": "Deep beneath the Misty Mountains lie the richest veins of true-silver in all Arda. Delve deep, forge wonders of Mithril, and let no foe breach the Doors of Durin.",
+    "declaringWar": "Khazâd ai-mênu! Our axes are upon you!",
+    "attacked": "You dare strike the halls of Durin? Feel the weight of mountain steel!",
+    "defeated": "The great halls fall silent, and the drums beat no more.",
+    "introduction": "I am Durin, King beneath the Misty Mountains. Speak, friend, and enter.",
+    "neutralHello": "Well met beneath the stone.",
+    "hateHello": "State your business and begone.",
+    "tradeRequest": "Fine stone and truesilver await a fair bargain.",
+    "outerColor": [
+      55,
+      71,
+      79
+    ],
+    "innerColor": [
+      210,
+      230,
+      245
+    ],
+    "uniqueName": "Lords of Mithril",
+    "uniqueText": "+1 Production from Hills, double Mithril quantity, and +20% Production when constructing Wonders in all cities.",
+    "uniques": [
+      "Free Peoples <hidden from users>",
+      "Dwarves <hidden from users>",
+      "[+1 Production] from [Hill] tiles [in all cities]",
+      "[+100]% [Mithril] resource production",
+      "[+20]% Production when constructing [All] wonders [in all cities]"
+    ],
+    "cities": [
+      "Khazad-dum",
+      "Dwarrowdelf",
+      "Azanulbizar",
+      "Hollin Gate",
+      "Redhorn Pass",
+      "Zirakzigil",
+      "Bundushathur",
+      "Barazinbar",
+      "Chamber of Mazarbul",
+      "Bridge of Khazad-dum",
+      "Endless Stair",
+      "Silverlode Gate",
+      "First Hall",
+      "Twenty-first Hall",
+      "Crossroads of Moria",
+      "Mithril Deep"
+    ],
+    "civilopediaText": [
+      {
+        "text": "The greatest and most ancient kingdom of the Dwarves, Khazad-dûm was famed across all Ages for its subterranean halls, master smiths, and the priceless vein of Mithril."
+      }
+    ]
+  },
+  {
+    "name": "Mordor",
+    "leaderName": "Sauron",
+    "adjective": [
+      "Mordorian"
+    ],
+    "startBias": [
+      "Mordor Plains"
+    ],
+    "preferredVictoryType": "Dominion of Middle-earth",
+    "startIntroPart1": "Rise, Sauron the Great, Dark Lord of Barad-dûr and Master of the Ring!",
+    "startIntroPart2": "From the fiery slopes of Orodruin your forges belch ash across the sky. Muster countless hosts of Orcs and Trolls and bring all Middle-earth under one dominion.",
+    "declaringWar": "There is no life in the void — only death! Mordor marches!",
+    "attacked": "The Great Eye sees all. Your armies will feed the fires of Mount Doom!",
+    "defeated": "My spirit endures in the shadows; I shall return.",
+    "introduction": "I am Sauron, Lord of the Rings. Kneel, or be consumed.",
+    "neutralHello": "The Eye watches you.",
+    "hateHello": "Insolent worm!",
+    "tradeRequest": "Tribute may buy you another day.",
+    "outerColor": [
+      120,
+      12,
+      12
+    ],
+    "innerColor": [
+      255,
+      138,
+      0
+    ],
+    "uniqueName": "Ashlands of the Dark Lord",
+    "uniqueText": "+1 Food and +1 Production from Mordor Plains, +25% Production when constructing Melee units, and -25% Unhappiness from number of Cities.",
+    "uniques": [
+      "Shadow <hidden from users>",
+      "Orcs & Beasts <hidden from users>",
+      "[+1 Food, +1 Production] from [Mordor Plains] tiles [in all cities]",
+      "[+25]% Production when constructing [Melee] units [in all cities]",
+      "[-25]% Unhappiness from [Cities] [in all cities]"
+    ],
+    "cities": [
+      "Barad-dur",
+      "Orodruin",
+      "Minas Morgul",
+      "Morannon",
+      "Udun",
+      "Gorgoroth",
+      "Nurn",
+      "Durthang",
+      "Cirith Gorgor",
+      "Ered Lithui",
+      "Ered Duath",
+      "Morgai",
+      "Lithlad",
+      "Carach Angren",
+      "Seregost",
+      "Dagorlad"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Ringed by the Mountains of Shadow and the Ash Mountains, Mordor is the dark fortress-realm of Sauron, where the One Ring was forged in the fires of Mount Doom."
+      }
+    ]
+  },
+  {
+    "name": "Numenor",
+    "leaderName": "Ar-Pharazon",
+    "adjective": [
+      "Numenorean"
+    ],
+    "startBias": [
+      "Coast"
+    ],
+    "preferredVictoryType": "Dominion of Middle-earth",
+    "startIntroPart1": "Hail Ar-Pharazôn the Golden, King of Westernesse and Lord of the Sea!",
+    "startIntroPart2": "From the star-shaped isle of Elenna your unmatched armadas command the Great Sea. Expand across every coast and claim the glory of the Second Age.",
+    "declaringWar": "The Great Armament sails! None can withstand the might of Númenor!",
+    "attacked": "You dare challenge the Kings of Men? Your shores shall burn!",
+    "defeated": "The waves rise over Meneltarma... Westernesse is no more.",
+    "introduction": "I am Ar-Pharazôn, King of Númenor. Marvel at our ships and kneel.",
+    "neutralHello": "Speak, lesser realm.",
+    "hateHello": "You test the patience of Westernesse.",
+    "tradeRequest": "Númenor offers sea-borne wealth in trade.",
+    "outerColor": [
+      18,
+      62,
+      118
+    ],
+    "innerColor": [
+      242,
+      198,
+      65
+    ],
+    "uniqueName": "Lords of the Great Sea",
+    "uniqueText": "+1 Movement and +1 Sight for all Naval units, and +25% Production when constructing Naval units in all cities.",
+    "uniques": [
+      "Free Peoples <hidden from users>",
+      "Men <hidden from users>",
+      "[+1] Movement <for [Water] units>",
+      "[+1] Sight <for [Water] units>",
+      "[+25]% Production when constructing [Water] units [in all cities]"
+    ],
+    "cities": [
+      "Armenelos",
+      "Romenna",
+      "Andunie",
+      "Eldalonde",
+      "Nindamos",
+      "Hyarastorni",
+      "Almaida",
+      "Vinyalonde",
+      "Lond Daer",
+      "Umbar Haven",
+      "Meneltarma",
+      "Mittalmar",
+      "Forostar",
+      "Andustar",
+      "Hyarnustar",
+      "Orrostar"
+    ],
+    "civilopediaText": [
+      {
+        "text": "The greatest kingdom of Men in the Second Age, Númenor was gifted the island of Elenna by the Valar and commanded the mightiest fleets ever built."
+      }
+    ]
+  },
+  {
+    "name": "Arnor",
+    "leaderName": "Elendil",
+    "adjective": [
+      "Arnorian"
+    ],
+    "startBias": [
+      "Grassland",
+      "Forest"
+    ],
+    "preferredVictoryType": "Council of Arda",
+    "startIntroPart1": "Rise, Elendil the Tall, High King of Arnor and the North-kingdom!",
+    "startIntroPart2": "Across the green hills of Eriador your watchtowers and Rangers keep vigil against ancient threats. Guard the roads, expand your borders, and endure.",
+    "declaringWar": "The North-kingdom draws Narsil! We march to war!",
+    "attacked": "The Dúnedain do not yield the North without a bitter fight.",
+    "defeated": "Annúminas falls to ruin, yet the Rangers will endure in the wild.",
+    "introduction": "I am Elendil, High King of Arnor. May peace hold across Eriador.",
+    "neutralHello": "Greetings from the North.",
+    "hateHello": "Shadow follows your steps.",
+    "tradeRequest": "Let the roads between our realms carry fair trade.",
+    "outerColor": [
+      25,
+      108,
+      120
+    ],
+    "innerColor": [
+      228,
+      240,
+      242
+    ],
+    "uniqueName": "Watch of the Dunedain",
+    "uniqueText": "-25% Culture cost of border growth, +1 Sight for all Land units, and +15% Combat Strength for Land units in Rough terrain.",
+    "uniques": [
+      "Free Peoples <hidden from users>",
+      "Men <hidden from users>",
+      "[-25]% Culture cost of natural border growth [in all cities]",
+      "[+1] Sight <for [Land] units>",
+      "[+15]% Strength <for [Land] units> <when fighting in [Rough terrain] tiles>"
+    ],
+    "cities": [
+      "Annuminas",
+      "Fornost",
+      "Amon Sul",
+      "Arthedain",
+      "Cardolan",
+      "Rhudaur",
+      "Elostirion",
+      "Evendim",
+      "Weather Hills",
+      "Barrow-downs",
+      "Minhiriath",
+      "Sarn Ford",
+      "Angle of Mitheithel",
+      "Cameth Brin",
+      "North Downs",
+      "Tower Hills"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Founded by Elendil in Eriador, Arnor was the Northern Kingdom of the Dúnedain, whose Rangers kept watch over the wilds long after its cities fell."
+      }
+    ]
+  },
+  {
+    "name": "Rohan",
+    "leaderName": "King Theoden",
+    "adjective": [
+      "Rohirrim"
+    ],
+    "startBias": [
+      "Plains"
+    ],
+    "preferredVictoryType": "Dominion of Middle-earth",
+    "startIntroPart1": "Arise, Théoden King, Lord of the Riddermark and Master of the Horse-lords!",
+    "startIntroPart2": "Across the sweeping grasslands of Rohan, the Eorlingas ride like thunder. Breed the finest steeds in Middle-earth and break your foes on the open field.",
+    "declaringWar": "Forth Eorlingas! Ride now for wrath and ruin!",
+    "attacked": "Sound the horns of Helm Hammerhand! The Mark rides to battle!",
+    "defeated": "I go to my fathers, in whose mighty company I shall not now feel ashamed.",
+    "introduction": "I am Théoden, King of Rohan. Welcome to the Golden Hall of Meduseld.",
+    "neutralHello": "Hail, friend of the Mark.",
+    "hateHello": "Speak quickly; our spears are sharpened.",
+    "tradeRequest": "Will you trade with the Horse-lords?",
+    "outerColor": [
+      22,
+      108,
+      38
+    ],
+    "innerColor": [
+      240,
+      224,
+      150
+    ],
+    "uniqueName": "Muster the Rohirrim",
+    "uniqueText": "+1 Movement for Mounted units, double Horses quantity, and +1 Food and +1 Production from Pastures.",
+    "uniques": [
+      "Free Peoples <hidden from users>",
+      "Men <hidden from users>",
+      "[+1] Movement <for [Mounted] units>",
+      "[+100]% [Horses] resource production",
+      "[+1 Food, +1 Production] from [Pasture] tiles [in all cities]"
+    ],
+    "cities": [
+      "Edoras",
+      "Helm's Deep",
+      "Aldburg",
+      "Snowbourn",
+      "Dunharrow",
+      "Grimslade",
+      "Fords of Isen",
+      "Eastemnet",
+      "Westemnet",
+      "Eastfold",
+      "Westfold",
+      "The Wold",
+      "Folde",
+      "Hornburg",
+      "Upbourn",
+      "Underharrow"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Granted the plains of Calenardhon for their timely aid to Gondor, the Rohirrim are famed as the finest cavalry in Middle-earth."
+      }
+    ]
+  },
+  {
+    "name": "Dale & Lake-town",
+    "leaderName": "Bard the Bowman",
+    "adjective": [
+      "Barding"
+    ],
+    "startBias": [
+      "Coast",
+      "Plains"
+    ],
+    "preferredVictoryType": "Council of Arda",
+    "startIntroPart1": "Hail Bard the Dragonslayer, King of Dale and Warden of the Long Lake!",
+    "startIntroPart2": "Where the River Running meets the Long Lake, merchants from Erebor, Mirkwood, and Dorwinion gather. Grow rich through trade and defend your waterways with deadly bowmen.",
+    "declaringWar": "Draw the Black Arrow! Dale and Esgaroth march!",
+    "attacked": "We endured dragon-fire; your armies will not break us!",
+    "defeated": "The bells of Dale fall silent once more.",
+    "introduction": "I am Bard, King of Dale. Our piers and markets welcome honest folk.",
+    "neutralHello": "Good fortune on the waters.",
+    "hateHello": "Your ships are unwelcome at Esgaroth.",
+    "tradeRequest": "Let us strike a profitable bargain.",
+    "outerColor": [
+      42,
+      95,
+      152
+    ],
+    "innerColor": [
+      245,
+      178,
+      52
+    ],
+    "uniqueName": "Merchants of the Long Lake",
+    "uniqueText": "+1 Gold from Water tiles in all cities, +25% Gold in Capital, and +1 Happiness from each type of Luxury resource.",
+    "uniques": [
+      "Free Peoples <hidden from users>",
+      "Men <hidden from users>",
+      "[+1 Gold] from [Water] tiles [in all cities]",
+      "[+25]% [Gold] [in capital]",
+      "[1] Happiness from each type of luxury resource"
+    ],
+    "cities": [
+      "Dale",
+      "Esgaroth",
+      "Long Lake",
+      "River Running",
+      "Ravenhill Gate",
+      "Old Lake-town",
+      "Celduin Crossing",
+      "Barding Keep",
+      "Forest River Mouth",
+      "Stair of Girion",
+      "East Bight",
+      "Bell-tower Wharf",
+      "North-march",
+      "Timber Pier",
+      "Gilded Market",
+      "Oarsmen's Rest"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Rebuilt by Bard after the slaying of Smaug, the twin realms of Dale and Lake-town form the prosperous mercantile hub of northern Rhovanion."
+      }
+    ]
+  },
+  {
+    "name": "House of Beorn",
+    "leaderName": "Beorn",
+    "adjective": [
+      "Beorning"
+    ],
+    "startBias": [
+      "Forest"
+    ],
+    "preferredVictoryType": "Dominion of Middle-earth",
+    "startIntroPart1": "Hail Beorn, Chieftain of the Skin-changers and Warden of the High Pass!",
+    "startIntroPart2": "Between the Misty Mountains and Mirkwood your fierce kinsmen keep the fords clear of Orcs and Wargs. Defend the wild timberlands and unleash the wrath of the bear.",
+    "declaringWar": "The bears of the Anduin vale descend upon you!",
+    "attacked": "No goblin or invader crosses the Carrock alive!",
+    "defeated": "The great hall burns, and the wilds grow quiet.",
+    "introduction": "I am Beorn. Respect the beasts and the woods, and you may pass.",
+    "neutralHello": "Keep your peace in my lands.",
+    "hateHello": "You reek of Orc-iron and treachery.",
+    "tradeRequest": "Honey-cakes and timber for fair goods.",
+    "outerColor": [
+      98,
+      62,
+      32
+    ],
+    "innerColor": [
+      236,
+      206,
+      138
+    ],
+    "uniqueName": "Wardens of the Carrock",
+    "uniqueText": "+20% Combat Strength for Land units in Forests, +1 Food and +1 Production from Camps, and +15% Combat Strength when defending in Friendly Land.",
+    "uniques": [
+      "Free Peoples <hidden from users>",
+      "Men <hidden from users>",
+      "[+20]% Strength <for [Land] units> <when fighting in [Forest] tiles>",
+      "[+1 Food, +1 Production] from [Camp] tiles [in all cities]",
+      "[+15]% Strength <when defending> <when fighting in [Friendly Land] tiles>"
+    ],
+    "cities": [
+      "Beorn's Hall",
+      "The Carrock",
+      "Old Ford",
+      "High Pass Gate",
+      "Anduin Vale",
+      "Honey-mead Stead",
+      "Bear-crag",
+      "Timber-ford",
+      "Gladden Borders",
+      "Fram's Ford",
+      "Oak-watch",
+      "Wild-pasture",
+      "Wolf-bane Keep",
+      "River-bend Hall",
+      "Mirkwood Eaves",
+      "Grimbeorn's Hold"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Led by Beorn and later his son Grimbeorn, the Beornings guarded the High Pass and the Ford of Carrock, keeping Orcs and Wargs out of the upper Anduin."
+      }
+    ]
+  },
+  {
+    "name": "The Shire",
+    "leaderName": "Thain Peregrin Took",
+    "adjective": [
+      "Hobbit"
+    ],
+    "startBias": [
+      "Grassland"
+    ],
+    "preferredVictoryType": "Song of the Ages",
+    "startIntroPart1": "Good morning, Thain Peregrin Took, Guardian of the Four Farthings!",
+    "startIntroPart2": "Peace, fertile fields, second breakfast, and the finest Pipe-weed in all Middle-earth await. Grow tall and prosperous, and show invaders that Hobbits are far tougher than they look.",
+    "declaringWar": "You've ruined our gardens for the last time! Sound the Horn-call of Buckland!",
+    "attacked": "Come no further, ruffians — the Shire stands together!",
+    "defeated": "The Party Tree has fallen... a dark day for the Farthings.",
+    "introduction": "Greetings! I am Peregrin Took, Thain of the Shire. Care for some Pipe-weed?",
+    "neutralHello": "A fine morning to you!",
+    "hateHello": "Big Folk causing trouble again, I see.",
+    "tradeRequest": "We have the finest Longbottom Leaf to trade!",
+    "outerColor": [
+      74,
+      140,
+      48
+    ],
+    "innerColor": [
+      255,
+      240,
+      145
+    ],
+    "uniqueName": "Bounty of the Four Farthings",
+    "uniqueText": "+15% Growth in all cities, +1 Food and +1 Gold from Farms, and +20% Combat Strength when defending in Friendly Land.",
+    "uniques": [
+      "Free Peoples <hidden from users>",
+      "Hobbits <hidden from users>",
+      "[+15]% growth [in all cities]",
+      "[+1 Food, +1 Gold] from [Farm] tiles [in all cities]",
+      "[+20]% Strength <when defending> <when fighting in [Friendly Land] tiles>"
+    ],
+    "cities": [
+      "Hobbiton",
+      "Michel Delving",
+      "Tuckborough",
+      "Bywater",
+      "Buckland",
+      "Brandy Hall",
+      "Frogmorton",
+      "Stock",
+      "Waymoot",
+      "Longbottom",
+      "Oatbarton",
+      "Scary",
+      "Woodhall",
+      "Needlehole",
+      "Overhill",
+      "Greenholm"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Tucked peacefully in the heart of Eriador, the Shire is the beloved homeland of the Hobbits, famed for its lush farms, cozy smials, and incomparable Pipe-weed."
+      }
+    ]
+  },
+  {
+    "name": "Noldor of Gondolin",
+    "leaderName": "King Turgon",
+    "adjective": [
+      "Noldorin"
+    ],
+    "startBias": [
+      "Hill",
+      "Mountain"
+    ],
+    "preferredVictoryType": "Mastery of the Rings",
+    "startIntroPart1": "Hail Turgon the Wise, King of the Hidden City of Gondolin!",
+    "startIntroPart2": "Behind the Encircling Mountains your Noldor smiths and sages craft blades and wonders unmatched in Middle-earth. Let your light shine eternal against the dark.",
+    "declaringWar": "Utúlie'n aurë! The day has come — Gondolin marches!",
+    "attacked": "No traitor nor tyrant shall breach the Seven Gates!",
+    "defeated": "The Tower of the King falls, yet our song shall never be forgotten.",
+    "introduction": "I am Turgon, King of Gondolin. Few outsiders ever behold our white walls.",
+    "neutralHello": "May starlight guide your mind.",
+    "hateHello": "Speak no deceit before the Noldor.",
+    "tradeRequest": "We offer fine Noldorin craft in exchange.",
+    "outerColor": [
+      235,
+      240,
+      250
+    ],
+    "innerColor": [
+      30,
+      82,
+      168
+    ],
+    "uniqueName": "Craft of the Hidden City",
+    "uniqueText": "+10% Science in all cities, +25% Great Person generation, and +20% City Strength from defensive buildings.",
+    "uniques": [
+      "Free Peoples <hidden from users>",
+      "Elves <hidden from users>",
+      "[+10]% [Science] [in all cities]",
+      "[+25]% Great Person generation [in all cities]",
+      "[+20]% City Strength from defensive buildings"
+    ],
+    "cities": [
+      "Gondolin",
+      "Tumladen",
+      "Vinyamar",
+      "Echoriath",
+      "Amon Gwareth",
+      "Orfalch Echor",
+      "Cristhorn",
+      "Tower of the King",
+      "Square of the Fountain",
+      "Gate of Steel",
+      "Gate of Silver",
+      "Gate of Gold",
+      "Nevrast",
+      "Taras",
+      "Brithombar",
+      "Eglarest"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Built in secret by King Turgon in the Vale of Tumladen, Gondolin was the last and proudest hidden kingdom of the Noldor in the First Age."
+      }
+    ]
+  },
+  {
+    "name": "Doriath",
+    "leaderName": "King Thingol",
+    "adjective": [
+      "Sindarin"
+    ],
+    "startBias": [
+      "Forest"
+    ],
+    "preferredVictoryType": "Song of the Ages",
+    "startIntroPart1": "Hail Elu Thingol, King of Doriath and Lord of the Thousand Caves!",
+    "startIntroPart2": "Guarded by the Girdle of Melian, the ancient beechwoods of Region and Neldoreth are impenetrable to uninvited foes. Cultivate unmatched beauty and ward your borders.",
+    "declaringWar": "The March-wardens of Doriath ride beyond the Girdle!",
+    "attacked": "None pass the Girdle of Melian without paying in blood!",
+    "defeated": "Menegroth is plundered... the Silmaril has brought doom.",
+    "introduction": "I am Thingol, High King of the Sindar. Enter Doriath only with my leave.",
+    "neutralHello": "Speak with courtesy in Menegroth.",
+    "hateHello": "Leave our woods before the Girdle ensnares you.",
+    "tradeRequest": "The Thousand Caves offer rare Sindarin treasures.",
+    "outerColor": [
+      115,
+      138,
+      152
+    ],
+    "innerColor": [
+      242,
+      232,
+      195
+    ],
+    "uniqueName": "Girdle of Melian",
+    "uniqueText": "Enemy Military units must spend 1 extra movement point inside your territory, +20% Combat Strength when defending in Friendly Land, and +1 Culture from Forest tiles.",
+    "uniques": [
+      "Free Peoples <hidden from users>",
+      "Elves <hidden from users>",
+      "Enemy [Military] units must spend [1] extra movement points when inside your territory",
+      "[+20]% Strength <when defending> <when fighting in [Friendly Land] tiles>",
+      "[+1 Culture] from [Forest] tiles [in all cities]"
+    ],
+    "cities": [
+      "Menegroth",
+      "Neldoreth",
+      "Region",
+      "Nivrim",
+      "Arthoria",
+      "Esgalduin",
+      "Aros Crossing",
+      "Iant Iaur",
+      "Nan Elmoth",
+      "Brethil",
+      "Dimbar",
+      "Brithiach",
+      "Sarn Athrad",
+      "Aelin-uial",
+      "Taur-im-Duinath",
+      "Hirilorn"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Ruled by King Thingol and Queen Melian the Maia, Doriath was the great forest realm of the Sindar in Beleriand, protected for centuries by an enchanted border."
+      }
+    ]
+  },
+  {
+    "name": "Lindon",
+    "leaderName": "Cirdan the Shipwright",
+    "adjective": [
+      "Lindonian"
+    ],
+    "startBias": [
+      "Coast"
+    ],
+    "preferredVictoryType": "Song of the Ages",
+    "startIntroPart1": "Greetings, Círdan the Shipwright, Lord of Mithlond and Keeper of the Grey Havens!",
+    "startIntroPart2": "Where the Gulf of Lhûn meets the Sundering Seas, your white ships sail with timeless grace. Build coastal wonders and preserve the Elder Days' heritage.",
+    "declaringWar": "The swan-ships of Lindon turn their prows to war!",
+    "attacked": "We have guarded these shores since the First Age — we will not yield them now!",
+    "defeated": "The last white ship departs into the West.",
+    "introduction": "I am Círdan of the Grey Havens. All fair mariners find shelter in Lindon.",
+    "neutralHello": "Fair winds to your sails.",
+    "hateHello": "Your dark vessels are barred from Mithlond.",
+    "tradeRequest": "Lindon's harbours welcome peaceful exchange.",
+    "outerColor": [
+      188,
+      224,
+      248
+    ],
+    "innerColor": [
+      22,
+      68,
+      118
+    ],
+    "uniqueName": "Haven of the White Ships",
+    "uniqueText": "+1 Culture from Water tiles in all cities, +15% Production when constructing Wonders, and +1 Movement for Embarked units.",
+    "uniques": [
+      "Free Peoples <hidden from users>",
+      "Elves <hidden from users>",
+      "[+1 Culture] from [Water] tiles [in all cities]",
+      "[+15]% Production when constructing [All] wonders [in all cities]",
+      "[+1] Movement <for [Embarked] units>"
+    ],
+    "cities": [
+      "Mithlond",
+      "Forlond",
+      "Harlond",
+      "Forlindon",
+      "Harlindon",
+      "Tower of Elostirion",
+      "Gulf of Lhun",
+      "Cape of Forochel",
+      "White Havens",
+      "Himring Isle",
+      "Tol Fuin",
+      "Lune Estuary",
+      "Blue Shore",
+      "Star-quay",
+      "Cirdan's Dock",
+      "Ered Luin Coast"
+    ],
+    "civilopediaText": [
+      {
+        "text": "The last remnant of Beleriand left above the sea, Lindon was ruled by Gil-galad and Círdan the Shipwright as the great coastal sanctuary of the Elves."
+      }
+    ]
+  },
+  {
+    "name": "Eregion",
+    "leaderName": "Lord Celebrimbor",
+    "adjective": [
+      "Eregion"
+    ],
+    "startBias": [
+      "Hill"
+    ],
+    "preferredVictoryType": "Mastery of the Rings",
+    "startIntroPart1": "Hail Celebrimbor, Grandson of Fëanor and Master of the Gwaith-i-Mírdain!",
+    "startIntroPart2": "In Ost-in-Edhil beside the West-gate of Moria, the greatest jewel-smiths of the Second Age forge works of peerless skill. Master Ring-lore and outproduce every realm.",
+    "declaringWar": "The jewel-smiths of Hollin take up blades of true steel!",
+    "attacked": "You would shatter the forges of Ost-in-Edhil? Never!",
+    "defeated": "Ost-in-Edhil lies in ashes... hide the Three Rings!",
+    "introduction": "I am Celebrimbor of Eregion. Come, let us speak of craft and lore.",
+    "neutralHello": "Greetings, fellow artisan.",
+    "hateHello": "No deceiver shall enter my forge.",
+    "tradeRequest": "Fine jewels and mithril-work for your realm?",
+    "outerColor": [
+      40,
+      122,
+      128
+    ],
+    "innerColor": [
+      248,
+      212,
+      92
+    ],
+    "uniqueName": "Gwaith-i-Mirdain",
+    "uniqueText": "+1 Production and +1 Science from Mines, +15% Production when constructing Wonders, and +25% Great Person generation.",
+    "uniques": [
+      "Free Peoples <hidden from users>",
+      "Elves <hidden from users>",
+      "[+1 Production, +1 Science] from [Mine] tiles [in all cities]",
+      "[+15]% Production when constructing [All] wonders [in all cities]",
+      "[+25]% Great Person generation [in all cities]"
+    ],
+    "cities": [
+      "Ost-in-Edhil",
+      "Hollin",
+      "Glanduin",
+      "Sirannon Gate",
+      "Mirdain Hall",
+      "Holly-vale",
+      "Swanfleet",
+      "Redhorn Foothills",
+      "Silver-smiths' Quarter",
+      "West-gate Road",
+      "Eregion Ridge",
+      "Jewel-tower",
+      "Narvi's Crossing",
+      "Bruinen Bend",
+      "Cairn of Feanor",
+      "Star-anvil"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Settled by Noldor craftsmen drawn to the Mithril of nearby Khazad-dûm, Eregion was the realm where the Rings of Power were forged."
+      }
+    ]
+  },
+  {
+    "name": "Rivendell",
+    "leaderName": "Lord Elrond",
+    "adjective": [
+      "Rivendell"
+    ],
+    "startBias": [
+      "Hill",
+      "Forest"
+    ],
+    "preferredVictoryType": "Council of Arda",
+    "startIntroPart1": "Mae govannen, Lord Elrond Half-elven, Master of Imladris!",
+    "startIntroPart2": "Hidden in a steep valley beneath the Misty Mountains, the Last Homely House preserves the wisdom of all Ages. Heal your allies, lead the White Council, and out-research the Shadow.",
+    "declaringWar": "The House of Elrond rides forth in defense of Middle-earth!",
+    "attacked": "The waters of the Bruinen shall sweep your hosts away!",
+    "defeated": "Imladris grows empty; the lore of the Elder Days fades.",
+    "introduction": "I am Elrond of Rivendell. Rest and wise counsel await all friends of the Free Peoples.",
+    "neutralHello": "Welcome to Imladris.",
+    "hateHello": "Shadow has no place in this valley.",
+    "tradeRequest": "Let wisdom and goods flow between our houses.",
+    "outerColor": [
+      145,
+      185,
+      228
+    ],
+    "innerColor": [
+      42,
+      68,
+      108
+    ],
+    "uniqueName": "Sanctuary of Imladris",
+    "uniqueText": "+2 Science from Mountain tiles in all cities, units adjacent to Rivendell cities heal +10 HP per turn, and +10% Growth in all cities.",
+    "uniques": [
+      "Free Peoples <hidden from users>",
+      "Elves <hidden from users>",
+      "[+2 Science] from [Mountain] tiles [in all cities]",
+      "[Military] Units adjacent to this city heal [10] HP per turn when healing",
+      "[+10]% growth [in all cities]"
+    ],
+    "cities": [
+      "Rivendell",
+      "Imladris",
+      "Ford of Bruinen",
+      "Trollshaws",
+      "Hall of Fire",
+      "High Moor",
+      "Loudwater",
+      "Ettenmoors Gate",
+      "Gladden Source",
+      "Valley of the Mist",
+      "Elrond's Porch",
+      "Vilya Terrace",
+      "Hoarwell",
+      "Coldfells",
+      "Last Bridge",
+      "Star-cleft"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Founded by Elrond in the Second Age as a refuge from Sauron, Rivendell served as the chief seat of lore, healing, and the White Council."
+      }
+    ]
+  },
+  {
+    "name": "Woodland Realm",
+    "leaderName": "King Thranduil",
+    "adjective": [
+      "Silvan"
+    ],
+    "startBias": [
+      "Forest"
+    ],
+    "preferredVictoryType": "Dominion of Middle-earth",
+    "startIntroPart1": "Hail Thranduil, Elvenking of Northern Mirkwood!",
+    "startIntroPart2": "Beneath the shadowy canopy of Greenwood the Great, your Silvan sentinels strike unseen and vanish among the leaves. Ambush every foe and guard the Forest River.",
+    "declaringWar": "Draw your bows, Silvan Elves! Clear the forest of our enemies!",
+    "attacked": "None trespass in the Elvenking's wood and walk free!",
+    "defeated": "The subterranean halls are breached; the leaves wither.",
+    "introduction": "I am Thranduil, King of the Woodland Realm. Mind your manners in my forest.",
+    "neutralHello": "State your purpose swiftly.",
+    "hateHello": "You are as unwelcome as spiders and Dwarves.",
+    "tradeRequest": "Dorwinion wine and fine timber — what do you offer?",
+    "outerColor": [
+      24,
+      88,
+      52
+    ],
+    "innerColor": [
+      215,
+      228,
+      172
+    ],
+    "uniqueName": "Shadows of Greenwood",
+    "uniqueText": "Units move through friendly Forests as if they have roads, +20% Combat Strength when attacking in Forests, and +1 Gold and +1 Culture from Camps.",
+    "uniques": [
+      "Free Peoples <hidden from users>",
+      "Elves <hidden from users>",
+      "All units move through Forest and Jungle Tiles in friendly territory as if they have roads. These tiles can be used to establish City Connections upon researching the Wheel.",
+      "[+20]% Strength <when attacking> <when fighting in [Forest] tiles>",
+      "[+1 Gold, +1 Culture] from [Camp] tiles [in all cities]"
+    ],
+    "cities": [
+      "Elvenking's Halls",
+      "Thranduil's Caverns",
+      "Forest River",
+      "Enchanted River",
+      "Mountains of Mirkwood",
+      "Amon Lanc North",
+      "Elf-path",
+      "Woodland Gate",
+      "Greenwood Eaves",
+      "Silver-stream",
+      "Oropher's Glade",
+      "Star-feast Clearing",
+      "Barrel-gate",
+      "Silvan Watch",
+      "Northern Boughs",
+      "Emyn Duir"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Ruled by Oropher and his son Thranduil, the Woodland Realm of northern Mirkwood was home to the fierce and elusive Silvan Elves."
+      }
+    ]
+  },
+  {
+    "name": "Erebor",
+    "leaderName": "King Thorin Oakenshield",
+    "adjective": [
+      "Ereborian"
+    ],
+    "startBias": [
+      "Hill"
+    ],
+    "preferredVictoryType": "Council of Arda",
+    "startIntroPart1": "Hail Thorin Oakenshield, King under the Mountain!",
+    "startIntroPart2": "Beneath the Lonely Mountain gleam the greatest hoards of gold and gems in Middle-earth. Reclaim your ancient wealth and let the Arkenstone shine over all realms.",
+    "declaringWar": "Du Bekâr! Erebor marches to war!",
+    "attacked": "No dragon nor king shall take one coin from the Lonely Mountain!",
+    "defeated": "The halls of Thrór grow cold and dark once more.",
+    "introduction": "I am Thorin, son of Thráin, King under the Mountain.",
+    "neutralHello": "Well met beneath the Mountain.",
+    "hateHello": "Keep your hands off our gold.",
+    "tradeRequest": "Erebor's vaults overflow — what do you offer?",
+    "outerColor": [
+      212,
+      168,
+      36
+    ],
+    "innerColor": [
+      38,
+      42,
+      48
+    ],
+    "uniqueName": "Hoard of the Lonely Mountain",
+    "uniqueText": "+1 Gold from Mines in all cities, +25% Gold in Capital, and double Gold Ore quantity.",
+    "uniques": [
+      "Free Peoples <hidden from users>",
+      "Dwarves <hidden from users>",
+      "[+1 Gold] from [Mine] tiles [in all cities]",
+      "[+25]% [Gold] [in capital]",
+      "[+100]% [Gold Ore] resource production"
+    ],
+    "cities": [
+      "Erebor",
+      "Front Gate",
+      "Ravenhill",
+      "Hall of Thror",
+      "Great Chamber",
+      "Side-door",
+      "Silver-fountain",
+      "Desolation Edge",
+      "Guard-chamber",
+      "Arkenstone Vault",
+      "Lower Halls",
+      "Running Source",
+      "East Spur",
+      "West Spur",
+      "King's Throne",
+      "Cram-store"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Founded by Thráin I and reclaimed by Thorin Oakenshield, Erebor — the Lonely Mountain — was the wealthiest Dwarven realm of the Third Age."
+      }
+    ]
+  },
+  {
+    "name": "Iron Hills",
+    "leaderName": "Lord Dain Ironfoot",
+    "adjective": [
+      "Iron Hills"
+    ],
+    "startBias": [
+      "Hill"
+    ],
+    "preferredVictoryType": "Dominion of Middle-earth",
+    "startIntroPart1": "Hail Dáin Ironfoot, Lord of the Iron Hills and Bane of Azog!",
+    "startIntroPart2": "From the red-ore ridges east of Erebor march the heaviest, most disciplined Dwarven legions in Arda. Forge mountains of iron and crush every foe.",
+    "declaringWar": "To the King! The Iron Hills march to battle!",
+    "attacked": "You will break like glass upon our mattocks and shields!",
+    "defeated": "The furnaces of the Iron Hills are quenched.",
+    "introduction": "I am Dáin Ironfoot. Speak plain and keep your oaths.",
+    "neutralHello": "Hail, friend.",
+    "hateHello": "Stand aside, or taste Iron Hills steel.",
+    "tradeRequest": "Good iron for fair value.",
+    "outerColor": [
+      112,
+      52,
+      42
+    ],
+    "innerColor": [
+      228,
+      210,
+      178
+    ],
+    "uniqueName": "Foundries of Gror",
+    "uniqueText": "Double Iron quantity, +20% Production when constructing Melee units, and +25% Combat Strength for Melee units vs Mounted units.",
+    "uniques": [
+      "Free Peoples <hidden from users>",
+      "Dwarves <hidden from users>",
+      "[+100]% [Iron] resource production",
+      "[+20]% Production when constructing [Melee] units [in all cities]",
+      "[+25]% Strength <for [Melee] units> <vs [Mounted] units>"
+    ],
+    "cities": [
+      "Iron Hills",
+      "Gror's Hall",
+      "Red-ore Deep",
+      "Mattock Hold",
+      "Azanulbizar Memorial",
+      "East Iron-ridge",
+      "North Forge",
+      "Smelter's Gate",
+      "Boar-crag",
+      "Anvil Keep",
+      "Thane's Watch",
+      "Deep-shaft",
+      "Iron-stream",
+      "Hammer-hall",
+      "Shield-wall",
+      "Dain's Bastion"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Settled by Grór of Durin's Folk, the Iron Hills provided the iron-armored phalanxes that turned the tide at Azanulbizar and the Battle of Five Armies."
+      }
+    ]
+  },
+  {
+    "name": "Blue Mountains",
+    "leaderName": "Lord Azaghal",
+    "adjective": [
+      "Belegostian"
+    ],
+    "startBias": [
+      "Hill"
+    ],
+    "preferredVictoryType": "Mastery of the Rings",
+    "startIntroPart1": "Hail Azaghâl, Lord of Belegost and Master of the Ered Luin!",
+    "startIntroPart2": "In the ancient halls of Belegost and Nogrod, Broadbeams and Firebeards craft dragon-helms, mail-coats, and wonders traded from Lindon to the East.",
+    "declaringWar": "Don the war-masks! Belegost and Nogrod march!",
+    "attacked": "Even Glaurung bled before our blades — what hope have you?",
+    "defeated": "The great workshops of the Blue Mountains fall silent.",
+    "introduction": "I am Azaghâl of the Blue Mountains. Our smiths know no equal.",
+    "neutralHello": "Greetings from the Ered Luin.",
+    "hateHello": "Leave our mountain roads.",
+    "tradeRequest": "Masterwork mail and blades await a worthy buyer.",
+    "outerColor": [
+      44,
+      86,
+      148
+    ],
+    "innerColor": [
+      222,
+      226,
+      232
+    ],
+    "uniqueName": "Guilds of Belegost & Nogrod",
+    "uniqueText": "+1 Production and +1 Gold from every Strategic resource, +15% Production when constructing Buildings, and double Copper quantity.",
+    "uniques": [
+      "Free Peoples <hidden from users>",
+      "Dwarves <hidden from users>",
+      "[+1 Production, +1 Gold] from every [Strategic resource]",
+      "[+15]% Production when constructing [All] buildings [in all cities]",
+      "[+100]% [Copper] resource production"
+    ],
+    "cities": [
+      "Belegost",
+      "Nogrod",
+      "Gabilgathol",
+      "Tumunzahar",
+      "Mount Dolmed",
+      "Thorin's Halls",
+      "Ered Luin",
+      "Sarn Athrad East",
+      "Dwarf-road",
+      "Telchar's Forge",
+      "Silver-mine",
+      "Blue-stone Gate",
+      "Broadbeam Hold",
+      "Firebeard Deep",
+      "Lune-ridge",
+      "Mask-hall"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Home to the legendary First Age cities of Belegost and Nogrod, the Blue Mountains were famed for master smiths like Telchar and fierce dragon-fighting warriors."
+      }
+    ]
+  },
+  {
+    "name": "Red Mountains",
+    "leaderName": "Lord Gamil of Orocarni",
+    "adjective": [
+      "Orocarni"
+    ],
+    "startBias": [
+      "Tundra",
+      "Hill"
+    ],
+    "preferredVictoryType": "Dominion of Middle-earth",
+    "startIntroPart1": "Hail Gamil of the Orocarni, Lord of the Eastern Dwarven Clans!",
+    "startIntroPart2": "Far in the East beyond the Sea of Rhûn rise the Red Mountains. Master harsh frontiers, march swiftly over hills, and carve a mighty empire across the wilds.",
+    "declaringWar": "The Eastern Clans descend from the Red Mountains!",
+    "attacked": "We endured the wastes of the East — your siege is nothing!",
+    "defeated": "The eastern halls are sealed forever.",
+    "introduction": "I am Gamil of the Red Mountains. Few Westerners ever reach our gates.",
+    "neutralHello": "Greetings, distant traveller.",
+    "hateHello": "Turn back before the mountain frost claims you.",
+    "tradeRequest": "Rare eastern ores for western goods?",
+    "outerColor": [
+      158,
+      46,
+      36
+    ],
+    "innerColor": [
+      248,
+      216,
+      152
+    ],
+    "uniqueName": "Lords of the Orocarni",
+    "uniqueText": "Units ignore terrain costs when moving into Hills, +1 Food and +1 Production from Tundra tiles, and +25% Production when constructing Settlers.",
+    "uniques": [
+      "Independent <hidden from users>",
+      "Dwarves <hidden from users>",
+      "Units ignore terrain costs when moving into any tile with Hills",
+      "[+1 Food, +1 Production] from [Tundra] tiles [in all cities]",
+      "[+25]% Production when constructing [Settler] units [in all cities]"
+    ],
+    "cities": [
+      "Orocarni",
+      "Red-peak Hall",
+      "Ironfist Deep",
+      "Stiffbeard Hold",
+      "Blacklock Gate",
+      "Stonefoot Vault",
+      "Cuivienen Ridge",
+      "Wild-east Pass",
+      "Cistern-deep",
+      "Cinnabar Mine",
+      "Frost-crag",
+      "Sun-rise Bastion",
+      "Eastern Watch",
+      "Obsidian Seam",
+      "Gamil's Delve",
+      "Far-hill"
+    ],
+    "civilopediaText": [
+      {
+        "text": "The Orocarni, or Red Mountains, lie in the far east of Middle-earth and are home to the four eastern clans of Dwarves who seldom meddled in western wars."
+      }
+    ]
+  },
+  {
+    "name": "The Faithful",
+    "leaderName": "Queen Miriel",
+    "adjective": [
+      "Faithful"
+    ],
+    "startBias": [
+      "Coast"
+    ],
+    "preferredVictoryType": "Light of the Flame Imperishable",
+    "startIntroPart1": "Hail Queen Míriel, Keeper of the White Tree and Voice of the Faithful!",
+    "startIntroPart2": "While shadow corrupted the court of Armenelos, the Faithful kept their oath to the Valar and sailed east to Pelargir. Found thriving coastal havens and resist the Shadow.",
+    "declaringWar": "In the name of the Valar, the Faithful take up arms!",
+    "attacked": "We escaped the Downfall; we shall not fall to you!",
+    "defeated": "The last sapling of Nimloth withers.",
+    "introduction": "I am Míriel, leader of the Faithful. May the light of Eru guide our counsel.",
+    "neutralHello": "Peace be upon your shores.",
+    "hateHello": "Your pride echoes the doom of Armenelos.",
+    "tradeRequest": "The Faithful offer fair harbor and trade.",
+    "outerColor": [
+      24,
+      96,
+      148
+    ],
+    "innerColor": [
+      255,
+      248,
+      220
+    ],
+    "uniqueName": "Exiles of Andunie",
+    "uniqueText": "+1 Movement for Embarked units, +15% Combat Strength in Foreign Land, and +2 Faith and +1 Culture in all coastal cities.",
+    "uniques": [
+      "Free Peoples <hidden from users>",
+      "Men <hidden from users>",
+      "[+1] Movement <for [Embarked] units>",
+      "[+15]% Strength <for [Military] units> <when fighting in [Foreign Land] tiles>",
+      "[+2 Faith, +1 Culture] [in all coastal cities]"
+    ],
+    "cities": [
+      "Pelargir Haven",
+      "Andunie Quay",
+      "Ethir Anduin",
+      "Tolfalas",
+      "Belfalas Bay",
+      "Edhellond",
+      "Star-landing",
+      "Nimloth Port",
+      "Amandil's Rest",
+      "Vinyalonde South",
+      "White-sail Anchorage",
+      "Palantir Keep",
+      "Loyalists' Cove",
+      "West-wind Point",
+      "Oath-haven",
+      "Elendili Hold"
+    ],
+    "civilopediaText": [
+      {
+        "text": "The Elendili, or Faithful of Númenor, remained loyal to the Valar and the Elves during the dark reign of Ar-Pharazôn, establishing colonies such as Pelargir in Middle-earth."
+      }
+    ]
+  },
+  {
+    "name": "Angband",
+    "leaderName": "Morgoth Bauglir",
+    "adjective": [
+      "Angband"
+    ],
+    "startBias": [
+      "Mordor Plains",
+      "Hill"
+    ],
+    "preferredVictoryType": "Dominion of Middle-earth",
+    "startIntroPart1": "Bow before Morgoth Bauglir, First Dark Lord and Master of Thangorodrim!",
+    "startIntroPart2": "Beneath the smoking peaks of the Iron Mountains your furnaces forge terror itself. Unleash hosts of Orcs, Trolls, and Balrogs to shatter the realms of Arda.",
+    "declaringWar": "The Iron Gates open! All Arda shall burn beneath Thangorodrim!",
+    "attacked": "Foolish mortals! You march to your doom before the Throne of Morgoth!",
+    "defeated": "Cast into the Timeless Void... yet my shadow remains in the fabric of Arda.",
+    "introduction": "I am Morgoth, Elder King of Darkness. Submit, or be unmade.",
+    "neutralHello": "Speak swiftly, creature of clay.",
+    "hateHello": "Your defiance amuses me.",
+    "tradeRequest": "Yield tribute to the Iron Crown.",
+    "outerColor": [
+      24,
+      24,
+      28
+    ],
+    "innerColor": [
+      224,
+      48,
+      48
+    ],
+    "uniqueName": "Forges of Thangorodrim",
+    "uniqueText": "+15% Production in all cities, enemy Military units adjacent to your units suffer -10% Combat Strength, and double Morgul-steel quantity.",
+    "uniques": [
+      "Shadow <hidden from users>",
+      "Orcs & Beasts <hidden from users>",
+      "[+15]% [Production] [in all cities]",
+      "[-10]% Strength for enemy [Military] units in adjacent [All] tiles",
+      "[+100]% [Morgul-steel] resource production"
+    ],
+    "cities": [
+      "Angband",
+      "Thangorodrim",
+      "Utumno",
+      "Ard-galen",
+      "Anfauglith",
+      "Dor Daedeloth",
+      "Ered Engrin",
+      "Iron Gate",
+      "Pit of Gothmog",
+      "Dragon-deep",
+      "Ash-plains",
+      "Slag-crag",
+      "Black Spire",
+      "Carcharoth's Den",
+      "Wolf-pit",
+      "Shattered Peak"
+    ],
+    "civilopediaText": [
+      {
+        "text": "The colossal subterranean fortress of Morgoth beneath the volcanic towers of Thangorodrim, home to Balrogs, Dragons, and the first armies of Orcs."
+      }
+    ]
+  },
+  {
+    "name": "Isengard",
+    "leaderName": "Saruman the White",
+    "adjective": [
+      "Isengard"
+    ],
+    "startBias": [
+      "Hill",
+      "Forest"
+    ],
+    "preferredVictoryType": "Mastery of the Rings",
+    "startIntroPart1": "Hail Saruman of Many Colours, Lord of Orthanc and Master of Industry!",
+    "startIntroPart2": "The old world will burn in the fires of industry. Strip the forests, ignite the caverns beneath Isengard, and breed legions of Uruk-hai to conquer the West.",
+    "declaringWar": "A new power is rising! Its victory is at hand!",
+    "attacked": "So you have chosen... death.",
+    "defeated": "You have no idea what powers you have disturbed.",
+    "introduction": "I am Saruman the Wise. Join my vision of order, or be swept aside.",
+    "neutralHello": "Speak; my mind turns on greater gears.",
+    "hateHello": "Foolish obstinacy.",
+    "tradeRequest": "Let industry and wisdom strike a bargain.",
+    "outerColor": [
+      64,
+      68,
+      74
+    ],
+    "innerColor": [
+      245,
+      245,
+      245
+    ],
+    "uniqueName": "Fires of Industry",
+    "uniqueText": "+25% Production when constructing Land units in Capital, +20% Production in Capital, and Melee units gain +50% XP from combat.",
+    "uniques": [
+      "Shadow <hidden from users>",
+      "Orcs & Beasts <hidden from users>",
+      "[+25]% Production when constructing [Land] units [in capital]",
+      "[+20]% [Production] [in capital]",
+      "[+50]% XP gained from combat <for [Melee] units>"
+    ],
+    "cities": [
+      "Orthanc",
+      "Isengard",
+      "Nan Curunir",
+      "Ring of Isengard",
+      "Angrenost",
+      "Dol Baran",
+      "Methedras",
+      "Fords of Isen West",
+      "Gap of Rohan",
+      "Adorn Vale",
+      "Caverns of Fire",
+      "Iron-wheel Pit",
+      "White Hand Keep",
+      "Dam of Angren",
+      "Uruk-camp",
+      "Wizard's Vale"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Centered on the impenetrable black tower of Orthanc, Isengard was transformed by Saruman into a smoking industrial war-machine producing Uruk-hai and blasting-fire."
+      }
+    ]
+  },
+  {
+    "name": "Dol Guldur",
+    "leaderName": "The Necromancer",
+    "adjective": [
+      "Guldur"
+    ],
+    "startBias": [
+      "Forest",
+      "Marsh"
+    ],
+    "preferredVictoryType": "Light of the Flame Imperishable",
+    "startIntroPart1": "Awaken, Necromancer of Dol Guldur, Shadow in the South of Greenwood!",
+    "startIntroPart2": "From the Hill of Sorcery your dark influence spreads across Mirkwood. Corrupt the forests, drain the life from your foes, and command dread wraiths.",
+    "declaringWar": "Darkness pours from the Hill of Sorcery!",
+    "attacked": "Your armies enter a cursed wood from which none return!",
+    "defeated": "The fortress of Amon Lanc is cleansed... for now.",
+    "introduction": "I am the Shadow of Dol Guldur. Tremble before the Hill of Sorcery.",
+    "neutralHello": "Whispers in the dark greet you.",
+    "hateHello": "Your light offends this forest.",
+    "tradeRequest": "Dark lore has a price.",
+    "outerColor": [
+      56,
+      26,
+      78
+    ],
+    "innerColor": [
+      152,
+      232,
+      92
+    ],
+    "uniqueName": "Hill of Dark Sorcery",
+    "uniqueText": "Military units heal 15 HP upon killing an enemy, +15% Combat Strength for Land units in Forests, and +1 Faith from Forest tiles.",
+    "uniques": [
+      "Shadow <hidden from users>",
+      "Orcs & Beasts <hidden from users>",
+      "Heals [15] damage if it kills a unit <for [Military] units>",
+      "[+15]% Strength <for [Land] units> <when fighting in [Forest] tiles>",
+      "[+1 Faith] from [Forest] tiles [in all cities]"
+    ],
+    "cities": [
+      "Dol Guldur",
+      "Amon Lanc",
+      "Southern Mirkwood",
+      "Emyn-nu-Fuin",
+      "East Bight South",
+      "Necromancer's Spire",
+      "Dungeons of Thrain",
+      "Wraith-gate",
+      "Blighted Wood",
+      "Cursed Ford",
+      "Shadow-eaves",
+      "Black-stream",
+      "Khamul's Watch",
+      "Guldur Keep",
+      "Ashen Glade",
+      "Ruin of Lanc"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Built atop Amon Lanc in southern Mirkwood, Dol Guldur served as Sauron's secret stronghold as the Necromancer and later the seat of Khamûl the Easterling."
+      }
+    ]
+  },
+  {
+    "name": "Angmar",
+    "leaderName": "Witch-king of Angmar",
+    "adjective": [
+      "Angmarian"
+    ],
+    "startBias": [
+      "Tundra"
+    ],
+    "preferredVictoryType": "Dominion of Middle-earth",
+    "startIntroPart1": "Hail the Witch-king, Lord of the Nazgûl and Iron Crown of Angmar!",
+    "startIntroPart2": "In the frozen wastes north of Eriador you raise barrow-wights and frost-hardened legions. Break the kingdoms of the North with winter attrition and dread.",
+    "declaringWar": "This is my hour! Angmar marches south!",
+    "attacked": "No living man can hinder me!",
+    "defeated": "The Iron Crown shatters in the snow.",
+    "introduction": "I am the Witch-king of Angmar. Cold death awaits the proud.",
+    "neutralHello": "Speak before the frost takes you.",
+    "hateHello": "You will join the wights of Carn Dûm.",
+    "tradeRequest": "Bargain with the Iron Crown if you dare.",
+    "outerColor": [
+      18,
+      34,
+      62
+    ],
+    "innerColor": [
+      128,
+      198,
+      240
+    ],
+    "uniqueName": "Frost & Dread of Carn Dum",
+    "uniqueText": "+20% Combat Strength for Land units in Tundra, +1 Food and +1 Production from Tundra tiles, and enemy Military units adjacent to yours suffer -10% Strength.",
+    "uniques": [
+      "Shadow <hidden from users>",
+      "Orcs & Beasts <hidden from users>",
+      "[+20]% Strength <for [Land] units> <when fighting in [Tundra] tiles>",
+      "[+1 Food, +1 Production] from [Tundra] tiles [in all cities]",
+      "[-10]% Strength for enemy [Military] units in adjacent [All] tiles"
+    ],
+    "cities": [
+      "Carn Dum",
+      "Urugarth",
+      "Nan Gurth",
+      "Gorothlad",
+      "Malenhad",
+      "Himbar",
+      "Aughaire",
+      "Ram Duath",
+      "Imlad Balchorth",
+      "Litash",
+      "Forodwaith Gate",
+      "Barad Gularan",
+      "Fasach-larran",
+      "Iron-crown Keep",
+      "Barrow-hold",
+      "Frost-spire"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Founded by the Lord of the Nazgûl in the frozen northern marches, the Witch-realm of Angmar waged centuries of bitter war that shattered the kingdom of Arnor."
+      }
+    ]
+  },
+  {
+    "name": "Gundabad",
+    "leaderName": "Azog the Defiler",
+    "adjective": [
+      "Gundabad"
+    ],
+    "startBias": [
+      "Hill"
+    ],
+    "preferredVictoryType": "Dominion of Middle-earth",
+    "startIntroPart1": "Rise, Azog the Defiler, Warlord of Mount Gundabad and the Misty Mountains!",
+    "startIntroPart2": "Through miles of hidden tunnels beneath the peaks your Goblin hordes and Warg-riders strike without warning. Swarm the hills, pillage the valleys, and drown the surface in war.",
+    "declaringWar": "Sound the war-horns! The mountain hordes pour forth!",
+    "attacked": "Let the slopes run red with their blood!",
+    "defeated": "Another warlord will crawl from the deep to finish what I began.",
+    "introduction": "I am Azog of Gundabad. Your lands look ripe for raiding.",
+    "neutralHello": "What do you want, surface-dweller?",
+    "hateHello": "We will pick your bones clean!",
+    "tradeRequest": "Plunder for steel — speak up!",
+    "outerColor": [
+      78,
+      42,
+      34
+    ],
+    "innerColor": [
+      188,
+      212,
+      54
+    ],
+    "uniqueName": "Tunnels of the Misty Mountains",
+    "uniqueText": "Units ignore terrain costs when moving into Hills, Melee units pillage without spending movement, and Melee units gain +50% XP from combat.",
+    "uniques": [
+      "Shadow <hidden from users>",
+      "Orcs & Beasts <hidden from users>",
+      "Units ignore terrain costs when moving into any tile with Hills",
+      "No movement cost to pillage <for [Melee] units>",
+      "[+50]% XP gained from combat <for [Melee] units>"
+    ],
+    "cities": [
+      "Mount Gundabad",
+      "Goblin-town",
+      "Grey Mountains",
+      "Withered Heath",
+      "Mount Gram",
+      "High Pass Caves",
+      "Ettenmoors",
+      "Misty Peaks",
+      "Bolg's Hold",
+      "Warg-den",
+      "Tunnel-gate",
+      "Skulker's Deep",
+      "Redhorn Warrens",
+      "Cold-crag",
+      "Gundabad Gate",
+      "Orc-pit"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Originally an ancient Dwarven holy site, Mount Gundabad became the foremost fortress of the Orcs and Wargs of the northern Misty and Grey Mountains."
+      }
+    ]
+  },
+  {
+    "name": "Shelob's Brood",
+    "leaderName": "Shelob",
+    "adjective": [
+      "Brood"
+    ],
+    "startBias": [
+      "Hill",
+      "Forest"
+    ],
+    "preferredVictoryType": "Dominion of Middle-earth",
+    "startIntroPart1": "Creep forth, Shelob the Great, Last Child of Ungoliant!",
+    "startIntroPart2": "In the lightless clefts of Cirith Ungol and the shadowed passes your brood weaves deadly snares. Ambush unwary armies in rough terrain and feast upon the fallen.",
+    "declaringWar": "Hsssss! Fresh prey wanders into the web!",
+    "attacked": "Struggle all you wish — the web only tightens!",
+    "defeated": "The Great Spider retreats into the deepest dark.",
+    "introduction": "The shadows of Torech Ungol whisper hunger...",
+    "neutralHello": "Step closer into the dark...",
+    "hateHello": "You bring light where only shadow belongs!",
+    "tradeRequest": "Offer tribute, or become the feast.",
+    "outerColor": [
+      42,
+      18,
+      48
+    ],
+    "innerColor": [
+      218,
+      72,
+      148
+    ],
+    "uniqueName": "Snare of Torech Ungol",
+    "uniqueText": "+20% Combat Strength when attacking in Rough terrain, Melee units heal 20 HP upon killing a unit, and enemy Military units adjacent to yours suffer -10% Strength.",
+    "uniques": [
+      "Shadow <hidden from users>",
+      "Orcs & Beasts <hidden from users>",
+      "[+20]% Strength <when attacking> <when fighting in [Rough terrain] tiles>",
+      "Heals [20] damage if it kills a unit <for [Melee] units>",
+      "[-10]% Strength for enemy [Military] units in adjacent [All] tiles"
+    ],
+    "cities": [
+      "Cirith Ungol",
+      "Torech Ungol",
+      "Ephel Duath Pass",
+      "Nan Dungortheb",
+      "Spider's Cleft",
+      "Web-hollow",
+      "Morgul Stair",
+      "Shadow-lair",
+      "Venom-pit",
+      "Silk-cavern",
+      "Ungoliant's Well",
+      "Dark-tunnel",
+      "Fang-crag",
+      "Gloom-pass",
+      "Brood-nest",
+      "Black-web"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Dwelling in Torech Ungol above the Pass of Cirith Ungol, Shelob and her monstrous brood of Great Spiders were the last terror descended from Ungoliant."
+      }
+    ]
+  },
+  {
+    "name": "The Southlands",
+    "leaderName": "Adar",
+    "adjective": [
+      "Southlander"
+    ],
+    "startBias": [
+      "Hill",
+      "Mordor Plains"
+    ],
+    "preferredVictoryType": "Dominion of Middle-earth",
+    "startIntroPart1": "Rise, Adar, Lord-father of the Uruk and Master of the Southlands!",
+    "startIntroPart2": "Before the mountain erupted, the Southlands were a contested borderland of watchtowers and broken oaths. Forge a home for your children and pacify conquered strongholds swiftly.",
+    "declaringWar": "The Uruk will claim a home of their own — in fire and ash!",
+    "attacked": "We are no slaves! We fight for our land!",
+    "defeated": "The sun burns too bright over the Southlands...",
+    "introduction": "I am Adar. Do not call us Orcs; we are Uruk, and we seek our own realm.",
+    "neutralHello": "Speak with respect.",
+    "hateHello": "You would deny us even the ash.",
+    "tradeRequest": "Let us deal before swords are drawn.",
+    "outerColor": [
+      88,
+      38,
+      22
+    ],
+    "innerColor": [
+      232,
+      168,
+      92
+    ],
+    "uniqueName": "Oath of the Ash-vale",
+    "uniqueText": "-25% Unhappiness from Population in all cities, +15% Combat Strength for Land units in Hills, and +1 Production from Mordor Plains.",
+    "uniques": [
+      "Shadow <hidden from users>",
+      "Orcs & Beasts <hidden from users>",
+      "[-25]% Unhappiness from [Population] [in all cities]",
+      "[+15]% Strength <for [Land] units> <when fighting in [Hill] tiles>",
+      "[+1 Production] from [Mordor Plains] tiles [in all cities]"
+    ],
+    "cities": [
+      "Ostirith",
+      "Tirharad",
+      "Hordern",
+      "Orodruin Vale",
+      "Southlands Keep",
+      "Ash-watch",
+      "Uruk-haven",
+      "Dam of Ostirith",
+      "Black-ridge",
+      "Valley of Shadow",
+      "Gorgoroth South",
+      "Nurnen Shore",
+      "Trench-camp",
+      "Shattered Watch",
+      "Cinder-ford",
+      "Adar's Hold"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Once a green borderland watched by Elven garrisons, the Southlands were seized by Adar and his Uruk host before the eruption of Orodruin forged the realm of Mordor."
+      }
+    ]
+  },
+  {
+    "name": "Haradrim",
+    "leaderName": "Suladan the Serpent Lord",
+    "adjective": [
+      "Haradrim"
+    ],
+    "startBias": [
+      "Desert"
+    ],
+    "preferredVictoryType": "Dominion of Middle-earth",
+    "startIntroPart1": "Hail Suladân, Serpent Lord of the Sunlands and Master of the Mûmakil!",
+    "startIntroPart2": "Across the scorching dunes of Haradwaith your oasis bazaars flourish and towering war-beasts shake the earth. Unleash the fury of the South!",
+    "declaringWar": "Unfurl the Black Serpent! The Mûmakil trample all before them!",
+    "attacked": "The sun-bleached bones of our foes line the roads of Harad!",
+    "defeated": "The sands reclaim our citadels.",
+    "introduction": "I am Suladân of Harad. Respect the Serpent Banner, or face the Oliphaunts.",
+    "neutralHello": "Peace under the burning sun.",
+    "hateHello": "Northern fools have short memories.",
+    "tradeRequest": "Spices, ivory, and gold from the Southlands.",
+    "outerColor": [
+      188,
+      92,
+      18
+    ],
+    "innerColor": [
+      248,
+      224,
+      118
+    ],
+    "uniqueName": "Lords of the Sunlands",
+    "uniqueText": "+1 Food and +1 Gold from Desert tiles, +20% Combat Strength for Land units in Desert, and double Ivory quantity.",
+    "uniques": [
+      "Shadow <hidden from users>",
+      "Men <hidden from users>",
+      "[+1 Food, +1 Gold] from [Desert] tiles [in all cities]",
+      "[+20]% Strength <for [Land] units> <when fighting in [Desert] tiles>",
+      "[+100]% [Ivory] resource production"
+    ],
+    "cities": [
+      "Haradwaith",
+      "Umbar Road",
+      "Near Harad",
+      "Far Harad",
+      "Kharadune",
+      "Serpent's Oasis",
+      "Harnen Crossing",
+      "Poros South",
+      "Sun-gate",
+      "Ivory Bazaar",
+      "Red Dune Keep",
+      "Dune-spire",
+      "Abrakhan",
+      "Caravan Wells",
+      "Scorpion Pass",
+      "Suladan's Hold"
+    ],
+    "civilopediaText": [
+      {
+        "text": "The proud desert kingdoms of Haradwaith marched to war beneath the banner of the Black Serpent, feared across Middle-earth for their towering Mûmakil."
+      }
+    ]
+  },
+  {
+    "name": "Corsairs of Umbar",
+    "leaderName": "Castamir the Usurper",
+    "adjective": [
+      "Corsair"
+    ],
+    "startBias": [
+      "Coast"
+    ],
+    "preferredVictoryType": "Dominion of Middle-earth",
+    "startIntroPart1": "Hoist the black sails, Castamir, Admiral of the Corsairs of Umbar!",
+    "startIntroPart2": "From the fortified haven of Umbar your swift dromonds terrorize the coasts of Belfalas and beyond. Plunder enemy ships and cities for gold and rule the southern seas.",
+    "declaringWar": "Raise the black sails! Every coast shall pay us tribute!",
+    "attacked": "Try to take Umbar and feed the fishes of the Great Sea!",
+    "defeated": "Our fleets sink beneath the crimson waves.",
+    "introduction": "I am Castamir of Umbar. Pay your toll, or watch your ports burn.",
+    "neutralHello": "Fair winds — for a price.",
+    "hateHello": "Your merchant ships look plump and slow.",
+    "tradeRequest": "Plundered gold spends as well as any other.",
+    "outerColor": [
+      18,
+      18,
+      24
+    ],
+    "innerColor": [
+      232,
+      178,
+      36
+    ],
+    "uniqueName": "Scourge of the Coasts",
+    "uniqueText": "Earn 50% of damage dealt to Military units as Gold, +1 Movement for Naval units, and Military units pillage without spending movement.",
+    "uniques": [
+      "Independent <hidden from users>",
+      "Men <hidden from users>",
+      "Earn [50]% of the damage done to [Military] units as [Gold]",
+      "[+1] Movement <for [Water] units>",
+      "No movement cost to pillage <for [Military] units>"
+    ],
+    "cities": [
+      "Umbar",
+      "Haven of the Corsairs",
+      "Cape of Umbar",
+      "Black-sail Quay",
+      "Castamir's Bastion",
+      "Gilded Cove",
+      "Harnen Mouth",
+      "Corsair's Reach",
+      "Chain-harbor",
+      "Pillar of the Kings",
+      "Southern Mole",
+      "Raider's Point",
+      "Sunken Reef",
+      "Salt-watch",
+      "Dromond Yards",
+      "Blood-tide"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Originally a great Númenórean fortress, Umbar became the feared stronghold of the Black Númenóreans and Corsair fleets that raided Gondor's coasts for centuries."
+      }
+    ]
+  },
+  {
+    "name": "Easterlings of Rhun",
+    "leaderName": "Khamul the Easterling",
+    "adjective": [
+      "Easterling"
+    ],
+    "startBias": [
+      "Plains"
+    ],
+    "preferredVictoryType": "Dominion of Middle-earth",
+    "startIntroPart1": "Hail Khamûl, Warlord of Rhûn and Lord of the Eastern Steppes!",
+    "startIntroPart2": "Around the vast Sea of Rhûn your disciplined kataphrakts and wainriders control the great caravan roads of the East. Grow wealthy through trade posts and crush foes with armored cavalry.",
+    "declaringWar": "The golden banners of Rhûn advance! None can break our ranks!",
+    "attacked": "Westerners know nothing of true discipline. Prepare to fall!",
+    "defeated": "The banners of Rhûn are trampled into the steppe.",
+    "introduction": "I am Khamûl of Rhûn. Yield the road, or face the Wainriders.",
+    "neutralHello": "Greetings from the Sea of Rhûn.",
+    "hateHello": "Your defiance will be repaid in steel.",
+    "tradeRequest": "The Eastern Caravan offers rare goods.",
+    "outerColor": [
+      152,
+      22,
+      32
+    ],
+    "innerColor": [
+      246,
+      204,
+      62
+    ],
+    "uniqueName": "Wainriders of the Sea of Rhun",
+    "uniqueText": "+1 Gold and +1 Science from Trading Posts, +20% Combat Strength for Mounted units in Plains, and +15% Production when constructing Mounted units.",
+    "uniques": [
+      "Shadow <hidden from users>",
+      "Men <hidden from users>",
+      "[+1 Gold, +1 Science] from [Trading post] tiles [in all cities]",
+      "[+20]% Strength <for [Mounted] units> <when fighting in [Plains] tiles>",
+      "[+15]% Production when constructing [Mounted] units [in all cities]"
+    ],
+    "cities": [
+      "Rhun",
+      "Sea of Rhun",
+      "Mistrand",
+      "Kelepar",
+      "Araw's Plains",
+      "Wain-fort",
+      "Steppe Citadel",
+      "Golden Gate",
+      "Carnen Bend",
+      "East-march",
+      "Balchoth Camp",
+      "Kataphrakt Keep",
+      "Crimson Banner",
+      "Salt-steppe",
+      "Khamul's Spire",
+      "Iron-wheel"
+    ],
+    "civilopediaText": [
+      {
+        "text": "The disciplined nations of Rhûn — including the Wainriders and Balchoth — fielded gleaming bronze-and-gold armored cavalry and pikes from the shores of the Sea of Rhûn."
+      }
+    ]
+  },
+  {
+    "name": "Variags of Khand",
+    "leaderName": "Overlord of Khand",
+    "adjective": [
+      "Khandish"
+    ],
+    "startBias": [
+      "Plains",
+      "Desert"
+    ],
+    "preferredVictoryType": "Dominion of Middle-earth",
+    "startIntroPart1": "Ride forth, Overlord of Khand, Master of the Steppe Horse-archers!",
+    "startIntroPart2": "South-east of Mordor stretch the windswept plateaus of Khand, where swift Variag riders loose storms of arrows and vanish before foes can strike back.",
+    "declaringWar": "Loose the arrows! The Variags ride for plunder and glory!",
+    "attacked": "Catch the wind if you can — our horsemen will bleed you dry!",
+    "defeated": "The war-camps of Khand are scattered to the dust.",
+    "introduction": "I am the Overlord of Khand. Gold buys our friendship; steel meets our foes.",
+    "neutralHello": "Speak swiftly, rider.",
+    "hateHello": "Your slow armies are easy prey.",
+    "tradeRequest": "Horses and mercenaries for a fair price.",
+    "outerColor": [
+      128,
+      72,
+      24
+    ],
+    "innerColor": [
+      242,
+      232,
+      188
+    ],
+    "uniqueName": "Swift Arrows of the Plateau",
+    "uniqueText": "+1 Movement for Archery units, +15% Combat Strength for Ranged units in Open terrain, and +1 Gold and +1 Production from Pastures.",
+    "uniques": [
+      "Independent <hidden from users>",
+      "Men <hidden from users>",
+      "[+1] Movement <for [Archery] units>",
+      "[+15]% Strength <for [Ranged] units> <when fighting in [Open terrain] tiles>",
+      "[+1 Gold, +1 Production] from [Pasture] tiles [in all cities]"
+    ],
+    "cities": [
+      "Khand",
+      "Sturlurtsa",
+      "Amrun",
+      "Upper Khand",
+      "Lower Khand",
+      "Nurnen Pass",
+      "Variag Camp",
+      "Red-wind Steppe",
+      "Horse-lord's Well",
+      "Quiver-ridge",
+      "Dust-gate",
+      "Saddle-hold",
+      "Southern Plateau",
+      "Spear-rest",
+      "Nomad's Ford",
+      "Sun-mesa"
+    ],
+    "civilopediaText": [
+      {
+        "text": "A fierce nomadic people dwelling south-east of Mordor, the Variags of Khand were renowned horse-archers and charioteers who fought in the War of the Ring."
+      }
+    ]
+  },
+  {
+    "name": "Dunland",
+    "leaderName": "Wulf son of Freca",
+    "adjective": [
+      "Dunlending"
+    ],
+    "startBias": [
+      "Hill"
+    ],
+    "preferredVictoryType": "Dominion of Middle-earth",
+    "startIntroPart1": "Rise, Wulf son of Freca, High Chieftain of the Dunlendings!",
+    "startIntroPart2": "Driven from the green plains into the stony hills of Enedwaith, the clans of Dunland burn with fierce pride. Raid richer empires and topple kingdoms far larger than your own.",
+    "declaringWar": "Reclaim our ancestral lands! Burn the straw-heads' halls!",
+    "attacked": "Every hill in Dunland is a fortress — come and bleed for it!",
+    "defeated": "The hill-forts fall, yet our oath of vengeance lives on.",
+    "introduction": "I am Wulf of Dunland. We owe no fealty to Gondor or Rohan.",
+    "neutralHello": "Speak plain, outsider.",
+    "hateHello": "Thieves of our land — begone!",
+    "tradeRequest": "Trade fairly, or we will take it by force.",
+    "outerColor": [
+      128,
+      42,
+      62
+    ],
+    "innerColor": [
+      240,
+      206,
+      132
+    ],
+    "uniqueName": "Vengeance of the Hill-clans",
+    "uniqueText": "+20% Combat Strength against civilizations with more Cities than you, Military units pillage without spending movement, and +15% Strength for Melee units in Hills.",
+    "uniques": [
+      "Independent <hidden from users>",
+      "Men <hidden from users>",
+      "[+20]% Strength <when fighting units from a Civilization with more Cities than you>",
+      "No movement cost to pillage <for [Military] units>",
+      "[+15]% Strength <for [Melee] units> <when fighting in [Hill] tiles>"
+    ],
+    "cities": [
+      "Dunland",
+      "Freca's Hold",
+      "Galtrev",
+      "Lhanuch",
+      "Enedwaith",
+      "Isen-hill",
+      "Dunbog",
+      "Starkmoor",
+      "Pren Gwydh",
+      "Trum Dreng",
+      "Wulf's Crag",
+      "Clan-hearth",
+      "Tharbad South",
+      "Red-stone Fort",
+      "Greyflood Watch",
+      "High-cairn"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Ancient hill-folk of Enedwaith and Dunland who fiercely resisted both Númenórean colonists and the Rohirrim, led to their greatest triumph during Wulf's siege of Edoras."
+      }
+    ]
+  },
+  {
+    "name": "Woses",
+    "leaderName": "Ghan-buri-Ghan",
+    "adjective": [
+      "Druedain"
+    ],
+    "startBias": [
+      "Forest"
+    ],
+    "preferredVictoryType": "Light of the Flame Imperishable",
+    "startIntroPart1": "Greetings, Ghân-buri-Ghân, Headman of the Drúedain of Drúadan Forest!",
+    "startIntroPart2": "Older than the kingdoms of Stone-houses, the Wild Men move unseen through deep woods and carve watchful Púkel-men to ward their glades. Master the forest and remain untrackable.",
+    "declaringWar": "Wild Men hunt Gorgûn and foes with poisoned darts!",
+    "attacked": "Leave Wild Men's woods alone, or never find the path out!",
+    "defeated": "The Woses vanish deeper into the ancient trees.",
+    "introduction": "I am Ghân-buri-Ghân. Leave Drúadan Forest in peace, and we are friends.",
+    "neutralHello": "Wild Men hear you coming.",
+    "hateHello": "You bring fire and axes to our woods.",
+    "tradeRequest": "Forest herbs and secret paths for peace.",
+    "outerColor": [
+      58,
+      92,
+      46
+    ],
+    "innerColor": [
+      228,
+      214,
+      168
+    ],
+    "uniqueName": "Secrets of Druadan Forest",
+    "uniqueText": "Units move through friendly Forests as if they have roads, +25% Combat Strength when defending in Forests, and +1 Food and +1 Faith from Forest tiles.",
+    "uniques": [
+      "Independent <hidden from users>",
+      "Men <hidden from users>",
+      "All units move through Forest and Jungle Tiles in friendly territory as if they have roads. These tiles can be used to establish City Connections upon researching the Wheel.",
+      "[+25]% Strength <when defending> <when fighting in [Forest] tiles>",
+      "[+1 Food, +1 Faith] from [Forest] tiles [in all cities]"
+    ],
+    "cities": [
+      "Druadan Forest",
+      "Stonewain Valley",
+      "Eilenach",
+      "Druwaith Iaur",
+      "Pukel-glade",
+      "Ghan's Clearing",
+      "Hidden Path",
+      "Watch-stone Ridge",
+      "Anorien Woods",
+      "Deep Canopy",
+      "Dart-hollow",
+      "Ancient Drum",
+      "Moss-cairn",
+      "Brethil Kin",
+      "Wild-eaves",
+      "Silent Trail"
+    ],
+    "civilopediaText": [
+      {
+        "text": "The Drúedain, or Woses, were an ancient, secretive forest-dwelling people famed for their uncanny woodcraft, poisoned darts, and magical Watch-stones."
+      }
+    ]
+  },
+  {
+    "name": "Bree",
+    "cityStateType": "Mercantile",
+    "declaringWar": "Bree takes up arms to defend its independence!",
+    "attacked": "You will regret striking Bree!",
+    "defeated": "Bree has fallen.",
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      168,
+      128,
+      62
+    ],
+    "cities": [
+      "Bree",
+      "Staddle",
+      "Combe",
+      "Archet"
+    ]
+  },
+  {
+    "name": "Entwood",
+    "cityStateType": "Entwood",
+    "declaringWar": "Entwood takes up arms to defend its independence!",
+    "attacked": "You will regret striking Entwood!",
+    "defeated": "Entwood has fallen.",
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      34,
+      112,
+      48
+    ],
+    "cities": [
+      "Wellinghall",
+      "Derndingle",
+      "Fangorn"
+    ]
+  },
+  {
+    "name": "Eagle's Eyrie",
+    "cityStateType": "Eagle's Eyrie",
+    "declaringWar": "Eagle's Eyrie takes up arms to defend its independence!",
+    "attacked": "You will regret striking Eagle's Eyrie!",
+    "defeated": "Eagle's Eyrie has fallen.",
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      218,
+      168,
+      42
+    ],
+    "cities": [
+      "Eagle's Eyrie",
+      "Carrock Peak"
+    ]
+  },
+  {
+    "name": "Paths of the Dead",
+    "cityStateType": "Paths of the Dead",
+    "declaringWar": "Paths of the Dead takes up arms to defend its independence!",
+    "attacked": "You will regret striking Paths of the Dead!",
+    "defeated": "Paths of the Dead has fallen.",
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      105,
+      132,
+      140
+    ],
+    "cities": [
+      "Dunharrow Dimholt",
+      "Erech"
+    ]
+  },
+  {
+    "name": "Tom Bombadil's House",
+    "cityStateType": "Cultured",
+    "declaringWar": "Tom Bombadil's House takes up arms to defend its independence!",
+    "attacked": "You will regret striking Tom Bombadil's House!",
+    "defeated": "Tom Bombadil's House has fallen.",
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      48,
+      148,
+      212
+    ],
+    "cities": [
+      "Withywindle",
+      "Barrow-edge"
+    ]
+  },
+  {
+    "name": "Dorwinion",
+    "cityStateType": "Mercantile",
+    "declaringWar": "Dorwinion takes up arms to defend its independence!",
+    "attacked": "You will regret striking Dorwinion!",
+    "defeated": "Dorwinion has fallen.",
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      148,
+      38,
+      92
+    ],
+    "cities": [
+      "Dorwinion",
+      "Vine-haven"
+    ]
+  },
+  {
+    "name": "Lossoth of Forochel",
+    "cityStateType": "Maritime",
+    "declaringWar": "Lossoth of Forochel takes up arms to defend its independence!",
+    "attacked": "You will regret striking Lossoth of Forochel!",
+    "defeated": "Lossoth of Forochel has fallen.",
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      168,
+      212,
+      232
+    ],
+    "cities": [
+      "Forochel",
+      "Icebay Camp"
+    ]
+  },
+  {
+    "name": "Rhosgobel",
+    "cityStateType": "Religious",
+    "declaringWar": "Rhosgobel takes up arms to defend its independence!",
+    "attacked": "You will regret striking Rhosgobel!",
+    "defeated": "Rhosgobel has fallen.",
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      118,
+      152,
+      72
+    ],
+    "cities": [
+      "Rhosgobel",
+      "Radagast's Glade"
+    ]
+  },
+  {
+    "name": "Crissaegrim",
+    "cityStateType": "Militaristic",
+    "declaringWar": "Crissaegrim takes up arms to defend its independence!",
+    "attacked": "You will regret striking Crissaegrim!",
+    "defeated": "Crissaegrim has fallen.",
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      198,
+      178,
+      128
+    ],
+    "cities": [
+      "Crissaegrim",
+      "Thorondor's Spire"
+    ]
+  },
+  {
+    "name": "Tol Morwen",
+    "cityStateType": "Cultured",
+    "declaringWar": "Tol Morwen takes up arms to defend its independence!",
+    "attacked": "You will regret striking Tol Morwen!",
+    "defeated": "Tol Morwen has fallen.",
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      92,
+      128,
+      168
+    ],
+    "cities": [
+      "Tol Morwen",
+      "Western Isle"
+    ]
+  },
+  {
+    "name": "Himling",
+    "cityStateType": "Maritime",
+    "declaringWar": "Himling takes up arms to defend its independence!",
+    "attacked": "You will regret striking Himling!",
+    "defeated": "Himling has fallen.",
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      122,
+      148,
+      172
+    ],
+    "cities": [
+      "Himling",
+      "Maedhros' Crag"
+    ]
+  },
+  {
+    "name": "Avathar",
+    "cityStateType": "Religious",
+    "declaringWar": "Avathar takes up arms to defend its independence!",
+    "attacked": "You will regret striking Avathar!",
+    "defeated": "Avathar has fallen.",
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      68,
+      52,
+      88
+    ],
+    "cities": [
+      "Avathar",
+      "Pelori Shadow"
+    ]
+  },
+  {
+    "name": "Kingdom of Rhovanion",
+    "cityStateType": "Militaristic",
+    "declaringWar": "Kingdom of Rhovanion takes up arms to defend its independence!",
+    "attacked": "You will regret striking Kingdom of Rhovanion!",
+    "defeated": "Kingdom of Rhovanion has fallen.",
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      62,
+      132,
+      72
+    ],
+    "cities": [
+      "Rhovanion",
+      "Vidugavia's Hall"
+    ]
+  },
+  {
+    "name": "Ephel Brandir",
+    "cityStateType": "Militaristic",
+    "declaringWar": "Ephel Brandir takes up arms to defend its independence!",
+    "attacked": "You will regret striking Ephel Brandir!",
+    "defeated": "Ephel Brandir has fallen.",
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      98,
+      122,
+      68
+    ],
+    "cities": [
+      "Ephel Brandir",
+      "Amon Obel"
+    ]
+  },
+  {
+    "name": "Tharbad",
+    "cityStateType": "Mercantile",
+    "declaringWar": "Tharbad takes up arms to defend its independence!",
+    "attacked": "You will regret striking Tharbad!",
+    "defeated": "Tharbad has fallen.",
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      142,
+      112,
+      82
+    ],
+    "cities": [
+      "Tharbad",
+      "Gwathlo Bridge"
+    ]
+  },
+  {
+    "name": "Lond Daer",
+    "cityStateType": "Maritime",
+    "declaringWar": "Lond Daer takes up arms to defend its independence!",
+    "attacked": "You will regret striking Lond Daer!",
+    "defeated": "Lond Daer has fallen.",
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      48,
+      112,
+      152
+    ],
+    "cities": [
+      "Lond Daer",
+      "Vinyalonde Quay"
+    ]
+  },
+  {
+    "name": "Esgaroth Enclave",
+    "cityStateType": "Maritime",
+    "declaringWar": "Esgaroth Enclave takes up arms to defend its independence!",
+    "attacked": "You will regret striking Esgaroth Enclave!",
+    "defeated": "Esgaroth Enclave has fallen.",
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      62,
+      138,
+      178
+    ],
+    "cities": [
+      "Lake-pier",
+      "Barding Wharf"
+    ]
+  },
+  {
+    "name": "Old Forest",
+    "cityStateType": "Religious",
+    "declaringWar": "Old Forest takes up arms to defend its independence!",
+    "attacked": "You will regret striking Old Forest!",
+    "defeated": "Old Forest has fallen.",
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      38,
+      88,
+      52
+    ],
+    "cities": [
+      "Old Forest",
+      "Bonfire Glade"
+    ]
+  }
+]

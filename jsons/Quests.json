@@ -1,0 +1,118 @@
+[
+  {
+    "name": "Route",
+    "description": "Build a road to connect your capital to our realm.",
+    "influence": 50,
+    "weightForCityStateType": {
+      "Maritime": 1.2,
+      "Mercantile": 1.5
+    }
+  },
+  {
+    "name": "Clear Barbarian Camp",
+    "description": "Orc raiders and foul creatures threaten our borders! Destroy their nearby encampment.",
+    "influence": 50,
+    "weightForCityStateType": {
+      "Militaristic": 1.5
+    }
+  },
+  {
+    "name": "Construct Wonder",
+    "description": "Our sages wish to see [wonder] built in Middle-earth. Complete it to earn our gratitude!",
+    "influence": 40,
+    "weightForCityStateType": {
+      "Cultured": 1.5,
+      "Religious": 1.2
+    }
+  },
+  {
+    "name": "Connect Resource",
+    "description": "Our people desire [resource]. Connect it to your trade network to earn our friendship!",
+    "influence": 40,
+    "weightForCityStateType": {
+      "Mercantile": 1.5,
+      "Maritime": 1.2
+    }
+  },
+  {
+    "name": "Acquire Great Person",
+    "description": "We seek the wisdom of a [greatPerson]. Bring forth one in your realm to gain our favor.",
+    "influence": 40,
+    "weightForCityStateType": {
+      "Cultured": 1.3
+    }
+  },
+  {
+    "name": "Conquer City State",
+    "description": "Our rival [cityState] has wronged us. Subdue them and we will reward you!",
+    "influence": 80,
+    "weightForCityStateType": {
+      "Militaristic": 1.5
+    }
+  },
+  {
+    "name": "Find Player",
+    "description": "Seek out the distant realm of [civName] and bring us tidings of their lands.",
+    "influence": 35,
+    "weightForCityStateType": {
+      "Maritime": 1.4
+    }
+  },
+  {
+    "name": "Find Natural Wonder",
+    "description": "Our travellers long to hear of a Natural Wonder in Middle-earth. Discover one to earn our favor!",
+    "influence": 35,
+    "weightForCityStateType": {
+      "Cultured": 1.3
+    }
+  },
+  {
+    "name": "Contest Culture",
+    "description": "Earn the most Culture over the next [duration] turns to prove your realm's renown.",
+    "duration": 30,
+    "influence": 40,
+    "weightForCityStateType": {
+      "Cultured": 1.5
+    }
+  },
+  {
+    "name": "Contest Faith",
+    "description": "Generate the most Faith over the next [duration] turns to earn our spiritual reverence.",
+    "duration": 30,
+    "influence": 40,
+    "weightForCityStateType": {
+      "Religious": 1.5
+    }
+  },
+  {
+    "name": "Contest Tech",
+    "description": "Discover the most Technologies over the next [duration] turns to impress our lore-masters.",
+    "duration": 30,
+    "influence": 40
+  },
+  {
+    "name": "Invest",
+    "description": "Our treasuries run low. Gifts of Gold are worth more Influence for the next [duration] turns.",
+    "duration": 20,
+    "influence": 0,
+    "weightForCityStateType": {
+      "Mercantile": 1.5
+    }
+  },
+  {
+    "name": "Bully City State",
+    "description": "Demand tribute from our rival [cityState] to prove your might.",
+    "influence": 40,
+    "weightForCityStateType": {
+      "Militaristic": 1.4
+    }
+  },
+  {
+    "name": "Spread Religion",
+    "description": "Our people seek spiritual guidance. Spread [religion] to our city!",
+    "influence": 40,
+    "weightForCityStateType": {
+      "Religious": 1.5
+    }
+  }
+]

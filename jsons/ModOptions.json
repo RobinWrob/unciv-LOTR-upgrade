@@ -1,0 +1,13 @@
+{
+  "isBaseRuleset": true,
+  "modUrl": "https://github.com/RealBamboolord/LOTR-reworked",
+  "defaultBranch": "main",
+  "author": "Middle-earth Legendarium Overhaul",
+  "topics": [
+    "unciv-mod",
+    "unciv-mod-rulesets",
+    "middle-earth",
+    "lord-of-the-rings",
+    "legendarium"
+  ]
+}

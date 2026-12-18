@@ -1,0 +1,98 @@
+[
+  {
+    "name": "Cultured",
+    "color": [139, 96, 255],
+    "friendBonusUniques": [
+      "[+3 Culture] <during the [Age of Trees & Stars]>",
+      "[+6 Culture] <during the [First Age]>",
+      "[+10 Culture] <during the [Second Age]>",
+      "[+14 Culture] <during the [Third Age]>"
+    ],
+    "allyBonusUniques": [
+      "[+6 Culture] <during the [Age of Trees & Stars]>",
+      "[+12 Culture] <during the [First Age]>",
+      "[+20 Culture] <during the [Second Age]>",
+      "[+28 Culture] <during the [Third Age]>"
+    ]
+  },
+  {
+    "name": "Maritime",
+    "color": [56, 255, 112],
+    "friendBonusUniques": [
+      "[+2 Food] [in capital]"
+    ],
+    "allyBonusUniques": [
+      "[+3 Food] [in capital]",
+      "[+1 Food] [in non-occupied cities]"
+    ]
+  },
+  {
+    "name": "Mercantile",
+    "color": [255, 216, 0],
+    "friendBonusUniques": [
+      "[+2 Happiness]"
+    ],
+    "allyBonusUniques": [
+      "[+3 Happiness]"
+    ]
+  },
+  {
+    "name": "Militaristic",
+    "color": [255, 0, 0],
+    "friendBonusUniques": [
+      "Provides [{non-[Scout]} {Military} {Land}] units every ≈[20] turns"
+    ],
+    "allyBonusUniques": [
+      "Provides [{non-[Scout]} {Military} {Land}] units every ≈[17] turns"
+    ]
+  },
+  {
+    "name": "Religious",
+    "color": [255, 255, 255],
+    "friendBonusUniques": [
+      "[+4 Faith] <during the [Age of Trees & Stars]>",
+      "[+6 Faith] <during the [First Age]>",
+      "[+8 Faith] <during the [Second Age]>",
+      "[+10 Faith] <during the [Third Age]>"
+    ],
+    "allyBonusUniques": [
+      "[+8 Faith] <during the [Age of Trees & Stars]>",
+      "[+12 Faith] <during the [First Age]>",
+      "[+16 Faith] <during the [Second Age]>",
+      "[+20 Faith] <during the [Third Age]>"
+    ]
+  },
+  {
+    "name": "Entwood",
+    "color": [46, 125, 50],
+    "friendBonusUniques": [
+      "[+2 Food] [in capital]"
+    ],
+    "allyBonusUniques": [
+      "Provides [{non-[Scout]} {Military} {Land}] units every ≈[18] turns",
+      "[+1 Production] from [Forest] tiles [in all cities]"
+    ]
+  },
+  {
+    "name": "Eagle's Eyrie",
+    "color": [255, 179, 0],
+    "friendBonusUniques": [
+      "[+1] Sight <for [Scout] units>"
+    ],
+    "allyBonusUniques": [
+      "Provides [{non-[Scout]} {Military} {Land}] units every ≈[18] turns",
+      "[+1] Sight <for [All] units>"
+    ]
+  },
+  {
+    "name": "Paths of the Dead",
+    "color": [120, 144, 156],
+    "friendBonusUniques": [
+      "[+4 Faith]"
+    ],
+    "allyBonusUniques": [
+      "Provides [{non-[Scout]} {Military} {Land}] units every ≈[18] turns",
+      "[+10]% Strength <for [Military] units> <when fighting in [Hill] tiles>"
+    ]
+  }
+]

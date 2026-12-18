@@ -1,0 +1,1175 @@
+[
+  {
+    "name": "Palace",
+    "isNationalWonder": true,
+    "production": 3,
+    "science": 3,
+    "gold": 3,
+    "culture": 1,
+    "cityStrength": 3,
+    "cost": 1,
+    "uniques": [
+      "Indicates the capital city",
+      "Irremovable",
+      "Unbuildable"
+    ]
+  },
+  {
+    "name": "Monument",
+    "culture": 2,
+    "cost": 40,
+    "maintenance": 1
+  },
+  {
+    "name": "Granary",
+    "food": 2,
+    "cost": 60,
+    "maintenance": 1,
+    "requiredTech": "Hearthcraft",
+    "uniques": [
+      "[+1 Food] from [Wheat] tiles [in this city]",
+      "[+1 Food] from [Deer] tiles [in this city]"
+    ]
+  },
+  {
+    "name": "Shrine",
+    "faith": 1,
+    "cost": 40,
+    "maintenance": 1,
+    "requiredTech": "Hearthcraft"
+  },
+  {
+    "name": "Library",
+    "cost": 75,
+    "maintenance": 1,
+    "requiredTech": "Runecraft",
+    "uniques": [
+      "[+1 Science] per [2] population [in this city]"
+    ]
+  },
+  {
+    "name": "Barracks",
+    "cost": 75,
+    "maintenance": 1,
+    "requiredTech": "Bronze-forging",
+    "uniques": [
+      "New [Military] units start with [15] XP [in this city]"
+    ]
+  },
+  {
+    "name": "Walls",
+    "cityStrength": 5,
+    "cityHealth": 50,
+    "cost": 75,
+    "requiredTech": "Masonry"
+  },
+  {
+    "name": "Lighthouse",
+    "cost": 75,
+    "maintenance": 1,
+    "requiredTech": "Wayfaring",
+    "uniques": [
+      "Must be next to [Coast]",
+      "[+1 Food] from [Water] tiles [in this city]",
+      "[+1 Production] from [Fish] tiles [in this city]"
+    ]
+  },
+  {
+    "name": "Stable",
+    "cost": 100,
+    "maintenance": 1,
+    "requiredTech": "Riding",
+    "uniques": [
+      "[+15]% Production when constructing [Mounted] units [in this city]",
+      "[+1 Production] from [Horses] tiles [in this city]",
+      "[+1 Production] from [Cattle] tiles [in this city]",
+      "[+1 Production] from [Sheep] tiles [in this city]"
+    ]
+  },
+  {
+    "name": "Temple",
+    "faith": 2,
+    "cost": 100,
+    "maintenance": 2,
+    "requiredTech": "Elven Lore",
+    "requiredBuilding": "Shrine"
+  },
+  {
+    "name": "Market",
+    "gold": 2,
+    "percentStatBonus": {
+      "gold": 25
+    },
+    "specialistSlots": {
+      "Merchant": 1
+    },
+    "cost": 100,
+    "requiredTech": "Trade Guilds"
+  },
+  {
+    "name": "Water Mill",
+    "food": 2,
+    "production": 1,
+    "cost": 75,
+    "maintenance": 2,
+    "requiredTech": "Engineering",
+    "uniques": [
+      "Must be next to [River]"
+    ]
+  },
+  {
+    "name": "Aqueduct",
+    "cost": 100,
+    "maintenance": 1,
+    "requiredTech": "Engineering",
+    "uniques": [
+      "[40]% Food is carried over after population increases [in this city]"
+    ]
+  },
+  {
+    "name": "Forge",
+    "cost": 120,
+    "maintenance": 1,
+    "requiredTech": "Iron-forging",
+    "uniques": [
+      "[+15]% Production when constructing [Land] units [in this city]",
+      "[+1 Production] from [Iron] tiles [in this city]"
+    ]
+  },
+  {
+    "name": "Amphitheater",
+    "culture": 3,
+    "specialistSlots": {
+      "Minstrel": 1
+    },
+    "cost": 100,
+    "maintenance": 2,
+    "requiredTech": "Fealty & Law",
+    "requiredBuilding": "Monument"
+  },
+  {
+    "name": "Courthouse",
+    "cost": 100,
+    "maintenance": 4,
+    "requiredTech": "Fealty & Law",
+    "uniques": [
+      "Removes extra unhappiness from annexed cities"
+    ]
+  },
+  {
+    "name": "Colosseum",
+    "happiness": 2,
+    "cost": 100,
+    "maintenance": 1,
+    "requiredTech": "Fealty & Law"
+  },
+  {
+    "name": "Garden",
+    "cost": 120,
+    "maintenance": 1,
+    "requiredTech": "Cosmology",
+    "uniques": [
+      "Must be next to [Fresh water]",
+      "[+25]% Great Person generation [in this city]"
+    ]
+  },
+  {
+    "name": "Castle",
+    "cityStrength": 7,
+    "cityHealth": 25,
+    "cost": 160,
+    "requiredTech": "Siegecraft",
+    "requiredBuilding": "Walls"
+  },
+  {
+    "name": "Workshop",
+    "production": 2,
+    "percentStatBonus": {
+      "production": 10
+    },
+    "specialistSlots": {
+      "Smith": 1
+    },
+    "cost": 120,
+    "maintenance": 2,
+    "requiredTech": "Deep Mining"
+  },
+  {
+    "name": "Harbor",
+    "cost": 120,
+    "maintenance": 2,
+    "requiredTech": "Seafaring",
+    "uniques": [
+      "Must be next to [Coast]",
+      "[+15]% Production when constructing [Water] units [in this city]",
+      "Connects trade routes over water"
+    ]
+  },
+  {
+    "name": "University",
+    "percentStatBonus": {
+      "science": 33
+    },
+    "specialistSlots": {
+      "Lore-master": 2
+    },
+    "cost": 160,
+    "maintenance": 2,
+    "requiredTech": "Lore-mastery",
+    "requiredBuilding": "Library",
+    "uniques": [
+      "[+2 Science] from [Forest] tiles [in this city]"
+    ]
+  },
+  {
+    "name": "Observatory",
+    "percentStatBonus": {
+      "science": 50
+    },
+    "cost": 200,
+    "requiredTech": "Lore-mastery",
+    "uniques": [
+      "Must be next to [Mountain]"
+    ]
+  },
+  {
+    "name": "Armory",
+    "cost": 160,
+    "maintenance": 1,
+    "requiredTech": "Steel-forging",
+    "requiredBuilding": "Barracks",
+    "uniques": [
+      "New [Military] units start with [15] XP [in this city]"
+    ]
+  },
+  {
+    "name": "Bank",
+    "gold": 2,
+    "percentStatBonus": {
+      "gold": 25
+    },
+    "specialistSlots": {
+      "Merchant": 1
+    },
+    "cost": 200,
+    "requiredTech": "Coinage & Trade",
+    "requiredBuilding": "Market"
+  },
+  {
+    "name": "Mint",
+    "cost": 120,
+    "requiredTech": "Coinage & Trade",
+    "uniques": [
+      "[+2 Gold] from [Gold Ore] tiles [in this city]",
+      "[+2 Gold] from [Silver] tiles [in this city]"
+    ]
+  },
+  {
+    "name": "Windmill",
+    "production": 2,
+    "specialistSlots": {
+      "Smith": 1
+    },
+    "cost": 220,
+    "maintenance": 2,
+    "requiredTech": "Beacon Networks",
+    "uniques": [
+      "[+10]% Production when constructing [All] buildings [in this city]"
+    ]
+  },
+  {
+    "name": "Bardic Hall",
+    "culture": 4,
+    "specialistSlots": {
+      "Minstrel": 1
+    },
+    "cost": 220,
+    "maintenance": 2,
+    "requiredTech": "High Architecture",
+    "requiredBuilding": "Amphitheater"
+  },
+  {
+    "name": "Grand Foundry",
+    "production": 4,
+    "percentStatBonus": {
+      "production": 15
+    },
+    "specialistSlots": {
+      "Smith": 2
+    },
+    "cost": 320,
+    "maintenance": 3,
+    "requiredTech": "Mastery of Craft",
+    "requiredBuilding": "Workshop"
+  },
+  {
+    "name": "Hall of Lore",
+    "science": 3,
+    "specialistSlots": {
+      "Lore-master": 1
+    },
+    "cost": 300,
+    "maintenance": 3,
+    "requiredTech": "Mastery of Craft",
+    "requiredBuilding": "University",
+    "uniques": [
+      "[+1 Science] per [2] population [in this city]"
+    ]
+  },
+  {
+    "name": "Military Academy",
+    "cost": 300,
+    "maintenance": 2,
+    "requiredTech": "War of the Ring",
+    "requiredBuilding": "Armory",
+    "uniques": [
+      "New [Military] units start with [15] XP [in this city]"
+    ]
+  },
+  {
+    "name": "Seaport",
+    "production": 2,
+    "cost": 250,
+    "maintenance": 2,
+    "requiredTech": "Grand Armada",
+    "requiredBuilding": "Harbor",
+    "uniques": [
+      "Must be next to [Coast]",
+      "[+1 Production, +1 Gold] from [Water] tiles [in this city]",
+      "[+15]% Production when constructing [Water] units [in this city]"
+    ]
+  },
+  {
+    "name": "Great Forge of the Rings",
+    "isNationalWonder": true,
+    "production": 4,
+    "science": 4,
+    "cost": 600,
+    "requiredTech": "Forging of the Rings",
+    "uniques": [
+      "Enables construction of Spaceship parts"
+    ]
+  },
+  {
+    "name": "Song of Arda",
+    "isNationalWonder": true,
+    "culture": 10,
+    "cost": 1200,
+    "uniques": [
+      "Unavailable <when number of [Completed Policy branches] is less than [5]>",
+      "Triggers a Cultural Victory upon completion"
+    ]
+  },
+  {
+    "name": "Seat of the White Council",
+    "isWonder": true,
+    "culture": 4,
+    "cost": 900,
+    "requiredTech": "White Council",
+    "uniques": [
+      "Triggers voting for the Diplomatic Victory"
+    ]
+  },
+  {
+    "name": "Sanctuary of the Flame Imperishable",
+    "isWonder": true,
+    "faith": 12,
+    "culture": 4,
+    "cost": 1200,
+    "requiredTech": "Dominion of the One",
+    "uniques": [
+      "Only available <after founding a religion>",
+      "Triggers victory"
+    ]
+  },
+  {
+    "name": "Beacon Tower",
+    "replaces": "Castle",
+    "uniqueTo": "Gondor",
+    "cityStrength": 10,
+    "cityHealth": 50,
+    "culture": 2,
+    "cost": 150,
+    "requiredTech": "Siegecraft",
+    "requiredBuilding": "Walls",
+    "uniques": [
+      "[+15]% Production when constructing [Military] units [in this city]"
+    ]
+  },
+  {
+    "name": "Talain",
+    "replaces": "Amphitheater",
+    "uniqueTo": "Lothlorien",
+    "culture": 4,
+    "faith": 2,
+    "specialistSlots": {
+      "Minstrel": 1
+    },
+    "cost": 90,
+    "maintenance": 1,
+    "requiredTech": "Fealty & Law",
+    "requiredBuilding": "Monument",
+    "uniques": [
+      "[+1 Science] from [Forest] tiles [in this city]"
+    ]
+  },
+  {
+    "name": "Great Delve",
+    "replaces": "Workshop",
+    "uniqueTo": "Khazad-dum",
+    "production": 4,
+    "percentStatBonus": {
+      "production": 15
+    },
+    "specialistSlots": {
+      "Smith": 2
+    },
+    "cost": 120,
+    "maintenance": 1,
+    "requiredTech": "Deep Mining",
+    "uniques": [
+      "[+1 Production] from [Hill] tiles [in this city]",
+      "[+2 Production, +2 Gold] from [Mithril] tiles [in this city]"
+    ]
+  },
+  {
+    "name": "Dark Forge",
+    "replaces": "Forge",
+    "uniqueTo": "Mordor",
+    "production": 3,
+    "cost": 110,
+    "maintenance": 1,
+    "requiredTech": "Iron-forging",
+    "uniques": [
+      "[+25]% Production when constructing [Land] units [in this city]",
+      "[+1 Production] from [Mordor Plains] tiles [in this city]"
+    ]
+  },
+  {
+    "name": "Watchtower Haven",
+    "replaces": "Harbor",
+    "uniqueTo": "Numenor",
+    "production": 2,
+    "gold": 2,
+    "cost": 120,
+    "maintenance": 1,
+    "requiredTech": "Seafaring",
+    "uniques": [
+      "Must be next to [Coast]",
+      "[+25]% Production when constructing [Water] units [in this city]",
+      "New [Water] units start with [15] XP [in this city]",
+      "Connects trade routes over water"
+    ]
+  },
+  {
+    "name": "Weathertop Watch",
+    "replaces": "Walls",
+    "uniqueTo": "Arnor",
+    "cityStrength": 7,
+    "cityHealth": 75,
+    "science": 2,
+    "cost": 75,
+    "requiredTech": "Masonry"
+  },
+  {
+    "name": "Mead Hall",
+    "replaces": "Stable",
+    "uniqueTo": "Rohan",
+    "culture": 2,
+    "happiness": 1,
+    "cost": 100,
+    "maintenance": 1,
+    "requiredTech": "Riding",
+    "uniques": [
+      "[+25]% Production when constructing [Mounted] units [in this city]",
+      "New [Mounted] units start with [15] XP [in this city]",
+      "[+1 Production] from [Horses] tiles [in this city]"
+    ]
+  },
+  {
+    "name": "Market Pier",
+    "replaces": "Market",
+    "uniqueTo": "Dale & Lake-town",
+    "gold": 3,
+    "happiness": 1,
+    "percentStatBonus": {
+      "gold": 30
+    },
+    "specialistSlots": {
+      "Merchant": 1
+    },
+    "cost": 100,
+    "requiredTech": "Trade Guilds",
+    "uniques": [
+      "[+1 Gold] from [Water] tiles [in this city]"
+    ]
+  },
+  {
+    "name": "Timber Lodge",
+    "replaces": "Granary",
+    "uniqueTo": "House of Beorn",
+    "food": 3,
+    "production": 1,
+    "cost": 60,
+    "maintenance": 1,
+    "requiredTech": "Hearthcraft",
+    "uniques": [
+      "[+1 Production] from [Forest] tiles [in this city]",
+      "[+1 Food] from [Deer] tiles [in this city]"
+    ]
+  },
+  {
+    "name": "Green Dragon Inn",
+    "replaces": "Colosseum",
+    "uniqueTo": "The Shire",
+    "happiness": 3,
+    "food": 2,
+    "culture": 2,
+    "cost": 90,
+    "maintenance": 1,
+    "requiredTech": "Fealty & Law"
+  },
+  {
+    "name": "Hidden Gate",
+    "replaces": "Castle",
+    "uniqueTo": "Noldor of Gondolin",
+    "cityStrength": 12,
+    "cityHealth": 50,
+    "science": 3,
+    "cost": 160,
+    "requiredTech": "Siegecraft",
+    "requiredBuilding": "Walls"
+  },
+  {
+    "name": "Menegroth Caves",
+    "replaces": "Amphitheater",
+    "uniqueTo": "Doriath",
+    "culture": 4,
+    "production": 2,
+    "cityStrength": 5,
+    "specialistSlots": {
+      "Minstrel": 1
+    },
+    "cost": 100,
+    "maintenance": 1,
+    "requiredTech": "Fealty & Law",
+    "requiredBuilding": "Monument"
+  },
+  {
+    "name": "White Haven",
+    "replaces": "Lighthouse",
+    "uniqueTo": "Lindon",
+    "culture": 2,
+    "cost": 75,
+    "maintenance": 1,
+    "requiredTech": "Wayfaring",
+    "uniques": [
+      "Must be next to [Coast]",
+      "[+1 Food, +1 Production] from [Water] tiles [in this city]",
+      "[+1 Culture] from [Fish] tiles [in this city]"
+    ]
+  },
+  {
+    "name": "Forge of Ost-in-Edhil",
+    "replaces": "Forge",
+    "uniqueTo": "Eregion",
+    "production": 3,
+    "science": 2,
+    "cost": 120,
+    "maintenance": 1,
+    "requiredTech": "Iron-forging",
+    "uniques": [
+      "[+15]% Great Person generation [in this city]",
+      "[+1 Production, +1 Science] from [Iron] tiles [in this city]"
+    ]
+  },
+  {
+    "name": "Last Homely House",
+    "replaces": "University",
+    "uniqueTo": "Rivendell",
+    "culture": 3,
+    "percentStatBonus": {
+      "science": 40
+    },
+    "specialistSlots": {
+      "Lore-master": 2
+    },
+    "cost": 160,
+    "maintenance": 1,
+    "requiredTech": "Lore-mastery",
+    "requiredBuilding": "Library",
+    "uniques": [
+      "[+2 Science] from [Forest] tiles [in this city]",
+      "[Military] Units adjacent to this city heal [5] HP per turn when healing"
+    ]
+  },
+  {
+    "name": "Elvenking's Halls",
+    "replaces": "Garden",
+    "uniqueTo": "Woodland Realm",
+    "culture": 2,
+    "gold": 2,
+    "cost": 110,
+    "maintenance": 1,
+    "requiredTech": "Cosmology",
+    "uniques": [
+      "[+25]% Great Person generation [in this city]",
+      "[+1 Gold, +1 Culture] from [Elven Wine] tiles [in this city]"
+    ]
+  },
+  {
+    "name": "Vault of Thror",
+    "replaces": "Bank",
+    "uniqueTo": "Erebor",
+    "gold": 4,
+    "percentStatBonus": {
+      "gold": 35
+    },
+    "specialistSlots": {
+      "Merchant": 1
+    },
+    "cost": 200,
+    "requiredTech": "Coinage & Trade",
+    "requiredBuilding": "Market",
+    "uniques": [
+      "[+2 Gold] from [Mine] tiles [in this city]"
+    ]
+  },
+  {
+    "name": "Iron Foundry",
+    "replaces": "Armory",
+    "uniqueTo": "Iron Hills",
+    "production": 2,
+    "cost": 150,
+    "maintenance": 1,
+    "requiredTech": "Steel-forging",
+    "requiredBuilding": "Barracks",
+    "uniques": [
+      "New [Military] units start with [20] XP [in this city]",
+      "[+20]% Production when constructing [Melee] units [in this city]"
+    ]
+  },
+  {
+    "name": "Guildhall of Nogrod",
+    "replaces": "Forge",
+    "uniqueTo": "Blue Mountains",
+    "production": 2,
+    "gold": 2,
+    "cost": 120,
+    "maintenance": 1,
+    "requiredTech": "Iron-forging",
+    "uniques": [
+      "[+15]% Production when constructing [Land] units [in this city]",
+      "[+1 Production, +1 Gold] from [Iron] tiles [in this city]",
+      "[+1 Production, +1 Gold] from [Copper] tiles [in this city]"
+    ]
+  },
+  {
+    "name": "Deep Cistern",
+    "replaces": "Aqueduct",
+    "uniqueTo": "Red Mountains",
+    "food": 2,
+    "production": 2,
+    "cost": 100,
+    "maintenance": 1,
+    "requiredTech": "Engineering",
+    "uniques": [
+      "[40]% Food is carried over after population increases [in this city]"
+    ]
+  },
+  {
+    "name": "Star-stone Hall",
+    "replaces": "Temple",
+    "uniqueTo": "The Faithful",
+    "faith": 3,
+    "culture": 2,
+    "science": 2,
+    "cost": 100,
+    "maintenance": 1,
+    "requiredTech": "Elven Lore",
+    "requiredBuilding": "Shrine"
+  },
+  {
+    "name": "Iron Pit",
+    "replaces": "Workshop",
+    "uniqueTo": "Angband",
+    "production": 4,
+    "percentStatBonus": {
+      "production": 15
+    },
+    "specialistSlots": {
+      "Smith": 1
+    },
+    "cost": 120,
+    "maintenance": 2,
+    "requiredTech": "Deep Mining",
+    "uniques": [
+      "[+20]% Production when constructing [Military] units [in this city]"
+    ]
+  },
+  {
+    "name": "Breeding Pit",
+    "replaces": "Barracks",
+    "uniqueTo": "Isengard",
+    "production": 2,
+    "cost": 75,
+    "maintenance": 1,
+    "requiredTech": "Bronze-forging",
+    "uniques": [
+      "New [Military] units start with [15] XP [in this city]",
+      "[+20]% Production when constructing [Land] units [in this city]"
+    ]
+  },
+  {
+    "name": "Dark Tower",
+    "replaces": "Temple",
+    "uniqueTo": "Dol Guldur",
+    "faith": 3,
+    "science": 2,
+    "cityStrength": 4,
+    "cost": 100,
+    "maintenance": 1,
+    "requiredTech": "Elven Lore",
+    "requiredBuilding": "Shrine"
+  },
+  {
+    "name": "Iron Crown Citadel",
+    "replaces": "Castle",
+    "uniqueTo": "Angmar",
+    "cityStrength": 10,
+    "cityHealth": 50,
+    "faith": 2,
+    "cost": 160,
+    "requiredTech": "Siegecraft",
+    "requiredBuilding": "Walls",
+    "uniques": [
+      "New [Military] units start with [15] XP [in this city]"
+    ]
+  },
+  {
+    "name": "Goblin Warrens",
+    "replaces": "Granary",
+    "uniqueTo": "Gundabad",
+    "food": 2,
+    "production": 2,
+    "cost": 55,
+    "maintenance": 1,
+    "requiredTech": "Hearthcraft",
+    "uniques": [
+      "[+15]% Production when constructing [Melee] units [in this city]",
+      "[+1 Production] from [Hill] tiles [in this city]"
+    ]
+  },
+  {
+    "name": "Spider Lair",
+    "replaces": "Walls",
+    "uniqueTo": "Shelob's Brood",
+    "cityStrength": 7,
+    "cityHealth": 50,
+    "food": 2,
+    "cost": 70,
+    "requiredTech": "Masonry",
+    "uniques": [
+      "[+1 Food, +1 Production] from [Hill] tiles [in this city]"
+    ]
+  },
+  {
+    "name": "Obsidian Watchtower",
+    "replaces": "Walls",
+    "uniqueTo": "The Southlands",
+    "production": 2,
+    "cityStrength": 7,
+    "cost": 75,
+    "requiredTech": "Masonry",
+    "uniques": [
+      "Removes extra unhappiness from annexed cities"
+    ],
+    "cityHealth": 50
+  },
+  {
+    "name": "Oasis Bazaar",
+    "replaces": "Market",
+    "uniqueTo": "Haradrim",
+    "gold": 3,
+    "food": 2,
+    "percentStatBonus": {
+      "gold": 30
+    },
+    "specialistSlots": {
+      "Merchant": 1
+    },
+    "cost": 100,
+    "requiredTech": "Trade Guilds",
+    "uniques": [
+      "[+1 Food, +1 Gold] from [Oasis] tiles [in this city]"
+    ]
+  },
+  {
+    "name": "Pirate Cove",
+    "replaces": "Harbor",
+    "uniqueTo": "Corsairs of Umbar",
+    "gold": 3,
+    "cost": 120,
+    "maintenance": 1,
+    "requiredTech": "Seafaring",
+    "uniques": [
+      "Must be next to [Coast]",
+      "[+20]% Production when constructing [Water] units [in this city]",
+      "New [Water] units start with [15] XP [in this city]",
+      "Connects trade routes over water"
+    ]
+  },
+  {
+    "name": "Steppe Outpost",
+    "replaces": "Stable",
+    "uniqueTo": "Easterlings of Rhun",
+    "gold": 2,
+    "science": 2,
+    "cost": 100,
+    "maintenance": 1,
+    "requiredTech": "Riding",
+    "uniques": [
+      "[+15]% Production when constructing [Mounted] units [in this city]",
+      "[+1 Production, +1 Gold] from [Horses] tiles [in this city]"
+    ]
+  },
+  {
+    "name": "War Camp",
+    "replaces": "Barracks",
+    "uniqueTo": "Variags of Khand",
+    "production": 1,
+    "gold": 1,
+    "cost": 75,
+    "maintenance": 1,
+    "requiredTech": "Bronze-forging",
+    "uniques": [
+      "New [Military] units start with [20] XP [in this city]"
+    ]
+  },
+  {
+    "name": "Hill-fort",
+    "replaces": "Walls",
+    "uniqueTo": "Dunland",
+    "cityStrength": 7,
+    "cityHealth": 50,
+    "cost": 70,
+    "requiredTech": "Masonry",
+    "uniques": [
+      "[+1 Production] from [Hill] tiles [in this city]"
+    ]
+  },
+  {
+    "name": "Watch-stone",
+    "replaces": "Monument",
+    "uniqueTo": "Woses",
+    "culture": 2,
+    "faith": 2,
+    "cityStrength": 3,
+    "cost": 40
+  },
+  {
+    "name": "Houses of Healing",
+    "food": 2,
+    "happiness": 2,
+    "cost": 120,
+    "maintenance": 1,
+    "requiredTech": "Elven Lore",
+    "uniques": [
+      "Only available <for [Free Peoples] Civilizations>",
+      "[Military] Units adjacent to this city heal [10] HP per turn when healing"
+    ]
+  },
+  {
+    "name": "Signal Beacon",
+    "cityStrength": 4,
+    "culture": 1,
+    "cost": 160,
+    "maintenance": 1,
+    "requiredTech": "Beacon Networks",
+    "uniques": [
+      "Only available <for [Free Peoples] Civilizations>",
+      "[+15]% Production when constructing [Military] units [in this city]"
+    ]
+  },
+  {
+    "name": "Hall of Chronicles",
+    "science": 3,
+    "culture": 2,
+    "cost": 180,
+    "maintenance": 2,
+    "requiredTech": "Lore-mastery",
+    "uniques": [
+      "Only available <for [Free Peoples] Civilizations>",
+      "[+15]% Great Person generation [in this city]"
+    ]
+  },
+  {
+    "name": "Slave Pits",
+    "production": 3,
+    "cost": 90,
+    "requiredTech": "Masonry",
+    "uniques": [
+      "Only available <for [Shadow] Civilizations>",
+      "[+15]% Production when constructing [Land] units [in this city]"
+    ]
+  },
+  {
+    "name": "Dark Foundry",
+    "production": 4,
+    "percentStatBonus": {
+      "production": 10
+    },
+    "cost": 160,
+    "maintenance": 2,
+    "requiredTech": "Deep Mining",
+    "uniques": [
+      "Only available <for [Shadow] Civilizations>",
+      "[+20]% Production when constructing [Melee] units [in this city]"
+    ]
+  },
+  {
+    "name": "Torture Dungeons",
+    "faith": 2,
+    "cityStrength": 3,
+    "cost": 200,
+    "maintenance": 2,
+    "requiredTech": "Dark Sorcery",
+    "uniques": [
+      "Only available <for [Shadow] Civilizations>",
+      "New [Military] units start with [15] XP [in this city]"
+    ]
+  },
+  {
+    "name": "Border Watch",
+    "cityStrength": 5,
+    "gold": 1,
+    "cost": 100,
+    "maintenance": 1,
+    "requiredTech": "Masonry",
+    "uniques": [
+      "Only available <for [Independent] Civilizations>",
+      "[+15]% Production when constructing [Land] units [in this city]"
+    ]
+  },
+  {
+    "name": "Free Merchant Guild",
+    "gold": 3,
+    "happiness": 1,
+    "percentStatBonus": {
+      "gold": 15
+    },
+    "cost": 130,
+    "requiredTech": "Trade Guilds",
+    "uniques": [
+      "Only available <for [Independent] Civilizations>"
+    ]
+  },
+  {
+    "name": "Mercenary Hall",
+    "production": 2,
+    "cost": 160,
+    "maintenance": 1,
+    "requiredTech": "Knighthood",
+    "uniques": [
+      "Only available <for [Independent] Civilizations>",
+      "New [Military] units start with [15] XP [in this city]",
+      "[Gold] cost of purchasing [Military] units [-15]%"
+    ]
+  },
+  {
+    "name": "The Two Trees",
+    "isWonder": true,
+    "faith": 5,
+    "culture": 5,
+    "cost": 280,
+    "requiredTech": "Elven Lore",
+    "uniques": [
+      "Only available <for [Free Peoples] Civilizations>",
+      "[+15]% growth [in all cities]",
+      "Empire enters golden age"
+    ]
+  },
+  {
+    "name": "Halls of Mandos",
+    "isWonder": true,
+    "faith": 4,
+    "culture": 3,
+    "cost": 300,
+    "requiredTech": "Cosmology",
+    "uniques": [
+      "Free [Great Prophet] appears"
+    ]
+  },
+  {
+    "name": "Argonath Statues",
+    "isWonder": true,
+    "culture": 4,
+    "gold": 3,
+    "cost": 260,
+    "requiredTech": "Engineering",
+    "uniques": [
+      "[+15]% Strength <for [Military] units> <when fighting in [Friendly Land] tiles>"
+    ]
+  },
+  {
+    "name": "The Prancing Pony",
+    "isNationalWonder": true,
+    "food": 3,
+    "gold": 3,
+    "happiness": 2,
+    "culture": 1,
+    "cost": 160,
+    "requiredTech": "Trade Guilds"
+  },
+  {
+    "name": "Great Forge of Eregion",
+    "isWonder": true,
+    "production": 4,
+    "science": 4,
+    "cost": 480,
+    "requiredTech": "Ring-lore",
+    "uniques": [
+      "Free [Great Smith] appears",
+      "[+25]% Great Person generation [in all cities]"
+    ]
+  },
+  {
+    "name": "Doors of Durin",
+    "isWonder": true,
+    "cityStrength": 6,
+    "production": 3,
+    "cost": 500,
+    "requiredTech": "Mithril-working",
+    "uniques": [
+      "[+2 Gold] from [Mine] tiles [in all cities]"
+    ]
+  },
+  {
+    "name": "Minas Tirith",
+    "isWonder": true,
+    "cityStrength": 15,
+    "cityHealth": 100,
+    "culture": 4,
+    "cost": 620,
+    "requiredTech": "High Architecture",
+    "uniques": [
+      "Only available <for [Free Peoples] Civilizations>",
+      "[+25]% City Strength from defensive buildings"
+    ]
+  },
+  {
+    "name": "Orthanc",
+    "isWonder": true,
+    "cityStrength": 10,
+    "production": 5,
+    "science": 4,
+    "cost": 600,
+    "requiredTech": "Black Powder",
+    "uniques": [
+      "Only available <for [Shadow] Civilizations>",
+      "[+20]% [Production] [in capital]"
+    ]
+  },
+  {
+    "name": "Barad-dur",
+    "isWonder": true,
+    "cityStrength": 15,
+    "cityHealth": 100,
+    "production": 6,
+    "cost": 650,
+    "requiredTech": "Dark Sorcery",
+    "uniques": [
+      "Only available <for [Shadow] Civilizations>",
+      "[+25]% Production when constructing [Military] units [in all cities]"
+    ]
+  },
+  {
+    "name": "Tower of Ecthelion",
+    "isWonder": true,
+    "culture": 4,
+    "science": 4,
+    "percentStatBonus": {
+      "science": 25
+    },
+    "cost": 750,
+    "requiredTech": "High Stewardship"
+  },
+  {
+    "name": "Council of the Istari",
+    "isNationalWonder": true,
+    "science": 2,
+    "faith": 2,
+    "cost": 180,
+    "requiredTech": "Elven Lore",
+    "uniques": [
+      "Only available <for [Free Peoples] Civilizations>"
+    ]
+  },
+  {
+    "name": "Hall of Western Kings",
+    "isNationalWonder": true,
+    "culture": 2,
+    "production": 2,
+    "cost": 220,
+    "requiredTech": "Knighthood",
+    "uniques": [
+      "Only available <for [Free Peoples] Civilizations>",
+      "Only available <for [Men] Civilizations>"
+    ]
+  },
+  {
+    "name": "Court of the Eldar",
+    "isNationalWonder": true,
+    "culture": 3,
+    "science": 2,
+    "cost": 220,
+    "requiredTech": "Lore-mastery",
+    "uniques": [
+      "Only available <for [Elves] Civilizations>"
+    ]
+  },
+  {
+    "name": "Hall of Durin's Heirs",
+    "isNationalWonder": true,
+    "production": 3,
+    "gold": 2,
+    "cost": 200,
+    "requiredTech": "Deep Mining",
+    "uniques": [
+      "Only available <for [Dwarves] Civilizations>"
+    ]
+  },
+  {
+    "name": "Citadel of Dark Champions",
+    "isNationalWonder": true,
+    "production": 3,
+    "faith": 2,
+    "cost": 260,
+    "requiredTech": "Dark Sorcery",
+    "uniques": [
+      "Only available <for [Shadow] Civilizations>"
+    ]
+  },
+  {
+    "name": "Wilderness Cairn",
+    "isNationalWonder": true,
+    "culture": 2,
+    "faith": 2,
+    "cost": 200,
+    "requiredTech": "Fealty & Law",
+    "uniques": [
+      "Only available <for [Independent] Civilizations>"
+    ]
+  },
+  {
+    "name": "Hall of Dark Captains",
+    "isNationalWonder": true,
+    "production": 2,
+    "culture": 2,
+    "cost": 210,
+    "requiredTech": "Knighthood",
+    "uniques": [
+      "Only available <for [Shadow] Civilizations>"
+    ]
+  }
+]

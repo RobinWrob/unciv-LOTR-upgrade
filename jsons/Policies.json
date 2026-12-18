@@ -1,0 +1,314 @@
+[
+  {
+    "name": "Stewardship",
+    "era": "Age of Trees & Stars",
+    "priorities": { "Neutral": 5, "Cultural": 8, "Diplomatic": 4, "Domination": 2, "Scientific": 6 },
+    "uniques": ["[+3 Culture] [in capital]", "[-25]% Culture cost of natural border growth [in all cities]"],
+    "policies": [
+      {
+        "name": "Ancient Thrones",
+        "uniques": ["[+15]% Production when constructing [All] wonders [in all cities]", "[+1 Happiness] per [10] population [in all cities]"],
+        "row": 1,
+        "column": 1
+      },
+      {
+        "name": "White Halls",
+        "uniques": ["Gain a free [Monument] [in first 4 cities]"],
+        "row": 1,
+        "column": 3
+      },
+      {
+        "name": "Citadel Guard",
+        "uniques": ["[+50]% Strength for cities <with a garrison>"],
+        "row": 1,
+        "column": 5
+      },
+      {
+        "name": "Bountiful Vales",
+        "uniques": ["[+10]% growth [in capital]", "[+2 Food] [in capital]"],
+        "requires": ["White Halls"],
+        "row": 2,
+        "column": 3
+      },
+      {
+        "name": "Line of Kings",
+        "uniques": ["[+1 Gold] per [2] population [in capital]", "[-50]% Unhappiness from [Population] [in capital]"],
+        "requires": ["White Halls"],
+        "row": 2,
+        "column": 5
+      },
+      {
+        "name": "Stewardship Complete",
+        "uniques": ["[+15]% growth [in all cities]", "Gain a free [Aqueduct] [in first 4 cities]"]
+      }
+    ]
+  },
+  {
+    "name": "Wanderers",
+    "era": "Age of Trees & Stars",
+    "priorities": { "Neutral": 6, "Cultural": 3, "Diplomatic": 5, "Domination": 7, "Scientific": 5 },
+    "uniques": ["[+1 Culture] [in all cities]"],
+    "policies": [
+      {
+        "name": "New Realms",
+        "uniques": ["[+50]% Production when constructing [Settler] units [in capital]", "Free [Settler] appears"],
+        "row": 1,
+        "column": 1
+      },
+      {
+        "name": "Pioneer Folk",
+        "uniques": ["[-25]% construction time for [All] improvements", "Free [Worker] appears"],
+        "row": 1,
+        "column": 3
+      },
+      {
+        "name": "Freeholds",
+        "uniques": ["[+1 Production] [in all cities]", "[+5]% Production when constructing [All] buildings [in all cities]"],
+        "row": 1,
+        "column": 5
+      },
+      {
+        "name": "Great Roads",
+        "uniques": ["[+1 Happiness] [in all connected cities]", "[-5]% Unhappiness from [Population] [in all non-occupied cities]"],
+        "requires": ["Pioneer Folk"],
+        "row": 2,
+        "column": 3
+      },
+      {
+        "name": "Realm Charter",
+        "uniques": ["Empire enters golden age", "[-33]% Culture cost of adopting new Policies"],
+        "requires": ["Freeholds"],
+        "row": 2,
+        "column": 5
+      },
+      {
+        "name": "Wanderers Complete",
+        "uniques": ["Free Great Person"]
+      }
+    ]
+  },
+  {
+    "name": "Valor",
+    "era": "Age of Trees & Stars",
+    "priorities": { "Neutral": 3, "Cultural": 1, "Diplomatic": 2, "Domination": 10, "Scientific": 2 },
+    "uniques": ["[+33]% Strength <vs [Barbarian] units>", "Earn [100]% of killed [Barbarian] unit's [Strength] as [Culture]"],
+    "policies": [
+      {
+        "name": "Oath of Arms",
+        "uniques": ["[+15]% Production when constructing [Melee] units [in all cities]", "Free [Great General] appears"],
+        "row": 1,
+        "column": 1
+      },
+      {
+        "name": "Shield-wall",
+        "uniques": ["[+15]% Strength <for [Melee] units> <when adjacent to a [Military] unit>"],
+        "row": 1,
+        "column": 3
+      },
+      {
+        "name": "Battle-hardened",
+        "uniques": ["[+50]% XP gained from combat"],
+        "requires": ["Oath of Arms"],
+        "row": 2,
+        "column": 1
+      },
+      {
+        "name": "Garrisoned Keeps",
+        "uniques": ["[+1 Happiness, +2 Culture] [in all cities] <with a garrison>"],
+        "requires": ["Shield-wall"],
+        "row": 2,
+        "column": 3
+      },
+      {
+        "name": "Forged Steel",
+        "uniques": ["[-33]% Gold cost of upgrading <for [Military] units>", "[+1 Happiness] from every [Walls]", "[+1 Happiness] from every [Castle]"],
+        "requires": ["Garrisoned Keeps"],
+        "row": 3,
+        "column": 3
+      },
+      {
+        "name": "Valor Complete",
+        "uniques": ["Earn [100]% of killed [Military] unit's [Strength] as [Gold]"]
+      }
+    ]
+  },
+  {
+    "name": "Devotion",
+    "era": "First Age",
+    "priorities": { "Neutral": 4, "Cultural": 7, "Diplomatic": 4, "Domination": 3, "Scientific": 3 },
+    "uniques": ["[+50]% Production when constructing [Shrine] buildings [in all cities]", "[+50]% Production when constructing [Temple] buildings [in all cities]"],
+    "policies": [
+      {
+        "name": "Sacred Rites",
+        "uniques": ["[+1 Faith] from every [Shrine]", "[+1 Faith] from every [Temple]"],
+        "row": 1,
+        "column": 2
+      },
+      {
+        "name": "Light of the Valar",
+        "uniques": ["[+10]% [Culture] [in all cities] <when above [0] [Happiness]>"],
+        "row": 1,
+        "column": 4
+      },
+      {
+        "name": "Hallowed Ground",
+        "uniques": ["[+25]% [Gold] from every [Temple]"],
+        "requires": ["Sacred Rites"],
+        "row": 2,
+        "column": 2
+      },
+      {
+        "name": "Pilgrimage",
+        "uniques": ["[+33]% [Culture] [in all cities] <if [Palace] is constructed>", "Empire enters golden age"],
+        "requires": ["Light of the Valar"],
+        "row": 2,
+        "column": 4
+      },
+      {
+        "name": "Flame of Faith",
+        "uniques": ["[Faith] cost of purchasing [All] units [-20]%", "[Faith] cost of purchasing [All] buildings [-20]%"],
+        "requires": ["Hallowed Ground", "Pilgrimage"],
+        "row": 3,
+        "column": 3
+      },
+      {
+        "name": "Devotion Complete",
+        "uniques": ["[+3 Gold, +3 Culture] from every [Holy site]"]
+      }
+    ]
+  },
+  {
+    "name": "Fellowship",
+    "era": "First Age",
+    "priorities": { "Neutral": 5, "Cultural": 5, "Diplomatic": 10, "Domination": 3, "Scientific": 5 },
+    "uniques": ["[-25]% City-State Influence degradation"],
+    "policies": [
+      {
+        "name": "Oaths of Friendship",
+        "uniques": ["Gifts of Gold to City-States generate [25]% more Influence"],
+        "row": 1,
+        "column": 2
+      },
+      {
+        "name": "Shared Counsels",
+        "uniques": ["Resting point for Influence with City-States is increased by [20]"],
+        "row": 1,
+        "column": 4
+      },
+      {
+        "name": "Lore Exchange",
+        "uniques": ["Allied City-States provide [Science] equal to [25]% of what they produce for themselves"],
+        "requires": ["Oaths of Friendship"],
+        "row": 2,
+        "column": 2
+      },
+      {
+        "name": "Bounty of Allies",
+        "uniques": ["[+100]% resources gifted by City-States", "[+50]% Happiness from luxury resources gifted by City-States"],
+        "requires": ["Shared Counsels"],
+        "row": 2,
+        "column": 4
+      },
+      {
+        "name": "Council of the Wise",
+        "uniques": ["Allied City-States will occasionally gift Great People"],
+        "requires": ["Lore Exchange", "Bounty of Allies"],
+        "row": 3,
+        "column": 3
+      },
+      {
+        "name": "Fellowship Complete",
+        "uniques": ["Influence of all other civilizations with all city-states degrades [33]% faster"]
+      }
+    ]
+  },
+  {
+    "name": "Guildcraft",
+    "era": "Second Age",
+    "priorities": { "Neutral": 6, "Cultural": 4, "Diplomatic": 7, "Domination": 5, "Scientific": 5 },
+    "uniques": ["[+25]% [Gold] [in capital]"],
+    "policies": [
+      {
+        "name": "Sea-lanes",
+        "uniques": ["[+1] Movement <for [Water] units>", "[+1] Sight <for [Water] units>"],
+        "row": 1,
+        "column": 1
+      },
+      {
+        "name": "Great Roads of Trade",
+        "uniques": ["[-33]% maintenance on road & railroads"],
+        "row": 1,
+        "column": 3
+      },
+      {
+        "name": "Guild Charters",
+        "uniques": ["[Gold] cost of purchasing items in cities [-25]%"],
+        "row": 1,
+        "column": 5
+      },
+      {
+        "name": "Haven-masters",
+        "uniques": ["[+3 Production] [in all coastal cities]"],
+        "requires": ["Sea-lanes"],
+        "row": 2,
+        "column": 1
+      },
+      {
+        "name": "Master Merchants",
+        "uniques": ["[2] Happiness from each type of luxury resource"],
+        "requires": ["Guild Charters"],
+        "row": 2,
+        "column": 5
+      },
+      {
+        "name": "Guildcraft Complete",
+        "uniques": ["[+1 Gold] from every [Trading post]"]
+      }
+    ]
+  },
+  {
+    "name": "Lore of the Eldar",
+    "era": "Second Age",
+    "priorities": { "Neutral": 6, "Cultural": 5, "Diplomatic": 5, "Domination": 4, "Scientific": 10 },
+    "uniques": ["[+15]% [Science] [in all cities] <when above [0] [Happiness]>"],
+    "policies": [
+      {
+        "name": "Elven Academies",
+        "uniques": ["[+2 Science] from every specialist [in all cities]"],
+        "row": 1,
+        "column": 2
+      },
+      {
+        "name": "Starlight Wisdom",
+        "uniques": ["[+1 Happiness] from every [University]", "[+1 Happiness] from every [Observatory]"],
+        "row": 1,
+        "column": 4
+      },
+      {
+        "name": "Deep Knowledge",
+        "uniques": ["[+1 Science] from every [Trading post]", "[+17]% [Science] from every [University]"],
+        "requires": ["Elven Academies"],
+        "row": 2,
+        "column": 2
+      },
+      {
+        "name": "Chronicles of Arda",
+        "uniques": ["Science gained from research agreements [+50]%"],
+        "requires": ["Starlight Wisdom"],
+        "row": 2,
+        "column": 4
+      },
+      {
+        "name": "Rings of Wisdom",
+        "uniques": ["[+25]% Great Person generation [in all cities]"],
+        "requires": ["Deep Knowledge", "Chronicles of Arda"],
+        "row": 3,
+        "column": 3
+      },
+      {
+        "name": "Lore of the Eldar Complete",
+        "uniques": ["[2] Free Technologies"]
+      }
+    ]
+  }
+]

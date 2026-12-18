@@ -1,0 +1,63 @@
+[
+  {
+    "name": "Age of Trees & Stars",
+    "researchAgreementCost": 150,
+    "startingSettlerCount": 1,
+    "startingWorkerCount": 0,
+    "startingMilitaryUnitCount": 1,
+    "startingMilitaryUnit": "Warrior",
+    "settlerPopulation": 1,
+    "baseUnitBuyCost": 200,
+    "embarkDefense": 3,
+    "startPercent": 0,
+    "iconRGB": [255, 213, 79]
+  },
+  {
+    "name": "First Age",
+    "researchAgreementCost": 200,
+    "startingSettlerCount": 1,
+    "startingWorkerCount": 1,
+    "startingMilitaryUnitCount": 2,
+    "startingMilitaryUnit": "Spearman",
+    "startingGold": 25,
+    "startingCulture": 100,
+    "settlerPopulation": 1,
+    "settlerBuildings": ["Monument", "Granary"],
+    "baseUnitBuyCost": 260,
+    "embarkDefense": 6,
+    "startPercent": 20,
+    "iconRGB": [233, 87, 63]
+  },
+  {
+    "name": "Second Age",
+    "researchAgreementCost": 250,
+    "startingSettlerCount": 2,
+    "startingWorkerCount": 1,
+    "startingMilitaryUnitCount": 3,
+    "startingMilitaryUnit": "Swordsman",
+    "startingGold": 75,
+    "startingCulture": 200,
+    "settlerPopulation": 2,
+    "settlerBuildings": ["Monument", "Granary", "Walls", "Market"],
+    "baseUnitBuyCost": 340,
+    "embarkDefense": 10,
+    "startPercent": 45,
+    "iconRGB": [156, 39, 176]
+  },
+  {
+    "name": "Third Age",
+    "researchAgreementCost": 300,
+    "startingSettlerCount": 3,
+    "startingWorkerCount": 2,
+    "startingMilitaryUnitCount": 3,
+    "startingMilitaryUnit": "Pikeman",
+    "startingGold": 150,
+    "startingCulture": 350,
+    "settlerPopulation": 3,
+    "settlerBuildings": ["Monument", "Granary", "Walls", "Market", "Library", "Forge", "Temple"],
+    "baseUnitBuyCost": 450,
+    "embarkDefense": 15,
+    "startPercent": 70,
+    "iconRGB": [33, 150, 243]
+  }
+]

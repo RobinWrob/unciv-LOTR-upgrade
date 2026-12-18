@@ -1,0 +1,150 @@
+[
+  {
+    "name": "Starlight of Elbereth",
+    "type": "Pantheon",
+    "uniques": ["[+1 Culture] from every [Shrine]"]
+  },
+  {
+    "name": "Song of the Ents",
+    "type": "Pantheon",
+    "uniques": ["[+1 Faith] from every [Forest]"]
+  },
+  {
+    "name": "Blessing of Aule",
+    "type": "Pantheon",
+    "uniques": ["[+1 Production] from every [Mine]"]
+  },
+  {
+    "name": "Tides of Ulmo",
+    "type": "Pantheon",
+    "uniques": ["[+1 Production] from every [Fishing Boats]"]
+  },
+  {
+    "name": "Steeds of Orome",
+    "type": "Pantheon",
+    "uniques": ["[+1 Culture] from every [Pasture]"]
+  },
+  {
+    "name": "Harvest of Yavanna",
+    "type": "Pantheon",
+    "uniques": ["[+10]% growth [in this city]"]
+  },
+  {
+    "name": "Ash-fires of Orodruin",
+    "type": "Pantheon",
+    "uniques": ["[+1 Faith, +1 Production] from every [Mordor Plains]"]
+  },
+  {
+    "name": "Sunlands Folklore",
+    "type": "Pantheon",
+    "uniques": ["[+1 Faith] from every [Desert]"]
+  },
+  {
+    "name": "Frost of Helcaraxe",
+    "type": "Pantheon",
+    "uniques": ["[+1 Faith] from every [Tundra]"]
+  },
+  {
+    "name": "Vigil of Nienna",
+    "type": "Pantheon",
+    "uniques": ["[All] Units adjacent to this city heal [+15] HP per turn when healing"]
+  },
+  {
+    "name": "Tithe of the Free Peoples",
+    "type": "Founder",
+    "uniques": [
+      "Only available <for [Free Peoples] Civilizations>",
+      "[+1 Gold] from every [4] global followers [in all cities]"
+    ]
+  },
+  {
+    "name": "Tribute of the Dark Throne",
+    "type": "Founder",
+    "uniques": [
+      "Only available <for [Shadow] Civilizations>",
+      "[+2 Production] for each global city following this religion"
+    ]
+  },
+  {
+    "name": "Oath of the Borderlands",
+    "type": "Founder",
+    "uniques": [
+      "Only available <for [Independent] Civilizations>",
+      "[+1 Happiness] for each global city following this religion"
+    ]
+  },
+  {
+    "name": "Fellowship of Pilgrims",
+    "type": "Founder",
+    "uniques": ["[+2 Faith] for each global city following this religion"]
+  },
+  {
+    "name": "Council of Lore",
+    "type": "Founder",
+    "uniques": ["[+1 Culture] from every [5] global followers [in foreign cities]"]
+  },
+  {
+    "name": "Halls of the Valar",
+    "type": "Follower",
+    "uniques": ["[+15]% [Production] [in this city]"]
+  },
+  {
+    "name": "Lembas Blessing",
+    "type": "Follower",
+    "uniques": ["[+2 Food] from every [Shrine]", "[+2 Food] from every [Temple]"]
+  },
+  {
+    "name": "Choral Hymns of Ainulindale",
+    "type": "Follower",
+    "uniques": ["[+2 Culture] from every [Temple]"]
+  },
+  {
+    "name": "Smiths of the Secret Fire",
+    "type": "Follower",
+    "uniques": ["[+1]% [Production] from every follower, up to [15]%"]
+  },
+  {
+    "name": "Sanctuary of Peace",
+    "type": "Follower",
+    "uniques": ["[+2 Happiness] from every [Temple]"]
+  },
+  {
+    "name": "War-chants of Angband",
+    "type": "Follower",
+    "uniques": [
+      "Only available <for [Shadow] Civilizations>",
+      "[+20]% Production when constructing [Military] units [in this city]"
+    ]
+  },
+  {
+    "name": "Voice of the Istari",
+    "type": "Enhancer",
+    "uniques": ["[+25]% Natural religion spread [in all cities]"]
+  },
+  {
+    "name": "Far-reaching Song",
+    "type": "Enhancer",
+    "uniques": ["Religion naturally spreads to cities [3] tiles away"]
+  },
+  {
+    "name": "Defenders of the West",
+    "type": "Enhancer",
+    "uniques": [
+      "Only available <for [Free Peoples] Civilizations>",
+      "[+20]% Strength <for [Military] units> <when fighting in [Friendly Land] tiles>"
+    ]
+  },
+  {
+    "name": "Shadow's Crusade",
+    "type": "Enhancer",
+    "uniques": [
+      "Only available <for [Shadow] Civilizations>",
+      "[+20]% Strength <for [Military] units> <when fighting in [Foreign Land] tiles>"
+    ]
+  },
+  {
+    "name": "Unity of the Wise",
+    "type": "Enhancer",
+    "uniques": ["Resting point for Influence with City-States following this religion [15]"]
+  }
+]

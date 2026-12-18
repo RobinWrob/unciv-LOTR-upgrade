@@ -1,0 +1,63 @@
+[
+  {
+    "name": "Dominion of Middle-earth",
+    "victoryScreenHeader": "Capture all enemy Capitals to claim Dominion over Middle-earth!",
+    "milestones": ["Capture all capitals"],
+    "victoryString": "From the shores of Belegaer to the distant wastes of Rhûn, every throne has bowed before your banner. The Dominion of Middle-earth is yours!",
+    "defeatString": "Your realm has fallen into shadow and ruin. Songs of your people will linger only in distant memory."
+  },
+  {
+    "name": "Mastery of the Rings",
+    "victoryScreenHeader": "Construct the Great Forge of the Rings and unite all Six Rings of Power in your Capital!",
+    "milestones": [
+      "Build [Great Forge of the Rings]",
+      "Add all [spaceship parts] in capital"
+    ],
+    "requiredSpaceshipParts": [
+      "Narya, Ring of Fire",
+      "Nenya, Ring of Water",
+      "Vilya, Ring of Air",
+      "The Seven Rings",
+      "The Nine Rings",
+      "The One Ring"
+    ],
+    "victoryString": "Through unmatched craft and ring-lore, you have mastered the Great Rings of Power. All of Arda bends to the brilliance of your forge!",
+    "defeatString": "Another power has mastered the Rings of Power before you. Your age has ended."
+  },
+  {
+    "name": "Song of the Ages",
+    "victoryScreenHeader": "Complete 5 Traditions of Arda and build the Song of Arda Wonder to win!",
+    "milestones": [
+      "Complete [5] Policy branches",
+      "Build [Song of Arda]"
+    ],
+    "victoryString": "Your lore, craftsmanship, and music echo the First Theme of Ilúvatar. All peoples of Middle-earth look to your realm as the crowning glory of the Ages!",
+    "defeatString": "Your realm has been eclipsed by a greater cultural legacy."
+  },
+  {
+    "name": "Council of Arda",
+    "victoryScreenHeader": "Build the Seat of the White Council and win the Council Vote!",
+    "milestones": [
+      "Anyone should build [Seat of the White Council]",
+      "Win diplomatic vote"
+    ],
+    "victoryString": "Kings, Lords, and Wardens across Middle-earth have sworn fealty to your counsel. Peace and unity reign under your banner!",
+    "defeatString": "The Council of Arda has chosen another Steward to guide the world."
+  },
+  {
+    "name": "Light of the Flame Imperishable",
+    "victoryScreenHeader": "Found a Religion and erect the Sanctuary of the Flame Imperishable to triumph in Faith!",
+    "milestones": [
+      "Build [Sanctuary of the Flame Imperishable]"
+    ],
+    "victoryString": "The spiritual light of your faith illuminates every mountain, vale, and shore of Arda. The Flame Imperishable burns brightest in your realm!",
+    "defeatString": "Another creed has claimed the spiritual heart of Middle-earth."
+  },
+  {
+    "name": "Time",
+    "hiddenInVictoryScreen": true,
+    "milestones": ["Have highest score after max turns"],
+    "victoryString": "The Fourth Age dawns, and your realm stands above all others in renown and power!",
+    "defeatString": "The Age has ended, and another realm holds the highest renown."
+  }
+]

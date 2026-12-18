@@ -1,0 +1,322 @@
+[
+  {
+    "columnNumber": 0,
+    "era": "Age of Trees & Stars",
+    "techCost": 20,
+    "buildingCost": 40,
+    "wonderCost": 150,
+    "techs": [
+      {
+        "name": "Awakening",
+        "row": 5
+      }
+    ]
+  },
+  {
+    "columnNumber": 1,
+    "era": "Age of Trees & Stars",
+    "techCost": 35,
+    "buildingCost": 50,
+    "wonderCost": 185,
+    "techs": [
+      {
+        "name": "Hearthcraft",
+        "row": 2,
+        "prerequisites": ["Awakening"]
+      },
+      {
+        "name": "Herding",
+        "row": 4,
+        "prerequisites": ["Awakening"]
+      },
+      {
+        "name": "Woodcraft",
+        "row": 6,
+        "prerequisites": ["Awakening"]
+      },
+      {
+        "name": "Stone-hewing",
+        "row": 8,
+        "prerequisites": ["Awakening"]
+      }
+    ]
+  },
+  {
+    "columnNumber": 2,
+    "era": "Age of Trees & Stars",
+    "techCost": 55,
+    "buildingCost": 65,
+    "wonderCost": 185,
+    "techs": [
+      {
+        "name": "Star-sailing",
+        "row": 1,
+        "prerequisites": ["Hearthcraft"]
+      },
+      {
+        "name": "Herb-lore",
+        "row": 3,
+        "prerequisites": ["Hearthcraft"]
+      },
+      {
+        "name": "Runecraft",
+        "row": 5,
+        "prerequisites": ["Hearthcraft", "Herding"]
+      },
+      {
+        "name": "Timber-working",
+        "row": 7,
+        "prerequisites": ["Herding", "Woodcraft"]
+      }
+    ]
+  },
+  {
+    "columnNumber": 3,
+    "era": "First Age",
+    "techCost": 85,
+    "buildingCost": 85,
+    "wonderCost": 220,
+    "techs": [
+      {
+        "name": "Wayfaring",
+        "row": 1,
+        "prerequisites": ["Star-sailing"],
+        "uniques": ["Enables embarkation for land units"]
+      },
+      {
+        "name": "Masonry",
+        "row": 4,
+        "prerequisites": ["Stone-hewing", "Herb-lore"]
+      },
+      {
+        "name": "Riding",
+        "row": 6,
+        "prerequisites": ["Timber-working"]
+      },
+      {
+        "name": "Bronze-forging",
+        "row": 8,
+        "prerequisites": ["Stone-hewing"]
+      }
+    ]
+  },
+  {
+    "columnNumber": 4,
+    "era": "First Age",
+    "techCost": 120,
+    "buildingCost": 100,
+    "wonderCost": 250,
+    "techs": [
+      {
+        "name": "Elven Lore",
+        "row": 2,
+        "prerequisites": ["Runecraft", "Herb-lore"]
+      },
+      {
+        "name": "Trade Guilds",
+        "row": 4,
+        "prerequisites": ["Runecraft", "Timber-working"]
+      },
+      {
+        "name": "Engineering",
+        "row": 6,
+        "prerequisites": ["Masonry", "Timber-working"]
+      },
+      {
+        "name": "Iron-forging",
+        "row": 8,
+        "prerequisites": ["Bronze-forging"]
+      }
+    ]
+  },
+  {
+    "columnNumber": 5,
+    "era": "First Age",
+    "techCost": 165,
+    "buildingCost": 120,
+    "wonderCost": 300,
+    "techs": [
+      {
+        "name": "Cosmology",
+        "row": 2,
+        "prerequisites": ["Elven Lore"]
+      },
+      {
+        "name": "Fealty & Law",
+        "row": 4,
+        "prerequisites": ["Elven Lore", "Trade Guilds"]
+      },
+      {
+        "name": "Siegecraft",
+        "row": 6,
+        "prerequisites": ["Engineering"]
+      },
+      {
+        "name": "Deep Mining",
+        "row": 8,
+        "prerequisites": ["Iron-forging"]
+      }
+    ]
+  },
+  {
+    "columnNumber": 6,
+    "era": "Second Age",
+    "techCost": 230,
+    "buildingCost": 160,
+    "wonderCost": 400,
+    "techs": [
+      {
+        "name": "Seafaring",
+        "row": 1,
+        "prerequisites": ["Wayfaring", "Trade Guilds"]
+      },
+      {
+        "name": "Lore-mastery",
+        "row": 3,
+        "prerequisites": ["Cosmology", "Fealty & Law"]
+      },
+      {
+        "name": "Knighthood",
+        "row": 5,
+        "prerequisites": ["Fealty & Law", "Riding"]
+      },
+      {
+        "name": "Steel-forging",
+        "row": 7,
+        "prerequisites": ["Siegecraft", "Deep Mining"]
+      }
+    ]
+  },
+  {
+    "columnNumber": 7,
+    "era": "Second Age",
+    "techCost": 310,
+    "buildingCost": 200,
+    "wonderCost": 500,
+    "techs": [
+      {
+        "name": "Great Navigation",
+        "row": 1,
+        "prerequisites": ["Seafaring"],
+        "uniques": ["Enables [All] units to enter ocean tiles"]
+      },
+      {
+        "name": "Ring-lore",
+        "row": 3,
+        "prerequisites": ["Lore-mastery"]
+      },
+      {
+        "name": "Coinage & Trade",
+        "row": 5,
+        "prerequisites": ["Fealty & Law", "Knighthood"]
+      },
+      {
+        "name": "Mithril-working",
+        "row": 7,
+        "prerequisites": ["Steel-forging"]
+      }
+    ]
+  },
+  {
+    "columnNumber": 8,
+    "era": "Second Age",
+    "techCost": 410,
+    "buildingCost": 250,
+    "wonderCost": 625,
+    "techs": [
+      {
+        "name": "High Architecture",
+        "row": 2,
+        "prerequisites": ["Ring-lore", "Coinage & Trade"]
+      },
+      {
+        "name": "Beacon Networks",
+        "row": 4,
+        "prerequisites": ["Coinage & Trade"]
+      },
+      {
+        "name": "Black Powder",
+        "row": 6,
+        "prerequisites": ["Mithril-working"]
+      },
+      {
+        "name": "Dark Sorcery",
+        "row": 8,
+        "prerequisites": ["Ring-lore", "Mithril-working"]
+      }
+    ]
+  },
+  {
+    "columnNumber": 9,
+    "era": "Third Age",
+    "techCost": 540,
+    "buildingCost": 320,
+    "wonderCost": 750,
+    "techs": [
+      {
+        "name": "Grand Armada",
+        "row": 1,
+        "prerequisites": ["Great Navigation", "High Architecture"]
+      },
+      {
+        "name": "Palantir Sight",
+        "row": 3,
+        "prerequisites": ["High Architecture", "Beacon Networks"]
+      },
+      {
+        "name": "Mastery of Craft",
+        "row": 5,
+        "prerequisites": ["Beacon Networks", "Black Powder"]
+      },
+      {
+        "name": "War of the Ring",
+        "row": 7,
+        "prerequisites": ["Black Powder", "Dark Sorcery"]
+      }
+    ]
+  },
+  {
+    "columnNumber": 10,
+    "era": "Third Age",
+    "techCost": 700,
+    "buildingCost": 400,
+    "wonderCost": 950,
+    "techs": [
+      {
+        "name": "White Council",
+        "row": 2,
+        "prerequisites": ["Palantir Sight", "Grand Armada"]
+      },
+      {
+        "name": "Forging of the Rings",
+        "row": 5,
+        "prerequisites": ["Palantir Sight", "Mastery of Craft"]
+      },
+      {
+        "name": "High Stewardship",
+        "row": 7,
+        "prerequisites": ["Mastery of Craft", "War of the Ring"]
+      }
+    ]
+  },
+  {
+    "columnNumber": 11,
+    "era": "Third Age",
+    "techCost": 900,
+    "buildingCost": 500,
+    "wonderCost": 1200,
+    "techs": [
+      {
+        "name": "Dominion of the One",
+        "row": 4,
+        "prerequisites": ["White Council", "Forging of the Rings", "High Stewardship"]
+      },
+      {
+        "name": "Ages Beyond",
+        "row": 6,
+        "prerequisites": ["Dominion of the One"],
+        "uniques": ["Can be continually researched"]
+      }
+    ]
+  }
+]

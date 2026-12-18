@@ -1,0 +1,1601 @@
+[
+  {
+    "name": "Settler",
+    "unitType": "Civilian",
+    "movement": 2,
+    "cost": 106,
+    "uniques": [
+      "Founds a new city",
+      "Excess Food converted to Production when under construction",
+      "Requires at least [2] population"
+    ]
+  },
+  {
+    "name": "Worker",
+    "unitType": "Civilian",
+    "movement": 2,
+    "cost": 70,
+    "uniques": [
+      "Can build [Land] improvements on tiles"
+    ]
+  },
+  {
+    "name": "Work Boats",
+    "unitType": "Civilian Water",
+    "movement": 4,
+    "cost": 50,
+    "requiredTech": "Star-sailing",
+    "uniques": [
+      "May create improvements on water resources",
+      "Cannot enter ocean tiles <before discovering [Great Navigation]>"
+    ]
+  },
+  {
+    "name": "Scout",
+    "unitType": "Scout",
+    "movement": 2,
+    "strength": 5,
+    "cost": 25,
+    "obsoleteTech": "Wayfaring",
+    "uniques": [
+      "May upgrade to [Archer] through ruins-like effects"
+    ]
+  },
+  {
+    "name": "Pathfinder",
+    "unitType": "Scout",
+    "movement": 3,
+    "strength": 11,
+    "cost": 60,
+    "requiredTech": "Wayfaring",
+    "obsoleteTech": "Palantir Sight",
+    "upgradesTo": "Warden Scout",
+    "uniques": [
+      "[+1] Sight"
+    ]
+  },
+  {
+    "name": "Warden Scout",
+    "unitType": "Scout",
+    "movement": 3,
+    "strength": 24,
+    "cost": 140,
+    "requiredTech": "Palantir Sight",
+    "uniques": [
+      "[+2] Sight",
+      "Can see over obstacles"
+    ]
+  },
+  {
+    "name": "Warrior",
+    "unitType": "Sword",
+    "movement": 2,
+    "strength": 8,
+    "cost": 40,
+    "obsoleteTech": "Iron-forging",
+    "upgradesTo": "Swordsman"
+  },
+  {
+    "name": "Spearman",
+    "unitType": "Sword",
+    "movement": 2,
+    "strength": 11,
+    "cost": 56,
+    "requiredTech": "Bronze-forging",
+    "obsoleteTech": "Fealty & Law",
+    "upgradesTo": "Pikeman",
+    "uniques": [
+      "[+50]% Strength <vs [Mounted] units>"
+    ]
+  },
+  {
+    "name": "Swordsman",
+    "unitType": "Sword",
+    "movement": 2,
+    "strength": 14,
+    "cost": 75,
+    "requiredTech": "Iron-forging",
+    "obsoleteTech": "Steel-forging",
+    "requiredResource": "Iron",
+    "upgradesTo": "Longswordsman"
+  },
+  {
+    "name": "Pikeman",
+    "unitType": "Sword",
+    "movement": 2,
+    "strength": 16,
+    "cost": 90,
+    "requiredTech": "Fealty & Law",
+    "obsoleteTech": "Mithril-working",
+    "upgradesTo": "Halberdier",
+    "uniques": [
+      "[+50]% Strength <vs [Mounted] units>"
+    ]
+  },
+  {
+    "name": "Longswordsman",
+    "unitType": "Sword",
+    "movement": 2,
+    "strength": 21,
+    "cost": 120,
+    "requiredTech": "Steel-forging",
+    "obsoleteTech": "War of the Ring",
+    "requiredResource": "Iron",
+    "upgradesTo": "Mithril Guard"
+  },
+  {
+    "name": "Halberdier",
+    "unitType": "Sword",
+    "movement": 2,
+    "strength": 24,
+    "cost": 150,
+    "requiredTech": "Mithril-working",
+    "obsoleteTech": "War of the Ring",
+    "upgradesTo": "Mithril Guard",
+    "uniques": [
+      "[+50]% Strength <vs [Mounted] units>"
+    ]
+  },
+  {
+    "name": "Mithril Guard",
+    "unitType": "Sword",
+    "movement": 2,
+    "strength": 34,
+    "cost": 225,
+    "requiredTech": "War of the Ring",
+    "uniques": [
+      "[+20]% Strength <when defending>"
+    ]
+  },
+  {
+    "name": "Archer",
+    "unitType": "Archery",
+    "movement": 2,
+    "strength": 5,
+    "rangedStrength": 7,
+    "cost": 40,
+    "requiredTech": "Woodcraft",
+    "obsoleteTech": "Engineering",
+    "upgradesTo": "Composite Bowman"
+  },
+  {
+    "name": "Composite Bowman",
+    "unitType": "Archery",
+    "movement": 2,
+    "strength": 7,
+    "rangedStrength": 11,
+    "cost": 75,
+    "requiredTech": "Engineering",
+    "obsoleteTech": "Steel-forging",
+    "upgradesTo": "Crossbowman"
+  },
+  {
+    "name": "Crossbowman",
+    "unitType": "Archery",
+    "movement": 2,
+    "strength": 13,
+    "rangedStrength": 18,
+    "cost": 120,
+    "requiredTech": "Steel-forging",
+    "obsoleteTech": "War of the Ring",
+    "upgradesTo": "Longbow Warden"
+  },
+  {
+    "name": "Longbow Warden",
+    "unitType": "Archery",
+    "movement": 2,
+    "strength": 22,
+    "rangedStrength": 30,
+    "cost": 200,
+    "requiredTech": "War of the Ring"
+  },
+  {
+    "name": "Chariot Archer",
+    "unitType": "Archery",
+    "movement": 4,
+    "strength": 6,
+    "rangedStrength": 10,
+    "cost": 56,
+    "requiredTech": "Timber-working",
+    "obsoleteTech": "Knighthood",
+    "requiredResource": "Horses",
+    "upgradesTo": "Knight",
+    "uniques": [
+      "No defensive terrain bonus",
+      "Rough terrain penalty"
+    ]
+  },
+  {
+    "name": "Horseman",
+    "unitType": "Mounted",
+    "movement": 4,
+    "strength": 12,
+    "cost": 75,
+    "requiredTech": "Riding",
+    "obsoleteTech": "Knighthood",
+    "requiredResource": "Horses",
+    "upgradesTo": "Knight",
+    "uniques": [
+      "[-33]% Strength <vs cities> <when attacking>"
+    ]
+  },
+  {
+    "name": "Knight",
+    "unitType": "Mounted",
+    "movement": 4,
+    "strength": 20,
+    "cost": 120,
+    "requiredTech": "Knighthood",
+    "obsoleteTech": "War of the Ring",
+    "requiredResource": "Horses",
+    "upgradesTo": "Heavy Lancer",
+    "uniques": [
+      "[-33]% Strength <vs cities> <when attacking>"
+    ]
+  },
+  {
+    "name": "Heavy Lancer",
+    "unitType": "Mounted",
+    "movement": 4,
+    "strength": 32,
+    "cost": 210,
+    "requiredTech": "War of the Ring",
+    "requiredResource": "Horses",
+    "uniques": [
+      "[-33]% Strength <vs cities> <when attacking>"
+    ]
+  },
+  {
+    "name": "Catapult",
+    "unitType": "Siege",
+    "movement": 2,
+    "strength": 7,
+    "rangedStrength": 8,
+    "cost": 75,
+    "requiredTech": "Engineering",
+    "obsoleteTech": "Siegecraft",
+    "upgradesTo": "Trebuchet",
+    "uniques": [
+      "[-1] Sight"
+    ]
+  },
+  {
+    "name": "Trebuchet",
+    "unitType": "Siege",
+    "movement": 2,
+    "strength": 12,
+    "rangedStrength": 14,
+    "cost": 120,
+    "requiredTech": "Siegecraft",
+    "obsoleteTech": "Black Powder",
+    "upgradesTo": "Bombard",
+    "uniques": [
+      "[-1] Sight"
+    ]
+  },
+  {
+    "name": "Bombard",
+    "unitType": "Siege",
+    "movement": 2,
+    "strength": 16,
+    "rangedStrength": 24,
+    "cost": 185,
+    "requiredTech": "Black Powder",
+    "requiredResource": "Niter",
+    "uniques": [
+      "[-1] Sight"
+    ]
+  },
+  {
+    "name": "Trireme",
+    "unitType": "Melee Water",
+    "movement": 4,
+    "strength": 10,
+    "cost": 45,
+    "requiredTech": "Star-sailing",
+    "obsoleteTech": "Great Navigation",
+    "upgradesTo": "Caravel"
+  },
+  {
+    "name": "Galleass",
+    "unitType": "Ranged Water",
+    "movement": 3,
+    "strength": 16,
+    "rangedStrength": 17,
+    "cost": 100,
+    "requiredTech": "Seafaring",
+    "obsoleteTech": "Great Navigation",
+    "upgradesTo": "Frigate"
+  },
+  {
+    "name": "Caravel",
+    "unitType": "Melee Water",
+    "movement": 4,
+    "strength": 20,
+    "cost": 120,
+    "requiredTech": "Great Navigation",
+    "obsoleteTech": "Grand Armada",
+    "upgradesTo": "War Galley",
+    "uniques": [
+      "[+1] Sight",
+      "Withdraws before melee combat"
+    ]
+  },
+  {
+    "name": "Frigate",
+    "unitType": "Ranged Water",
+    "movement": 5,
+    "strength": 25,
+    "rangedStrength": 28,
+    "cost": 185,
+    "requiredTech": "Great Navigation",
+    "requiredResource": "Iron",
+    "upgradesTo": "Dromond"
+  },
+  {
+    "name": "War Galley",
+    "unitType": "Melee Water",
+    "movement": 5,
+    "strength": 34,
+    "cost": 240,
+    "requiredTech": "Grand Armada",
+    "requiredResource": "Iron"
+  },
+  {
+    "name": "Dromond",
+    "unitType": "Ranged Water",
+    "movement": 5,
+    "strength": 32,
+    "rangedStrength": 38,
+    "cost": 260,
+    "requiredTech": "Grand Armada",
+    "requiredResource": "Niter"
+  },
+  {
+    "name": "Great Lore-master",
+    "unitType": "Civilian",
+    "movement": 2,
+    "uniques": [
+      "Can hurry technology research",
+      "Can instantly construct a [Academy] improvement <by consuming this unit>",
+      "Great Person - [Science]",
+      "Unbuildable",
+      "Uncapturable"
+    ]
+  },
+  {
+    "name": "Great Merchant",
+    "unitType": "Civilian",
+    "movement": 2,
+    "uniques": [
+      "Can undertake a trade mission with City-State, giving a large sum of gold and [30] Influence",
+      "Can instantly construct a [Customs house] improvement <by consuming this unit>",
+      "Great Person - [Gold]",
+      "Unbuildable",
+      "Uncapturable"
+    ]
+  },
+  {
+    "name": "Great Minstrel",
+    "unitType": "Civilian",
+    "movement": 2,
+    "uniques": [
+      "Empire enters a [8]-turn Golden Age <by consuming this unit>",
+      "Can instantly construct a [Landmark] improvement <by consuming this unit>",
+      "Great Person - [Culture]",
+      "Unbuildable",
+      "Uncapturable"
+    ]
+  },
+  {
+    "name": "Great Smith",
+    "unitType": "Civilian",
+    "movement": 2,
+    "uniques": [
+      "Can speed up construction of a building",
+      "Can instantly construct a [Manufactory] improvement <by consuming this unit>",
+      "Great Person - [Production]",
+      "Unbuildable",
+      "Uncapturable"
+    ]
+  },
+  {
+    "name": "Great General",
+    "unitType": "Civilian",
+    "movement": 2,
+    "uniques": [
+      "[+15]% Strength bonus for [Military] units within [2] tiles",
+      "Can instantly construct a [Citadel] improvement <by consuming this unit>",
+      "Great Person - [War]",
+      "Unbuildable",
+      "Uncapturable"
+    ]
+  },
+  {
+    "name": "Great Prophet",
+    "unitType": "Civilian",
+    "movement": 2,
+    "religiousStrength": 1000,
+    "uniques": [
+      "May found a religion <by consuming this unit>",
+      "May enhance a religion <by consuming this unit>",
+      "Can Spread Religion <for [2] movement> <[4] times> <after which this unit is consumed>",
+      "Can instantly construct a [Holy site] improvement <by consuming this unit>",
+      "Great Person - [Faith]",
+      "Unbuildable",
+      "Uncapturable"
+    ]
+  },
+  {
+    "name": "Missionary",
+    "unitType": "Civilian",
+    "movement": 4,
+    "religiousStrength": 1000,
+    "uniques": [
+      "Can Spread Religion <for [2] movement> <[2] times> <after which this unit is consumed>",
+      "Unbuildable",
+      "Can be purchased with [Faith] [in all cities in which the majority religion is a major religion]",
+      "May enter foreign tiles without open borders, but loses [250] religious strength each turn it ends there"
+    ]
+  },
+  {
+    "name": "Inquisitor",
+    "unitType": "Civilian",
+    "movement": 3,
+    "uniques": [
+      "Removes other religions when spreading religion",
+      "Prevents spreading of religion to the city it is next to",
+      "Unbuildable",
+      "Can be purchased with [Faith] [in all cities in which the majority religion is a major religion]"
+    ]
+  },
+  {
+    "name": "Narya, Ring of Fire",
+    "unitType": "Civilian",
+    "movement": 2,
+    "cost": 650,
+    "requiredTech": "Forging of the Rings",
+    "uniques": [
+      "Spaceship part",
+      "Cannot be purchased",
+      "Limited to [1] per Civilization"
+    ]
+  },
+  {
+    "name": "Nenya, Ring of Water",
+    "unitType": "Civilian",
+    "movement": 2,
+    "cost": 650,
+    "requiredTech": "Forging of the Rings",
+    "uniques": [
+      "Spaceship part",
+      "Cannot be purchased",
+      "Limited to [1] per Civilization"
+    ]
+  },
+  {
+    "name": "Vilya, Ring of Air",
+    "unitType": "Civilian",
+    "movement": 2,
+    "cost": 650,
+    "requiredTech": "Forging of the Rings",
+    "uniques": [
+      "Spaceship part",
+      "Cannot be purchased",
+      "Limited to [1] per Civilization"
+    ]
+  },
+  {
+    "name": "The Seven Rings",
+    "unitType": "Civilian",
+    "movement": 2,
+    "cost": 700,
+    "requiredTech": "Forging of the Rings",
+    "uniques": [
+      "Spaceship part",
+      "Cannot be purchased",
+      "Limited to [1] per Civilization"
+    ]
+  },
+  {
+    "name": "The Nine Rings",
+    "unitType": "Civilian",
+    "movement": 2,
+    "cost": 700,
+    "requiredTech": "Forging of the Rings",
+    "uniques": [
+      "Spaceship part",
+      "Cannot be purchased",
+      "Limited to [1] per Civilization"
+    ]
+  },
+  {
+    "name": "The One Ring",
+    "unitType": "Civilian",
+    "movement": 2,
+    "cost": 900,
+    "requiredTech": "Dominion of the One",
+    "uniques": [
+      "Spaceship part",
+      "Cannot be purchased",
+      "Limited to [1] per Civilization"
+    ]
+  },
+  {
+    "name": "Tower Guard",
+    "unitType": "Sword",
+    "replaces": "Pikeman",
+    "uniqueTo": "Gondor",
+    "movement": 2,
+    "strength": 19,
+    "cost": 90,
+    "requiredTech": "Fealty & Law",
+    "obsoleteTech": "Mithril-working",
+    "upgradesTo": "Halberdier",
+    "uniques": [
+      "[+50]% Strength <vs [Mounted] units>",
+      "[+25]% Strength <when defending>",
+      "[+15]% Strength <when fighting in [Friendly Land] tiles>"
+    ]
+  },
+  {
+    "name": "Swan Knight of Dol Amroth",
+    "unitType": "Mounted",
+    "replaces": "Knight",
+    "uniqueTo": "Gondor",
+    "movement": 4,
+    "strength": 25,
+    "cost": 165,
+    "requiredTech": "Knighthood",
+    "obsoleteTech": "War of the Ring",
+    "requiredResource": "Horses",
+    "upgradesTo": "Heavy Lancer",
+    "uniques": [
+      "Limited to [3] per Civilization",
+      "[+20]% Strength <when attacking> <vs [Wounded] units>",
+      "All adjacent units heal [+5] HP when healing"
+    ]
+  },
+  {
+    "name": "Galadhrim Archer",
+    "unitType": "Archery",
+    "replaces": "Crossbowman",
+    "uniqueTo": "Lothlorien",
+    "movement": 2,
+    "strength": 15,
+    "rangedStrength": 21,
+    "cost": 120,
+    "requiredTech": "Steel-forging",
+    "obsoleteTech": "War of the Ring",
+    "upgradesTo": "Longbow Warden",
+    "promotions": [
+      "Woodsman"
+    ],
+    "uniques": [
+      "[+25]% Strength <when fighting in [Forest] tiles>",
+      "Invisible to others"
+    ]
+  },
+  {
+    "name": "Khazad Heavy Guard",
+    "unitType": "Sword",
+    "replaces": "Longswordsman",
+    "uniqueTo": "Khazad-dum",
+    "movement": 2,
+    "strength": 24,
+    "cost": 125,
+    "requiredTech": "Steel-forging",
+    "obsoleteTech": "War of the Ring",
+    "requiredResource": "Iron",
+    "upgradesTo": "Mithril Guard",
+    "uniques": [
+      "[+25]% Strength <when fighting in [Hill] tiles>",
+      "[+20]% Strength <when defending>"
+    ]
+  },
+  {
+    "name": "Mithril-clad Dragon-guard",
+    "unitType": "Sword",
+    "uniqueTo": "Khazad-dum",
+    "movement": 2,
+    "strength": 42,
+    "cost": 290,
+    "requiredTech": "Mithril-working",
+    "requiredResource": "Mithril",
+    "uniques": [
+      "Limited to [2] per Civilization",
+      "[+35]% Strength <when defending>",
+      "[+33]% Strength <vs [Siege] units>"
+    ]
+  },
+  {
+    "name": "Olog-hai",
+    "unitType": "Sword",
+    "replaces": "Longswordsman",
+    "uniqueTo": "Mordor",
+    "movement": 2,
+    "strength": 25,
+    "cost": 130,
+    "requiredTech": "Steel-forging",
+    "obsoleteTech": "War of the Ring",
+    "upgradesTo": "Mithril Guard",
+    "uniques": [
+      "[+33]% Strength <vs cities> <when attacking>",
+      "[-10]% Strength for enemy [Military] units in adjacent [All] tiles"
+    ]
+  },
+  {
+    "name": "Nazgul Fell Beast",
+    "unitType": "Flying",
+    "uniqueTo": "Mordor",
+    "movement": 5,
+    "strength": 44,
+    "cost": 320,
+    "requiredTech": "Dark Sorcery",
+    "requiredResource": "Morgul-steel",
+    "uniques": [
+      "Limited to [2] per Civilization",
+      "[-20]% Strength for enemy [Military] units in adjacent [All] tiles",
+      "Heals [25] damage if it kills a unit"
+    ]
+  },
+  {
+    "name": "Sea-Guard",
+    "unitType": "Sword",
+    "replaces": "Swordsman",
+    "uniqueTo": "Numenor",
+    "movement": 2,
+    "strength": 17,
+    "cost": 75,
+    "requiredTech": "Iron-forging",
+    "obsoleteTech": "Steel-forging",
+    "requiredResource": "Iron",
+    "upgradesTo": "Longswordsman",
+    "uniques": [
+      "Eliminates combat penalty for attacking over a river",
+      "Eliminates combat penalty for attacking across a coast",
+      "[+15]% Strength <when fighting in [Coast] tiles>"
+    ]
+  },
+  {
+    "name": "Great Armada Flagship",
+    "unitType": "Ranged Water",
+    "uniqueTo": "Numenor",
+    "movement": 6,
+    "strength": 38,
+    "rangedStrength": 46,
+    "cost": 310,
+    "requiredTech": "Grand Armada",
+    "requiredResource": "Mallorn Wood",
+    "uniques": [
+      "Limited to [2] per Civilization",
+      "[+1] Range",
+      "[+33]% Strength <vs cities> <when attacking>"
+    ]
+  },
+  {
+    "name": "Dunedain Ranger",
+    "unitType": "Archery",
+    "replaces": "Crossbowman",
+    "uniqueTo": "Arnor",
+    "movement": 3,
+    "strength": 15,
+    "rangedStrength": 20,
+    "cost": 120,
+    "requiredTech": "Steel-forging",
+    "obsoleteTech": "War of the Ring",
+    "upgradesTo": "Longbow Warden",
+    "promotions": [
+      "Woodsman"
+    ],
+    "uniques": [
+      "[+1] Sight",
+      "Ignores terrain cost"
+    ]
+  },
+  {
+    "name": "Eorlingas Rider",
+    "unitType": "Mounted",
+    "replaces": "Knight",
+    "uniqueTo": "Rohan",
+    "movement": 5,
+    "strength": 23,
+    "cost": 120,
+    "requiredTech": "Knighthood",
+    "obsoleteTech": "War of the Ring",
+    "requiredResource": "Horses",
+    "upgradesTo": "Heavy Lancer",
+    "uniques": [
+      "[+20]% Strength <when fighting in [Open terrain] tiles>",
+      "[-33]% Strength <vs cities> <when attacking>"
+    ]
+  },
+  {
+    "name": "Royal Guard of Meduseld",
+    "unitType": "Mounted",
+    "uniqueTo": "Rohan",
+    "movement": 5,
+    "strength": 38,
+    "cost": 260,
+    "requiredTech": "War of the Ring",
+    "requiredResource": "Horses",
+    "uniques": [
+      "Limited to [2] per Civilization",
+      "[+15]% Strength bonus for [Military] units within [2] tiles",
+      "[+20]% Strength <during a Golden Age>"
+    ]
+  },
+  {
+    "name": "Lake-town Archer",
+    "unitType": "Archery",
+    "replaces": "Composite Bowman",
+    "uniqueTo": "Dale & Lake-town",
+    "movement": 2,
+    "strength": 9,
+    "rangedStrength": 14,
+    "cost": 75,
+    "requiredTech": "Engineering",
+    "obsoleteTech": "Steel-forging",
+    "upgradesTo": "Crossbowman",
+    "uniques": [
+      "[+25]% Strength <vs [Wounded] units>",
+      "[+15]% Strength <when defending>"
+    ]
+  },
+  {
+    "name": "Beorning Axe-bearer",
+    "unitType": "Sword",
+    "replaces": "Swordsman",
+    "uniqueTo": "House of Beorn",
+    "movement": 2,
+    "strength": 16,
+    "cost": 75,
+    "requiredTech": "Iron-forging",
+    "obsoleteTech": "Steel-forging",
+    "upgradesTo": "Longswordsman",
+    "promotions": [
+      "Woodsman"
+    ],
+    "uniques": [
+      "[+20]% Strength <when fighting in [Forest] tiles>"
+    ]
+  },
+  {
+    "name": "Skin-changer",
+    "unitType": "Sword",
+    "uniqueTo": "House of Beorn",
+    "movement": 3,
+    "strength": 32,
+    "cost": 220,
+    "requiredTech": "Knighthood",
+    "promotions": [
+      "Woodsman"
+    ],
+    "uniques": [
+      "Limited to [2] per Civilization",
+      "Heals [30] damage if it kills a unit",
+      "[+25]% Strength <when fighting in [Forest] tiles>"
+    ]
+  },
+  {
+    "name": "Bounder",
+    "unitType": "Sword",
+    "replaces": "Spearman",
+    "uniqueTo": "The Shire",
+    "movement": 2,
+    "strength": 13,
+    "cost": 50,
+    "requiredTech": "Bronze-forging",
+    "obsoleteTech": "Fealty & Law",
+    "upgradesTo": "Pikeman",
+    "uniques": [
+      "[+50]% Strength <vs [Mounted] units>",
+      "[+30]% Strength <when fighting in [Friendly Land] tiles>",
+      "Invisible to others"
+    ]
+  },
+  {
+    "name": "Gondolin Blade",
+    "unitType": "Sword",
+    "replaces": "Longswordsman",
+    "uniqueTo": "Noldor of Gondolin",
+    "movement": 2,
+    "strength": 25,
+    "cost": 120,
+    "requiredTech": "Steel-forging",
+    "obsoleteTech": "War of the Ring",
+    "requiredResource": "Iron",
+    "upgradesTo": "Mithril Guard",
+    "uniques": [
+      "[+20]% Strength <when fighting in [Hill] tiles>",
+      "[+15]% Strength <when defending>"
+    ]
+  },
+  {
+    "name": "Winged Guard of the Fountain",
+    "unitType": "Sword",
+    "uniqueTo": "Noldor of Gondolin",
+    "movement": 3,
+    "strength": 42,
+    "cost": 290,
+    "requiredTech": "Mithril-working",
+    "requiredResource": "Mithril",
+    "uniques": [
+      "Limited to [2] per Civilization",
+      "[+25]% Strength <when attacking>",
+      "Heals [20] damage if it kills a unit"
+    ]
+  },
+  {
+    "name": "March-warden",
+    "unitType": "Archery",
+    "replaces": "Composite Bowman",
+    "uniqueTo": "Doriath",
+    "movement": 2,
+    "strength": 9,
+    "rangedStrength": 14,
+    "cost": 75,
+    "requiredTech": "Engineering",
+    "obsoleteTech": "Steel-forging",
+    "upgradesTo": "Crossbowman",
+    "promotions": [
+      "Woodsman"
+    ],
+    "uniques": [
+      "[+25]% Strength <when fighting in [Friendly Land] tiles>",
+      "[+15]% Strength <when fighting in [Forest] tiles>"
+    ]
+  },
+  {
+    "name": "Swan-ship",
+    "unitType": "Melee Water",
+    "replaces": "Caravel",
+    "uniqueTo": "Lindon",
+    "movement": 6,
+    "strength": 24,
+    "cost": 120,
+    "requiredTech": "Great Navigation",
+    "obsoleteTech": "Grand Armada",
+    "upgradesTo": "War Galley",
+    "uniques": [
+      "[+2] Sight",
+      "Withdraws before melee combat",
+      "May heal outside of friendly territory"
+    ]
+  },
+  {
+    "name": "Gwaith-i-Mirdain Guard",
+    "unitType": "Sword",
+    "replaces": "Pikeman",
+    "uniqueTo": "Eregion",
+    "movement": 2,
+    "strength": 19,
+    "cost": 90,
+    "requiredTech": "Fealty & Law",
+    "obsoleteTech": "Mithril-working",
+    "upgradesTo": "Halberdier",
+    "uniques": [
+      "[+50]% Strength <vs [Mounted] units>",
+      "[+20]% Strength <when defending>"
+    ]
+  },
+  {
+    "name": "Rivendell Lancer",
+    "unitType": "Mounted",
+    "replaces": "Knight",
+    "uniqueTo": "Rivendell",
+    "movement": 4,
+    "strength": 23,
+    "cost": 120,
+    "requiredTech": "Knighthood",
+    "obsoleteTech": "War of the Ring",
+    "requiredResource": "Horses",
+    "upgradesTo": "Heavy Lancer",
+    "uniques": [
+      "Unit will heal every turn, even if it performs an action",
+      "Eliminates combat penalty for attacking over a river"
+    ]
+  },
+  {
+    "name": "Mirkwood Sentinel",
+    "unitType": "Archery",
+    "replaces": "Archer",
+    "uniqueTo": "Woodland Realm",
+    "movement": 2,
+    "strength": 6,
+    "rangedStrength": 9,
+    "cost": 40,
+    "requiredTech": "Woodcraft",
+    "obsoleteTech": "Engineering",
+    "upgradesTo": "Composite Bowman",
+    "promotions": [
+      "Woodsman"
+    ],
+    "uniques": [
+      "[+25]% Strength <when fighting in [Forest] tiles>"
+    ]
+  },
+  {
+    "name": "Ironfoot Phalanx",
+    "unitType": "Sword",
+    "replaces": "Pikeman",
+    "uniqueTo": "Erebor",
+    "movement": 2,
+    "strength": 19,
+    "cost": 90,
+    "requiredTech": "Fealty & Law",
+    "obsoleteTech": "Mithril-working",
+    "upgradesTo": "Halberdier",
+    "uniques": [
+      "[+50]% Strength <vs [Mounted] units>",
+      "[+25]% Strength <when defending>"
+    ]
+  },
+  {
+    "name": "War-goat Chariot",
+    "unitType": "Mounted",
+    "uniqueTo": "Erebor",
+    "movement": 4,
+    "strength": 30,
+    "cost": 210,
+    "requiredTech": "Steel-forging",
+    "requiredResource": "Iron",
+    "uniques": [
+      "Limited to [2] per Civilization",
+      "Units ignore terrain costs when moving into any tile with Hills",
+      "[+25]% Strength <when fighting in [Hill] tiles>"
+    ]
+  },
+  {
+    "name": "Boar-rider",
+    "unitType": "Mounted",
+    "replaces": "Knight",
+    "uniqueTo": "Iron Hills",
+    "movement": 4,
+    "strength": 24,
+    "cost": 125,
+    "requiredTech": "Knighthood",
+    "obsoleteTech": "War of the Ring",
+    "requiredResource": "Iron",
+    "upgradesTo": "Heavy Lancer",
+    "uniques": [
+      "[+20]% Strength <when fighting in [Hill] tiles>",
+      "[+25]% Strength <vs [Mounted] units>"
+    ]
+  },
+  {
+    "name": "Mask-bearer",
+    "unitType": "Sword",
+    "replaces": "Swordsman",
+    "uniqueTo": "Blue Mountains",
+    "movement": 2,
+    "strength": 17,
+    "cost": 75,
+    "requiredTech": "Iron-forging",
+    "obsoleteTech": "Steel-forging",
+    "requiredResource": "Iron",
+    "upgradesTo": "Longswordsman",
+    "uniques": [
+      "[+33]% Strength <when defending> <vs [Ranged] units>",
+      "[+20]% Strength <when defending>"
+    ]
+  },
+  {
+    "name": "Red Mountain Axeman",
+    "unitType": "Sword",
+    "replaces": "Longswordsman",
+    "uniqueTo": "Red Mountains",
+    "movement": 2,
+    "strength": 23,
+    "cost": 115,
+    "requiredTech": "Steel-forging",
+    "obsoleteTech": "War of the Ring",
+    "requiredResource": "Iron",
+    "upgradesTo": "Mithril Guard",
+    "uniques": [
+      "[+20]% Strength <when fighting in [Tundra] tiles>",
+      "[+20]% Strength <when fighting in [Hill] tiles>"
+    ]
+  },
+  {
+    "name": "Exile Knight",
+    "unitType": "Mounted",
+    "replaces": "Knight",
+    "uniqueTo": "The Faithful",
+    "movement": 4,
+    "strength": 23,
+    "cost": 120,
+    "requiredTech": "Knighthood",
+    "obsoleteTech": "War of the Ring",
+    "requiredResource": "Horses",
+    "upgradesTo": "Heavy Lancer",
+    "uniques": [
+      "Eliminates combat penalty for attacking across a coast",
+      "[+20]% Strength <when fighting in [Foreign Land] tiles>"
+    ]
+  },
+  {
+    "name": "Iron-guard Captain",
+    "unitType": "Sword",
+    "replaces": "Longswordsman",
+    "uniqueTo": "Angband",
+    "movement": 2,
+    "strength": 24,
+    "cost": 120,
+    "requiredTech": "Steel-forging",
+    "obsoleteTech": "War of the Ring",
+    "requiredResource": "Iron",
+    "upgradesTo": "Mithril Guard",
+    "uniques": [
+      "[+25]% Strength <vs cities> <when attacking>",
+      "[-10]% Strength for enemy [Military] units in adjacent [All] tiles"
+    ]
+  },
+  {
+    "name": "Balrog",
+    "unitType": "Sword",
+    "uniqueTo": "Angband",
+    "movement": 3,
+    "strength": 50,
+    "cost": 360,
+    "requiredTech": "Dark Sorcery",
+    "requiredResource": "Morgul-steel",
+    "uniques": [
+      "Limited to [1] per Civilization",
+      "[-20]% Strength for enemy [Military] units in adjacent [All] tiles",
+      "Heals [30] damage if it kills a unit",
+      "[+33]% Strength <vs cities> <when attacking>"
+    ]
+  },
+  {
+    "name": "Uruk-hai Berserker",
+    "unitType": "Sword",
+    "replaces": "Longswordsman",
+    "uniqueTo": "Isengard",
+    "movement": 3,
+    "strength": 24,
+    "cost": 115,
+    "requiredTech": "Steel-forging",
+    "obsoleteTech": "War of the Ring",
+    "upgradesTo": "Mithril Guard",
+    "uniques": [
+      "No damage penalty for wounded units",
+      "[+20]% Strength <when attacking>"
+    ]
+  },
+  {
+    "name": "Orthanc Sapper",
+    "unitType": "Siege",
+    "uniqueTo": "Isengard",
+    "movement": 2,
+    "strength": 20,
+    "rangedStrength": 34,
+    "cost": 200,
+    "requiredTech": "Black Powder",
+    "requiredResource": "Niter",
+    "uniques": [
+      "Limited to [3] per Civilization",
+      "[+200]% Strength <vs cities> <when attacking>"
+    ]
+  },
+  {
+    "name": "Castellan's Guard",
+    "unitType": "Sword",
+    "replaces": "Pikeman",
+    "uniqueTo": "Dol Guldur",
+    "movement": 2,
+    "strength": 18,
+    "cost": 90,
+    "requiredTech": "Fealty & Law",
+    "obsoleteTech": "Mithril-working",
+    "upgradesTo": "Halberdier",
+    "uniques": [
+      "[+50]% Strength <vs [Mounted] units>",
+      "Heals [20] damage if it kills a unit"
+    ]
+  },
+  {
+    "name": "Wraith-knight",
+    "unitType": "Mounted",
+    "uniqueTo": "Dol Guldur",
+    "movement": 5,
+    "strength": 40,
+    "cost": 300,
+    "requiredTech": "Dark Sorcery",
+    "requiredResource": "Morgul-steel",
+    "uniques": [
+      "Limited to [2] per Civilization",
+      "[-15]% Strength for enemy [Military] units in adjacent [All] tiles",
+      "Heals [25] damage if it kills a unit"
+    ]
+  },
+  {
+    "name": "Barrow-wight",
+    "unitType": "Sword",
+    "replaces": "Swordsman",
+    "uniqueTo": "Angmar",
+    "movement": 2,
+    "strength": 17,
+    "cost": 75,
+    "requiredTech": "Iron-forging",
+    "obsoleteTech": "Steel-forging",
+    "upgradesTo": "Longswordsman",
+    "uniques": [
+      "[-15]% Strength for enemy [Military] units in adjacent [All] tiles",
+      "[+20]% Strength <when fighting in [Tundra] tiles>"
+    ]
+  },
+  {
+    "name": "Warg-rider",
+    "unitType": "Mounted",
+    "replaces": "Horseman",
+    "uniqueTo": "Gundabad",
+    "movement": 4,
+    "strength": 14,
+    "cost": 70,
+    "requiredTech": "Riding",
+    "obsoleteTech": "Knighthood",
+    "upgradesTo": "Knight",
+    "uniques": [
+      "No movement cost to pillage",
+      "[+20]% Strength <when fighting in [Hill] tiles>"
+    ]
+  },
+  {
+    "name": "Web-stalker",
+    "unitType": "Sword",
+    "replaces": "Swordsman",
+    "uniqueTo": "Shelob's Brood",
+    "movement": 3,
+    "strength": 16,
+    "cost": 75,
+    "requiredTech": "Iron-forging",
+    "obsoleteTech": "Steel-forging",
+    "upgradesTo": "Longswordsman",
+    "promotions": [
+      "Woodsman"
+    ],
+    "uniques": [
+      "Invisible to others",
+      "[+25]% Strength <when fighting in [Rough terrain] tiles>"
+    ]
+  },
+  {
+    "name": "Oath-bound Raider",
+    "unitType": "Sword",
+    "replaces": "Spearman",
+    "uniqueTo": "The Southlands",
+    "movement": 2,
+    "strength": 13,
+    "cost": 55,
+    "requiredTech": "Bronze-forging",
+    "obsoleteTech": "Fealty & Law",
+    "upgradesTo": "Pikeman",
+    "uniques": [
+      "[+50]% Strength <vs [Mounted] units>",
+      "[+20]% Strength <when fighting in [Hill] tiles>",
+      "No movement cost to pillage"
+    ]
+  },
+  {
+    "name": "Haradrim Serpent-guard",
+    "unitType": "Sword",
+    "replaces": "Pikeman",
+    "uniqueTo": "Haradrim",
+    "movement": 2,
+    "strength": 19,
+    "cost": 90,
+    "requiredTech": "Fealty & Law",
+    "obsoleteTech": "Mithril-working",
+    "upgradesTo": "Halberdier",
+    "uniques": [
+      "[+50]% Strength <vs [Mounted] units>",
+      "[+20]% Strength <when fighting in [Desert] tiles>"
+    ]
+  },
+  {
+    "name": "Mumakil",
+    "unitType": "Mounted",
+    "uniqueTo": "Haradrim",
+    "movement": 3,
+    "strength": 30,
+    "cost": 250,
+    "requiredTech": "Knighthood",
+    "requiredResource": "Ivory",
+    "uniques": [
+      "Limited to [3] per Civilization",
+      "[+50]% Strength <vs cities> <when attacking>",
+      "[-15]% Strength for enemy [Military] units in adjacent [All] tiles"
+    ]
+  },
+  {
+    "name": "Black Dromond",
+    "unitType": "Ranged Water",
+    "replaces": "Frigate",
+    "uniqueTo": "Corsairs of Umbar",
+    "movement": 6,
+    "strength": 28,
+    "rangedStrength": 32,
+    "cost": 185,
+    "requiredTech": "Great Navigation",
+    "requiredResource": "Iron",
+    "upgradesTo": "Dromond",
+    "uniques": [
+      "Earn [100]% of the damage done to [City] units as [Gold]"
+    ]
+  },
+  {
+    "name": "Wainrider Kataphrakt",
+    "unitType": "Mounted",
+    "replaces": "Knight",
+    "uniqueTo": "Easterlings of Rhun",
+    "movement": 4,
+    "strength": 24,
+    "cost": 125,
+    "requiredTech": "Knighthood",
+    "obsoleteTech": "War of the Ring",
+    "requiredResource": "Horses",
+    "upgradesTo": "Heavy Lancer",
+    "uniques": [
+      "[+25]% Strength <vs [Mounted] units>",
+      "[+15]% Strength <when fighting in [Open terrain] tiles>"
+    ]
+  },
+  {
+    "name": "Khandish Horse-archer",
+    "unitType": "Archery",
+    "replaces": "Chariot Archer",
+    "uniqueTo": "Variags of Khand",
+    "movement": 4,
+    "strength": 9,
+    "rangedStrength": 13,
+    "cost": 56,
+    "requiredTech": "Timber-working",
+    "obsoleteTech": "Knighthood",
+    "requiredResource": "Horses",
+    "upgradesTo": "Knight",
+    "uniques": [
+      "Can move after attacking",
+      "No defensive terrain bonus"
+    ]
+  },
+  {
+    "name": "Dunlending Huscarl",
+    "unitType": "Sword",
+    "replaces": "Swordsman",
+    "uniqueTo": "Dunland",
+    "movement": 2,
+    "strength": 16,
+    "cost": 70,
+    "requiredTech": "Iron-forging",
+    "obsoleteTech": "Steel-forging",
+    "upgradesTo": "Longswordsman",
+    "uniques": [
+      "[+25]% Strength <vs cities> <when attacking>",
+      "No movement cost to pillage"
+    ]
+  },
+  {
+    "name": "Blowgun Hunter",
+    "unitType": "Archery",
+    "replaces": "Archer",
+    "uniqueTo": "Woses",
+    "movement": 2,
+    "strength": 6,
+    "rangedStrength": 9,
+    "cost": 40,
+    "requiredTech": "Woodcraft",
+    "obsoleteTech": "Engineering",
+    "upgradesTo": "Composite Bowman",
+    "promotions": [
+      "Woodsman"
+    ],
+    "uniques": [
+      "Invisible to others",
+      "[+25]% Strength <when fighting in [Forest] tiles>"
+    ]
+  },
+  {
+    "name": "Gandalf the Grey",
+    "unitType": "Archery",
+    "movement": 3,
+    "strength": 24,
+    "rangedStrength": 32,
+    "cost": 260,
+    "requiredTech": "Elven Lore",
+    "promotions": [
+      "Hero",
+      "Bane of Shadow"
+    ],
+    "uniques": [
+      "Hero",
+      "Uncapturable",
+      "Limited to [1] per Civilization",
+      "Only available <if [Council of the Istari] is constructed>",
+      "All adjacent units heal [+10] HP when healing"
+    ]
+  },
+  {
+    "name": "Radagast the Brown",
+    "unitType": "Scout",
+    "movement": 4,
+    "strength": 24,
+    "cost": 220,
+    "requiredTech": "Elven Lore",
+    "promotions": [
+      "Hero",
+      "Woodsman"
+    ],
+    "uniques": [
+      "Hero",
+      "Uncapturable",
+      "Limited to [1] per Civilization",
+      "Only available <if [Council of the Istari] is constructed>",
+      "[+30]% Strength <when fighting in [Forest] tiles>"
+    ]
+  },
+  {
+    "name": "Aragorn, Strider",
+    "unitType": "Sword",
+    "movement": 3,
+    "strength": 36,
+    "cost": 280,
+    "requiredTech": "Knighthood",
+    "promotions": [
+      "Hero",
+      "Bane of Shadow",
+      "Woodsman"
+    ],
+    "uniques": [
+      "Hero",
+      "Uncapturable",
+      "Limited to [1] per Civilization",
+      "Only available <if [Hall of Western Kings] is constructed>",
+      "Heals [25] damage if it kills a unit"
+    ]
+  },
+  {
+    "name": "Boromir of Gondor",
+    "unitType": "Sword",
+    "movement": 2,
+    "strength": 34,
+    "cost": 250,
+    "requiredTech": "Knighthood",
+    "promotions": [
+      "Hero"
+    ],
+    "uniques": [
+      "Hero",
+      "Uncapturable",
+      "Limited to [1] per Civilization",
+      "Only available <if [Hall of Western Kings] is constructed>",
+      "[+25]% Strength <when defending>"
+    ]
+  },
+  {
+    "name": "Glorfindel of Gondolin",
+    "unitType": "Mounted",
+    "movement": 5,
+    "strength": 40,
+    "cost": 310,
+    "requiredTech": "Lore-mastery",
+    "promotions": [
+      "Hero",
+      "Bane of Shadow"
+    ],
+    "uniques": [
+      "Hero",
+      "Uncapturable",
+      "Limited to [1] per Civilization",
+      "Only available <if [Court of the Eldar] is constructed>"
+    ]
+  },
+  {
+    "name": "Legolas Greenleaf",
+    "unitType": "Archery",
+    "movement": 3,
+    "strength": 24,
+    "rangedStrength": 36,
+    "cost": 280,
+    "requiredTech": "Lore-mastery",
+    "promotions": [
+      "Hero",
+      "Woodsman"
+    ],
+    "uniques": [
+      "Hero",
+      "Uncapturable",
+      "Limited to [1] per Civilization",
+      "Only available <if [Court of the Eldar] is constructed>",
+      "[1] additional attacks per turn"
+    ]
+  },
+  {
+    "name": "Gimli son of Gloin",
+    "unitType": "Sword",
+    "movement": 2,
+    "strength": 36,
+    "cost": 260,
+    "requiredTech": "Deep Mining",
+    "promotions": [
+      "Hero"
+    ],
+    "uniques": [
+      "Hero",
+      "Uncapturable",
+      "Limited to [1] per Civilization",
+      "Only available <if [Hall of Durin's Heirs] is constructed>",
+      "[+30]% Strength <when fighting in [Hill] tiles>",
+      "Heals [25] damage if it kills a unit"
+    ]
+  },
+  {
+    "name": "Lord Gothmog",
+    "unitType": "Sword",
+    "movement": 2,
+    "strength": 44,
+    "cost": 320,
+    "requiredTech": "Dark Sorcery",
+    "promotions": [
+      "Hero",
+      "Terror of Darkness"
+    ],
+    "uniques": [
+      "Hero",
+      "Uncapturable",
+      "Limited to [1] per Civilization",
+      "Only available <if [Citadel of Dark Champions] is constructed>",
+      "[+33]% Strength <vs cities> <when attacking>"
+    ]
+  },
+  {
+    "name": "Mouth of Sauron",
+    "unitType": "Mounted",
+    "movement": 4,
+    "strength": 38,
+    "cost": 290,
+    "requiredTech": "Dark Sorcery",
+    "promotions": [
+      "Hero",
+      "Terror of Darkness"
+    ],
+    "uniques": [
+      "Hero",
+      "Uncapturable",
+      "Limited to [1] per Civilization",
+      "Only available <if [Citadel of Dark Champions] is constructed>"
+    ]
+  },
+  {
+    "name": "Smaug the Golden",
+    "unitType": "Flying",
+    "movement": 6,
+    "strength": 48,
+    "cost": 380,
+    "requiredTech": "Dark Sorcery",
+    "promotions": [
+      "Hero",
+      "Terror of Darkness"
+    ],
+    "uniques": [
+      "Hero",
+      "Uncapturable",
+      "Limited to [1] per Civilization",
+      "Only available <if [Citadel of Dark Champions] is constructed>",
+      "[+50]% Strength <vs cities> <when attacking>"
+    ]
+  },
+  {
+    "name": "Gwaihir the Windlord",
+    "unitType": "Flying",
+    "movement": 6,
+    "strength": 38,
+    "cost": 290,
+    "requiredTech": "Fealty & Law",
+    "promotions": [
+      "Hero"
+    ],
+    "uniques": [
+      "Hero",
+      "Uncapturable",
+      "Limited to [1] per Civilization",
+      "Only available <if [Wilderness Cairn] is constructed>",
+      "[+2] Sight"
+    ]
+  },
+  {
+    "name": "Helm Hammerhand",
+    "unitType": "Sword",
+    "movement": 2,
+    "strength": 36,
+    "cost": 260,
+    "requiredTech": "Fealty & Law",
+    "promotions": [
+      "Hero"
+    ],
+    "uniques": [
+      "Hero",
+      "Uncapturable",
+      "Limited to [1] per Civilization",
+      "Only available <if [Wilderness Cairn] is constructed>",
+      "No damage penalty for wounded units"
+    ]
+  },
+  {
+    "name": "Ugluk of Isengard",
+    "unitType": "Sword",
+    "movement": 3,
+    "strength": 32,
+    "cost": 240,
+    "requiredTech": "Knighthood",
+    "promotions": [
+      "Hero",
+      "Terror of Darkness"
+    ],
+    "uniques": [
+      "Hero",
+      "Uncapturable",
+      "Limited to [1] per Civilization",
+      "Only available <if [Hall of Dark Captains] is constructed>",
+      "No damage penalty for wounded units"
+    ]
+  },
+  {
+    "name": "Khamul the Shadow",
+    "unitType": "Mounted",
+    "movement": 4,
+    "strength": 34,
+    "cost": 260,
+    "requiredTech": "Knighthood",
+    "promotions": [
+      "Hero",
+      "Terror of Darkness"
+    ],
+    "uniques": [
+      "Hero",
+      "Uncapturable",
+      "Limited to [1] per Civilization",
+      "Only available <if [Hall of Dark Captains] is constructed>",
+      "Heals [20] damage if it kills a unit"
+    ]
+  },
+  {
+    "name": "Turin Turambar",
+    "unitType": "Sword",
+    "movement": 3,
+    "strength": 38,
+    "cost": 280,
+    "requiredTech": "Knighthood",
+    "promotions": [
+      "Hero",
+      "Bane of Shadow"
+    ],
+    "uniques": [
+      "Hero",
+      "Uncapturable",
+      "Limited to [1] per Civilization",
+      "Only available <if [Wilderness Cairn] is constructed>",
+      "[+25]% Strength <when attacking>"
+    ]
+  },
+  {
+    "name": "Samwise the Brave",
+    "unitType": "Sword",
+    "movement": 2,
+    "strength": 28,
+    "cost": 210,
+    "requiredTech": "Fealty & Law",
+    "promotions": [
+      "Hero"
+    ],
+    "uniques": [
+      "Hero",
+      "Uncapturable",
+      "Limited to [1] per Civilization",
+      "Only available <if [Council of the Istari] is constructed>",
+      "Only available <for [Hobbits] Civilizations>",
+      "All adjacent units heal [+10] HP when healing",
+      "[+25]% Strength <when defending>"
+    ]
+  }
+]
