@@ -5,14 +5,18 @@
       "Plains",
       "Grassland",
       "Desert",
-      "Flood plains"
+      "Flood plains",
+      "Forest"
     ],
     "food": 1,
     "turnsToBuild": 6,
     "uniques": [
       "Can also be built on tiles adjacent to fresh water",
       "[+1 Food] <after discovering [Fealty & Law]> <in [Fresh water] tiles>",
-      "[+1 Food] <after discovering [Mastery of Craft]> <in [non-fresh water] tiles>"
+      "[+1 Food] <after discovering [Mastery of Craft]> <in [non-fresh water] tiles>",
+      "Cannot be built on [Forest] tiles <if [Kindred of Hobbits] is not constructed> <if [Kindred of Elves] is not constructed>",
+      "Does not need removal of [Forest] <if [Kindred of Hobbits] is constructed>",
+      "Does not need removal of [Forest] <if [Kindred of Elves] is constructed>"
     ]
   },
   {
@@ -20,13 +24,18 @@
     "uniqueTo": "The Shire",
     "terrainsCanBeBuiltOn": [
       "Plains",
-      "Grassland"
+      "Grassland",
+      "Forest"
     ],
-    "food": 2,
-    "gold": 2,
-    "culture": 1,
+    "food": 1,
+    "gold": 3,
+    "culture": 2,
     "turnsToBuild": 5,
-    "techRequired": "Herb-lore"
+    "techRequired": "Herb-lore",
+    "uniques": [
+      "[+1 Gold, +1 Culture] <after discovering [Coinage & Trade]>",
+      "Does not need removal of [Forest]"
+    ]
   },
   {
     "name": "Mallorn Grove",
@@ -107,55 +116,36 @@
   },
   {
     "name": "Camp",
-    "terrainsCanBeBuiltOn": [
-      "Forest",
-      "Tundra",
-      "Plains",
-      "Hill"
-    ],
     "turnsToBuild": 6,
     "techRequired": "Woodcraft",
     "uniques": [
-      "Does not need removal of [Forest]"
+      "Does not need removal of [Forest]",
+      "Can only be built to improve a resource"
     ]
   },
   {
     "name": "Pasture",
-    "terrainsCanBeBuiltOn": [
-      "Plains",
-      "Grassland",
-      "Tundra",
-      "Hill",
-      "Mordor Plains"
-    ],
     "turnsToBuild": 6,
-    "techRequired": "Herding"
+    "techRequired": "Herding",
+    "uniques": [
+      "Can only be built to improve a resource"
+    ]
   },
   {
     "name": "Plantation",
-    "terrainsCanBeBuiltOn": [
-      "Plains",
-      "Grassland",
-      "Desert",
-      "Forest",
-      "Jungle",
-      "Hill"
-    ],
     "turnsToBuild": 6,
-    "techRequired": "Herb-lore"
+    "techRequired": "Herb-lore",
+    "uniques": [
+      "Can only be built to improve a resource"
+    ]
   },
   {
     "name": "Quarry",
-    "terrainsCanBeBuiltOn": [
-      "Plains",
-      "Grassland",
-      "Desert",
-      "Tundra",
-      "Hill",
-      "Mordor Plains"
-    ],
     "turnsToBuild": 7,
-    "techRequired": "Stone-hewing"
+    "techRequired": "Stone-hewing",
+    "uniques": [
+      "Can only be built to improve a resource"
+    ]
   },
   {
     "name": "Fishing Boats",
@@ -163,7 +153,10 @@
       "Coast"
     ],
     "turnsToBuild": 1,
-    "techRequired": "Star-sailing"
+    "techRequired": "Star-sailing",
+    "uniques": [
+      "Can only be built to improve a resource"
+    ]
   },
   {
     "name": "Fort",

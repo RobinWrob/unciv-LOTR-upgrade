@@ -186,5 +186,133 @@
         ]
       }
     ]
+  },
+  {
+    "name": "Summon Great Figure",
+    "text": "A Great Figure of renown has arisen in your realm! Choose which legendary Hero steps forth to lead your people (options are tailored to your Alignment and Kindred):",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Gandalf the Grey — Servant of the Secret Fire",
+        "uniques": [
+          "Only available <if [Banner of the Free Peoples] is constructed>",
+          "Free [Gandalf the Grey] appears"
+        ]
+      },
+      {
+        "text": "Radagast the Brown — Master of Shapes and Beasts",
+        "uniques": [
+          "Only available <if [Banner of the Free Peoples] is constructed>",
+          "Free [Radagast the Brown] appears"
+        ]
+      },
+      {
+        "text": "Aragorn, Strider — Heir of Isildur",
+        "uniques": [
+          "Only available <if [Banner of the Free Peoples] is constructed>",
+          "Only available <if [Kindred of Men] is constructed>",
+          "Free [Aragorn, Strider] appears"
+        ]
+      },
+      {
+        "text": "Boromir of Gondor — High Warden of the White Tower",
+        "uniques": [
+          "Only available <if [Banner of the Free Peoples] is constructed>",
+          "Only available <if [Kindred of Men] is constructed>",
+          "Free [Boromir of Gondor] appears"
+        ]
+      },
+      {
+        "text": "Samwise the Brave — Stout-hearted Hobbit Champion",
+        "uniques": [
+          "Only available <if [Kindred of Hobbits] is constructed>",
+          "Free [Samwise the Brave] appears"
+        ]
+      },
+      {
+        "text": "Glorfindel of Gondolin — Balrog-slayer",
+        "uniques": [
+          "Only available <if [Kindred of Elves] is constructed>",
+          "Free [Glorfindel of Gondolin] appears"
+        ]
+      },
+      {
+        "text": "Legolas Greenleaf — Prince of the Bow",
+        "uniques": [
+          "Only available <if [Kindred of Elves] is constructed>",
+          "Free [Legolas Greenleaf] appears"
+        ]
+      },
+      {
+        "text": "Gimli son of Glóin — Lord of the Glittering Caves",
+        "uniques": [
+          "Only available <if [Kindred of Dwarves] is constructed>",
+          "Free [Gimli son of Gloin] appears"
+        ]
+      },
+      {
+        "text": "Khamûl the Shadow — Second of the Nine",
+        "uniques": [
+          "Only available <if [Banner of the Shadow] is constructed>",
+          "Free [Khamul the Shadow] appears"
+        ]
+      },
+      {
+        "text": "Uglúk of Isengard — Captain of the White Hand",
+        "uniques": [
+          "Only available <if [Banner of the Shadow] is constructed>",
+          "Free [Ugluk of Isengard] appears"
+        ]
+      },
+      {
+        "text": "Mouth of Sauron — Black Númenórean Emissary",
+        "uniques": [
+          "Only available <if [Banner of the Shadow] is constructed>",
+          "Free [Mouth of Sauron] appears"
+        ]
+      },
+      {
+        "text": "Lord Gothmog — High Captain of Balrogs",
+        "uniques": [
+          "Only available <if [Banner of the Shadow] is constructed>",
+          "Free [Lord Gothmog] appears"
+        ]
+      },
+      {
+        "text": "Smaug the Golden — Chiefest and Greatest of Calamities",
+        "uniques": [
+          "Only available <if [Banner of the Shadow] is constructed>",
+          "Free [Smaug the Golden] appears"
+        ]
+      },
+      {
+        "text": "Gwaihir the Windlord — King of All Birds",
+        "uniques": [
+          "Only available <if [Banner of the Independent] is constructed>",
+          "Free [Gwaihir the Windlord] appears"
+        ]
+      },
+      {
+        "text": "Túrin Turambar — Master of Doom & Mormegil",
+        "uniques": [
+          "Only available <if [Banner of the Independent] is constructed>",
+          "Free [Turin Turambar] appears"
+        ]
+      },
+      {
+        "text": "Helm Hammerhand — Iron-fisted King",
+        "uniques": [
+          "Only available <if [Banner of the Independent] is constructed>",
+          "Free [Helm Hammerhand] appears"
+        ]
+      },
+      {
+        "text": "Inspire the Realm (8-turn Golden Age & +150 Gold)",
+        "uniques": [
+          "Empire enters a [8]-turn Golden Age",
+          "Gain [150] [Gold]"
+        ]
+      }
+    ]
   }
 ]

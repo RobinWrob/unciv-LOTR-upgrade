@@ -636,7 +636,7 @@
       145
     ],
     "uniqueName": "Bounty of the Four Farthings",
-    "uniqueText": "+15% Growth in all cities, -50% Food consumption by Specialists, -25% Unhappiness from Population, +1 Happiness from each Luxury resource, +1 Food and +1 Gold from Farms, and +20% Defense in Friendly Land.",
+    "uniqueText": "+15% Growth in all cities, -50% Food consumption by Specialists, -25% Unhappiness from Population, +1 Happiness from each Luxury resource, +1 Food and +1 Gold from Farms, and +20% Defense in Friendly Land. May build Farms on Forests without removing them.",
     "uniques": [
       "Gain a free [Banner of the Free Peoples] [in all cities] <hidden from users>",
       "Gain a free [Kindred of Hobbits] [in all cities] <hidden from users>",

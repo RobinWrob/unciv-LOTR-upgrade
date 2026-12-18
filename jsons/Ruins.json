@@ -9,25 +9,25 @@
   },
   {
     "name": "Wandering Folk",
-    "notification": "Wandering folk from the wilds have joined your nearest settlement! (+1 Population)",
+    "notification": "Wandering folk from the wilds have joined [cityName]! (+1 Population)",
     "uniques": [
-      "[1] population [in this city]"
+      "[+1] population in a random city"
     ],
     "color": "#80ff80"
   },
   {
     "name": "Lost Lore",
-    "notification": "Ancient inscriptions reveal forgotten craft! (Free Technology)",
+    "notification": "Ancient inscriptions reveal the forgotten craft of [techName]!",
     "uniques": [
-      "Free Technology"
+      "[1] free random researchable Tech(s) from the [Age of Trees & Stars]"
     ],
     "color": "#64b5f6"
   },
   {
     "name": "Hoard of Gold",
-    "notification": "Your scouts discovered a forgotten hoard of gold! (+75 Gold)",
+    "notification": "Your scouts discovered a forgotten hoard of gold!",
     "uniques": [
-      "Gain [75] [Gold]"
+      "Gain [50]-[100] [Gold] <(modified by game speed)>"
     ],
     "color": "#ffd54f"
   },
@@ -35,24 +35,50 @@
     "name": "Barrow Weapons",
     "notification": "Your unit found blades of Westernesse in the ruins and upgraded!",
     "uniques": [
-      "[This Unit] upgrades for free including special upgrades"
+      "[This Unit] upgrades for free including special upgrades",
+      "Unavailable <for [Civilian] units>"
     ],
     "color": "#ef5350"
   },
   {
     "name": "Starlit Shrine",
-    "notification": "You discovered a hidden shrine of the Valar! (+25 Faith)",
+    "notification": "You discovered a hidden shrine of the Valar! (+[faithAmount] Faith)",
     "uniques": [
-      "Gain [25] [Faith] <(modified by game speed)>"
+      "Only available <when religion is enabled>",
+      "Gain enough Faith for a Pantheon",
+      "Only available <before founding a Pantheon>",
+      "Only available <after turn number [15]>"
     ],
     "color": "#e0f7fa"
+  },
+  {
+    "name": "Ancient Prophecy",
+    "notification": "Your scouts uncovered an ancient prophecy of Arda! (+[faithAmount] Faith)",
+    "uniques": [
+      "Only available <when religion is enabled>",
+      "Gain enough Faith for [33]% of a Great Prophet",
+      "Unavailable <after generating a Great Prophet>",
+      "Only available <after founding a Pantheon>",
+      "Only available <after turn number [15]>"
+    ],
+    "color": "#cdddf4"
   },
   {
     "name": "Ancient Map",
     "notification": "You found a map revealing the surrounding lands of Middle-earth!",
     "uniques": [
-      "Reveal up to [12] [All] within a [4] tile radius"
+      "From a randomly chosen tile [4] tiles away from the ruins, reveal tiles up to [4] tiles away with [80]% chance"
     ],
     "color": "#a5d6a7"
+  },
+  {
+    "name": "Ranger Training",
+    "notification": "Veteran Rangers of the wild trained your unit in combat!",
+    "uniques": [
+      "[This Unit] gains [10] XP",
+      "Only available <after turn number [10]>",
+      "Unavailable <for [Civilian] units>"
+    ],
+    "color": "#ffb74d"
   }
 ]

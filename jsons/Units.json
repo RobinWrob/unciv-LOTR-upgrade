@@ -5,7 +5,11 @@
     "movement": 2,
     "cost": 106,
     "uniques": [
-      "Founds a new city",
+      "Founds a new city <by consuming this unit> <if [Palace] is not constructed>",
+      "Founds a new city <by consuming this unit> <within [4] tiles of a [{your} {City center}]> <if [Palace] is constructed> <before the [Second Age]>",
+      "Founds a new city <by consuming this unit> <within [6] tiles of a [{your} {City center}]> <if [Palace] is constructed> <starting from the [Second Age]>",
+      "Founds a new city <by consuming this unit> <within [1] tiles of a [Coast]> <after discovering [Wayfaring]>",
+      "Founds a new puppet city <by consuming this unit> <on foreign continents> <if [Palace] is constructed>",
       "Excess Food converted to Production when under construction",
       "Requires at least [2] population"
     ]
@@ -422,6 +426,17 @@
       "Can Spread Religion <for [2] movement> <[4] times> <after which this unit is consumed>",
       "Can instantly construct a [Holy site] improvement <by consuming this unit>",
       "Great Person - [Faith]",
+      "Unbuildable",
+      "Uncapturable"
+    ]
+  },
+  {
+    "name": "Great Figure",
+    "unitType": "Civilian",
+    "movement": 2,
+    "uniques": [
+      "Triggers a [Summon Great Figure] event <by consuming this unit>",
+      "Great Person - [Heroism]",
       "Unbuildable",
       "Uncapturable"
     ]
