@@ -71,6 +71,21 @@
     ]
   },
   {
+    "name": "Deep Mine",
+    "terrainsCanBeBuiltOn": [
+      "Mountain"
+    ],
+    "production": 3,
+    "gold": 2,
+    "turnsToBuild": 6,
+    "techRequired": "Stone-hewing",
+    "uniques": [
+      "Only available <if [Kindred of Dwarves] is constructed>",
+      "[+2 Production, +1 Gold] <after discovering [Deep Mining]>",
+      "[+1 Production, +2 Gold] <after discovering [Mithril-working]>"
+    ]
+  },
+  {
     "name": "Trading post",
     "terrainsCanBeBuiltOn": [
       "Plains",

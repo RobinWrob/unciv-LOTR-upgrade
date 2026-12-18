@@ -1,0 +1,24 @@
+{
+  "useColorAsBaseTerrain": "false",
+  "fallbackTileSet": "FantasyHex",
+  "ruleVariants": {
+    "Mordor Plains+Wheat": [
+      "Mordor Plains",
+      "Mordor Wheat"
+    ],
+    "Mordor Plains+Wheat+Farm": [
+      "Mordor Plains+Farm",
+      "Mordor Wheat"
+    ],
+    "Mordor Plains+Hill+Wheat": [
+      "Mordor Plains",
+      "Hill",
+      "Mordor Wheat"
+    ],
+    "Mordor Plains+Hill+Wheat+Farm": [
+      "Mordor Plains",
+      "Hill",
+      "Mordor Wheat"
+    ]
+  }
+}

@@ -74,15 +74,16 @@
         "name": "Runecraft",
         "row": 5,
         "prerequisites": [
-          "Hearthcraft",
           "Herding"
+        ],
+        "uniques": [
+          "Enables establishment of embassies"
         ]
       },
       {
         "name": "Timber-working",
         "row": 7,
         "prerequisites": [
-          "Herding",
           "Woodcraft"
         ]
       }
@@ -109,20 +110,20 @@
         "name": "Masonry",
         "row": 4,
         "prerequisites": [
-          "Stone-hewing",
-          "Herb-lore"
+          "Herb-lore",
+          "Runecraft"
         ]
       },
       {
         "name": "Riding",
-        "row": 6,
+        "row": 7,
         "prerequisites": [
           "Timber-working"
         ]
       },
       {
         "name": "Bronze-forging",
-        "row": 8,
+        "row": 9,
         "prerequisites": [
           "Stone-hewing"
         ]
@@ -140,29 +141,30 @@
         "name": "Elven Lore",
         "row": 2,
         "prerequisites": [
-          "Runecraft",
-          "Herb-lore"
+          "Wayfaring",
+          "Masonry"
         ]
       },
       {
         "name": "Trade Guilds",
         "row": 4,
         "prerequisites": [
-          "Runecraft",
-          "Timber-working"
+          "Masonry"
+        ],
+        "uniques": [
+          "Enables Open Borders agreements"
         ]
       },
       {
         "name": "Engineering",
-        "row": 6,
+        "row": 7,
         "prerequisites": [
-          "Masonry",
-          "Timber-working"
+          "Riding"
         ]
       },
       {
         "name": "Iron-forging",
-        "row": 8,
+        "row": 9,
         "prerequisites": [
           "Bronze-forging"
         ]
@@ -187,20 +189,19 @@
         "name": "Fealty & Law",
         "row": 4,
         "prerequisites": [
-          "Elven Lore",
           "Trade Guilds"
         ]
       },
       {
         "name": "Siegecraft",
-        "row": 6,
+        "row": 7,
         "prerequisites": [
           "Engineering"
         ]
       },
       {
         "name": "Deep Mining",
-        "row": 8,
+        "row": 9,
         "prerequisites": [
           "Iron-forging"
         ]
@@ -218,8 +219,7 @@
         "name": "Seafaring",
         "row": 1,
         "prerequisites": [
-          "Wayfaring",
-          "Trade Guilds"
+          "Cosmology"
         ]
       },
       {
@@ -228,6 +228,9 @@
         "prerequisites": [
           "Cosmology",
           "Fealty & Law"
+        ],
+        "uniques": [
+          "Enables Research agreements"
         ]
       },
       {
@@ -235,12 +238,15 @@
         "row": 5,
         "prerequisites": [
           "Fealty & Law",
-          "Riding"
+          "Siegecraft"
+        ],
+        "uniques": [
+          "Enables Defensive Pacts"
         ]
       },
       {
         "name": "Steel-forging",
-        "row": 7,
+        "row": 8,
         "prerequisites": [
           "Siegecraft",
           "Deep Mining"
@@ -281,7 +287,7 @@
       },
       {
         "name": "Mithril-working",
-        "row": 7,
+        "row": 8,
         "prerequisites": [
           "Steel-forging"
         ]
@@ -299,29 +305,28 @@
         "name": "High Architecture",
         "row": 2,
         "prerequisites": [
-          "Ring-lore",
-          "Coinage & Trade"
+          "Great Navigation",
+          "Ring-lore"
         ]
       },
       {
         "name": "Beacon Networks",
-        "row": 4,
+        "row": 5,
         "prerequisites": [
           "Coinage & Trade"
         ]
       },
       {
         "name": "Black Powder",
-        "row": 6,
+        "row": 7,
         "prerequisites": [
           "Mithril-working"
         ]
       },
       {
         "name": "Dark Sorcery",
-        "row": 8,
+        "row": 9,
         "prerequisites": [
-          "Ring-lore",
           "Mithril-working"
         ]
       }
@@ -338,7 +343,6 @@
         "name": "Grand Armada",
         "row": 1,
         "prerequisites": [
-          "Great Navigation",
           "High Architecture"
         ]
       },
@@ -352,7 +356,7 @@
       },
       {
         "name": "Mastery of Craft",
-        "row": 5,
+        "row": 6,
         "prerequisites": [
           "Beacon Networks",
           "Black Powder"
@@ -360,7 +364,7 @@
       },
       {
         "name": "War of the Ring",
-        "row": 7,
+        "row": 8,
         "prerequisites": [
           "Black Powder",
           "Dark Sorcery"
@@ -379,8 +383,8 @@
         "name": "White Council",
         "row": 2,
         "prerequisites": [
-          "Palantir Sight",
-          "Grand Armada"
+          "Grand Armada",
+          "Palantir Sight"
         ]
       },
       {
@@ -410,16 +414,25 @@
     "techs": [
       {
         "name": "Dominion of the One",
-        "row": 4,
+        "row": 5,
         "prerequisites": [
           "White Council",
           "Forging of the Rings",
           "High Stewardship"
         ]
-      },
+      }
+    ]
+  },
+  {
+    "columnNumber": 12,
+    "era": "Third Age",
+    "techCost": 1150,
+    "buildingCost": 600,
+    "wonderCost": 1500,
+    "techs": [
       {
         "name": "Ages Beyond",
-        "row": 6,
+        "row": 5,
         "prerequisites": [
           "Dominion of the One"
         ],

@@ -42,10 +42,15 @@
       0
     ],
     "friendBonusUniques": [
-      "[+2 Happiness]"
+      "[+3 Happiness]",
+      "[+4 Gold] [in capital]",
+      "[+1 Gold] from [Trading post] tiles [in all cities]"
     ],
     "allyBonusUniques": [
-      "[+3 Happiness]"
+      "[+5 Happiness]",
+      "[+8 Gold] [in capital]",
+      "[+2 Gold, +1 Food] from [Trading post] tiles [in all cities]",
+      "[1] Happiness from each type of luxury resource"
     ]
   },
   {
@@ -90,11 +95,13 @@
       50
     ],
     "friendBonusUniques": [
-      "[+2 Food] [in capital]"
+      "[+2 Food, +1 Production] [in capital]",
+      "[+1 Food] from [Forest] tiles [in all cities]"
     ],
     "allyBonusUniques": [
-      "Provides [{non-[Recon]} {Military} {Land}] units every ≈[18] turns",
-      "[+1 Production] from [Forest] tiles [in all cities]"
+      "[+4 Food, +2 Production] [in capital]",
+      "[+1 Food, +1 Production] from [Forest] tiles [in all cities]",
+      "Provides [{non-[Recon]} {Military} {Land}] units every ≈[15] turns"
     ]
   },
   {
@@ -105,11 +112,13 @@
       0
     ],
     "friendBonusUniques": [
-      "[+1] Sight <for [Recon] units>"
+      "[+1] Sight <for [Recon] units>",
+      "[+3 Culture] [in capital]"
     ],
     "allyBonusUniques": [
-      "Provides [{non-[Recon]} {Military} {Land}] units every ≈[18] turns",
-      "[+1] Sight <for [All] units>"
+      "[+1] Sight <for [All] units>",
+      "[+6 Culture, +4 Science] [in capital]",
+      "Provides [{non-[Recon]} {Military} {Land}] units every ≈[15] turns"
     ]
   },
   {
@@ -120,11 +129,64 @@
       156
     ],
     "friendBonusUniques": [
-      "[+4 Faith]"
+      "[+5 Faith]",
+      "[+5]% Strength <for [Military] units> <when fighting in [Hill] tiles>"
     ],
     "allyBonusUniques": [
-      "Provides [{non-[Recon]} {Military} {Land}] units every ≈[18] turns",
-      "[+10]% Strength <for [Military] units> <when fighting in [Hill] tiles>"
+      "[+10 Faith]",
+      "Provides [{non-[Recon]} {Military} {Land}] units every ≈[15] turns",
+      "[+15]% Strength <for [Military] units> <when fighting in [Hill] tiles>",
+      "Heals [10] damage if it kills a unit <for [Military] units>"
+    ]
+  },
+  {
+    "name": "Dark Stronghold",
+    "color": [
+      220,
+      52,
+      36
+    ],
+    "friendBonusUniques": [
+      "[+6 Gold, +3 Production] [in capital] <if [Banner of the Shadow] is constructed>",
+      "[+3 Gold] [in capital] <if [Banner of the Independent] is constructed>"
+    ],
+    "allyBonusUniques": [
+      "[+12 Gold, +6 Production] [in capital] <if [Banner of the Shadow] is constructed>",
+      "Provides [{non-[Recon]} {Military} {Land}] units every ≈[14] turns <if [Banner of the Shadow] is constructed>",
+      "[+6 Gold, +3 Production] [in capital] <if [Banner of the Independent] is constructed>"
+    ]
+  },
+  {
+    "name": "Hallowed Sanctuary",
+    "color": [
+      132,
+      224,
+      255
+    ],
+    "friendBonusUniques": [
+      "[+5 Faith, +5 Culture] [in capital] <if [Banner of the Free Peoples] is constructed>",
+      "[+3 Culture] [in capital] <if [Banner of the Independent] is constructed>"
+    ],
+    "allyBonusUniques": [
+      "[+10 Faith, +10 Culture] [in capital] <if [Banner of the Free Peoples] is constructed>",
+      "[+15]% Great Person generation [in all cities] <if [Banner of the Free Peoples] is constructed>",
+      "[+6 Culture, +4 Faith] [in capital] <if [Banner of the Independent] is constructed>"
+    ]
+  },
+  {
+    "name": "Dragon's Hoard",
+    "color": [
+      255,
+      145,
+      0
+    ],
+    "friendBonusUniques": [
+      "[+8 Gold] [in capital]"
+    ],
+    "allyBonusUniques": [
+      "[+18 Gold, +4 Production] [in capital]",
+      "Provides [1] [Arkenstone Gems]",
+      "Provides [{non-[Recon]} {Military} {Land}] units every ≈[16] turns"
     ]
   }
 ]

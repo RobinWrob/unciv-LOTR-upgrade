@@ -98,8 +98,11 @@
       100
     ],
     "uniques": [
-      "Rough terrain"
-    ]
+      "Rough terrain",
+      "Has an elevation of [2] for visibility calculations"
+    ],
+    "movementCost": 2,
+    "defenceBonus": 0.25
   },
   {
     "name": "Snow",

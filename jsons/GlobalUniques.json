@@ -7,6 +7,27 @@
     "[-33]% [Production] [in all cities] <when below [-10] [Happiness]>",
     "[-33]% Strength <for [All] units> <when below [-10] [Happiness]>",
     "Cannot build [Settler] units <when below [-10] [Happiness]>",
-    "Rebel units may spawn <when below [-20] [Happiness]>"
+    "Rebel units may spawn <when below [-20] [Happiness]>",
+    "Instantly provides [1] [Delve Greed] <upon building a [Mine] improvement>",
+    "Instantly provides [2] [Delve Greed] <upon building a [Deep Mine] improvement>",
+    "Triggers a [Delved Too Deep] event <upon building a [Mine] improvement> <when above [5] [Delve Greed]> <with [40]% chance>",
+    "Triggers a [Delved Too Deep] event <upon building a [Deep Mine] improvement> <when above [4] [Delve Greed]> <with [60]% chance>",
+    "Triggers a [Delved Too Deep] event <upon turn start> <when above [9] [Delve Greed]> <with [10]% chance>",
+    "Adopt [Alliance of the Free] <upon constructing [Palace]> <if [Banner of the Free Peoples] is constructed> <when [Global Threat] Victory is enabled>",
+    "Adopt [Pact of the Shadow] <upon constructing [Palace]> <if [Banner of the Shadow] is constructed> <when [Global Threat] Victory is enabled>",
+    "Gain a free [Dark Throne of Sauron] [in capital] <upon constructing [Palace]> <if [Dark Throne of Sauron] is not constructed by anybody> <if [Banner of the Shadow] is constructed> <when [Global Threat] Victory is enabled>",
+    "Free [Settler] appears <upon constructing [Palace]> <if [Dark Throne of Sauron] is constructed> <when [Global Threat] Victory is enabled>",
+    "[+20]% [Production] [in capital] <if [Dark Throne of Sauron] is constructed> <when [Global Threat] Victory is enabled>",
+    "Free [Nazgul Fell Beast] appears <upon entering the [Second Age]> <if [Dark Throne of Sauron] is constructed> <when [Global Threat] Victory is enabled>",
+    "[2] free [Settler] units appear <upon constructing [Palace]> <if [Banner of the Shadow] is constructed> <when [Global Threat] Victory is enabled>",
+    "[3] free [Warrior] units appear <upon constructing [Palace]> <if [Banner of the Shadow] is constructed> <when [Global Threat] Victory is enabled>",
+    "Gain [200] [Gold] <upon constructing [Palace]> <if [Banner of the Shadow] is constructed> <when [Global Threat] Victory is enabled>",
+    "[+6] Unit Supply <if [Banner of the Shadow] is constructed> <when [Global Threat] Victory is enabled>",
+    "[+25]% Production when constructing [Military] units [in all cities] <if [Banner of the Shadow] is constructed> <when [Global Threat] Victory is enabled>",
+    "[-30]% [Science] [in all cities] <if [Banner of the Shadow] is constructed> <when [Global Threat] Victory is enabled>",
+    "Resting point for Influence with City-States is increased by [-35] <if [Banner of the Shadow] is constructed> <when [Global Threat] Victory is enabled>",
+    "Science gained from research agreements [+50]% <if [Banner of the Free Peoples] is constructed> <when [Global Threat] Victory is enabled>",
+    "[2] free [Spearman] units appear <upon being declared war on by [Major] Civilizations> <if [Banner of the Free Peoples] is constructed> <when [Global Threat] Victory is enabled>",
+    "Instantly provides [1] [War Banner] <upon conquering a city> <when [Global Threat] Victory is enabled>"
   ]
 }

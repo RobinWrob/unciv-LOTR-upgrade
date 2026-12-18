@@ -1,0 +1,190 @@
+[
+  {
+    "name": "Delved Too Deep",
+    "text": "Your miners delved too greedily and too deep into the roots of the earth! Smoke, shadow, and ancient fire roar upward from a cleft in the lower shafts...",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Collapse the lower tunnels at once! (-150 Gold)",
+        "uniques": [
+          "Only available <when above [149] [Gold]>",
+          "Gain [-150] [Gold]",
+          "Instantly consumes [3] [Delve Greed]"
+        ]
+      },
+      {
+        "text": "Sound the alarm — face the Flame of Udûn in battle!",
+        "uniques": [
+          "A [Flame of Udun] rebels",
+          "Instantly consumes [4] [Delve Greed]"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Vision of the Palantir",
+    "text": "Gazing into the dark seeing-stone of Orthanc, hidden counsels and distant designs across Middle-earth are laid bare before your mind...",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Study lost ring-craft and siege lore (Free Technology)",
+        "uniques": [
+          "Free Technology"
+        ]
+      },
+      {
+        "text": "Muster a Siege host immediately (2 Free Bombards & +200 Gold)",
+        "uniques": [
+          "[2] free [Bombard] units appear",
+          "Gain [200] [Gold]"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Summon the Istari",
+    "text": "The Council of the Istari has convened! Choose which Wizard or Companion answers your realm's call first (others may be summoned later with Faith):",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Gandalf the Grey — Servant of the Secret Fire",
+        "uniques": [
+          "Free [Gandalf the Grey] appears"
+        ]
+      },
+      {
+        "text": "Radagast the Brown — Master of Shapes and Beasts",
+        "uniques": [
+          "Free [Radagast the Brown] appears"
+        ]
+      },
+      {
+        "text": "Samwise the Brave — Stout-hearted Hobbit Champion",
+        "uniques": [
+          "Only available <if [Kindred of Hobbits] is constructed>",
+          "Free [Samwise the Brave] appears"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Summon Western King",
+    "text": "The horn of the Hall of Western Kings echoes! Choose your champion:",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Aragorn, Strider — Heir of Isildur",
+        "uniques": [
+          "Free [Aragorn, Strider] appears"
+        ]
+      },
+      {
+        "text": "Boromir of Gondor — High Warden of the White Tower",
+        "uniques": [
+          "Free [Boromir of Gondor] appears"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Summon Eldar Champion",
+    "text": "Starlight fills the Court of the Eldar! Choose which Firstborn hero rides forth:",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Glorfindel of Gondolin — Balrog-slayer",
+        "uniques": [
+          "Free [Glorfindel of Gondolin] appears"
+        ]
+      },
+      {
+        "text": "Legolas Greenleaf — Prince of the Bow",
+        "uniques": [
+          "Free [Legolas Greenleaf] appears"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Summon Durin's Champion",
+    "text": "Anvils ring in the Hall of Durin's Heirs! Gimli steps forth to defend the Khazad:",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Gimli son of Glóin — Lord of the Glittering Caves",
+        "uniques": [
+          "Free [Gimli son of Gloin] appears"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Summon Dark Captain",
+    "text": "War-drums thunder in the Hall of Dark Captains! Choose which lieutenant leads your vanguard:",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Khamûl the Shadow — Second of the Nine",
+        "uniques": [
+          "Free [Khamul the Shadow] appears"
+        ]
+      },
+      {
+        "text": "Uglúk of Isengard — Captain of the White Hand",
+        "uniques": [
+          "Free [Ugluk of Isengard] appears"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Summon Dark Champion",
+    "text": "Black flames leap atop the Citadel of Dark Champions! Unleash an apex terror of the Shadow:",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Smaug the Golden — Chiefest and Greatest of Calamities",
+        "uniques": [
+          "Free [Smaug the Golden] appears"
+        ]
+      },
+      {
+        "text": "Lord Gothmog — High Captain of Balrogs",
+        "uniques": [
+          "Free [Lord Gothmog] appears"
+        ]
+      },
+      {
+        "text": "Mouth of Sauron — Black Númenórean Emissary",
+        "uniques": [
+          "Free [Mouth of Sauron] appears"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Summon Wild Legend",
+    "text": "Ancient oaths awaken at the Wilderness Cairn! Choose which free legend answers your summons:",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Gwaihir the Windlord — King of All Birds",
+        "uniques": [
+          "Free [Gwaihir the Windlord] appears"
+        ]
+      },
+      {
+        "text": "Túrin Turambar — Master of Doom & Mormegil",
+        "uniques": [
+          "Free [Turin Turambar] appears"
+        ]
+      },
+      {
+        "text": "Helm Hammerhand — Iron-fisted King",
+        "uniques": [
+          "Free [Helm Hammerhand] appears"
+        ]
+      }
+    ]
+  }
+]

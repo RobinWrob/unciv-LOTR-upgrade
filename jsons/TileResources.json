@@ -498,5 +498,29 @@
     "improvementStats": {
       "gold": 1
     }
+  },
+  {
+    "name": "Delve Greed",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Doesn't generate naturally",
+      "Cannot be traded",
+      "Excluded from map editor",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "War Banner",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Doesn't generate naturally",
+      "Cannot be traded",
+      "Excluded from map editor",
+      "Not shown on world screen <without [War Banner]>",
+      "Will not be displayed in Civilopedia"
+    ]
   }
 ]

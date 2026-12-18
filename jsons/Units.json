@@ -450,84 +450,12 @@
     ]
   },
   {
-    "name": "Narya, Ring of Fire",
-    "unitType": "Civilian",
-    "movement": 2,
-    "cost": 650,
-    "requiredTech": "Forging of the Rings",
-    "uniques": [
-      "Spaceship part",
-      "Cannot be purchased",
-      "Limited to [1] per Civilization"
-    ]
-  },
-  {
-    "name": "Nenya, Ring of Water",
-    "unitType": "Civilian",
-    "movement": 2,
-    "cost": 650,
-    "requiredTech": "Forging of the Rings",
-    "uniques": [
-      "Spaceship part",
-      "Cannot be purchased",
-      "Limited to [1] per Civilization"
-    ]
-  },
-  {
-    "name": "Vilya, Ring of Air",
-    "unitType": "Civilian",
-    "movement": 2,
-    "cost": 650,
-    "requiredTech": "Forging of the Rings",
-    "uniques": [
-      "Spaceship part",
-      "Cannot be purchased",
-      "Limited to [1] per Civilization"
-    ]
-  },
-  {
-    "name": "The Seven Rings",
-    "unitType": "Civilian",
-    "movement": 2,
-    "cost": 700,
-    "requiredTech": "Forging of the Rings",
-    "uniques": [
-      "Spaceship part",
-      "Cannot be purchased",
-      "Limited to [1] per Civilization"
-    ]
-  },
-  {
-    "name": "The Nine Rings",
-    "unitType": "Civilian",
-    "movement": 2,
-    "cost": 700,
-    "requiredTech": "Forging of the Rings",
-    "uniques": [
-      "Spaceship part",
-      "Cannot be purchased",
-      "Limited to [1] per Civilization"
-    ]
-  },
-  {
-    "name": "The One Ring",
-    "unitType": "Civilian",
-    "movement": 2,
-    "cost": 900,
-    "requiredTech": "Dominion of the One",
-    "uniques": [
-      "Spaceship part",
-      "Cannot be purchased",
-      "Limited to [1] per Civilization"
-    ]
-  },
-  {
     "name": "Tower Guard",
     "unitType": "Sword",
     "replaces": "Pikeman",
     "uniqueTo": "Gondor",
     "movement": 2,
-    "strength": 19,
+    "strength": 22,
     "cost": 90,
     "requiredTech": "Fealty & Law",
     "obsoleteTech": "Mithril-working",
@@ -544,7 +472,7 @@
     "replaces": "Knight",
     "uniqueTo": "Gondor",
     "movement": 4,
-    "strength": 25,
+    "strength": 30,
     "cost": 165,
     "requiredTech": "Knighthood",
     "obsoleteTech": "War of the Ring",
@@ -562,8 +490,8 @@
     "replaces": "Crossbowman",
     "uniqueTo": "Lothlorien",
     "movement": 2,
-    "strength": 15,
-    "rangedStrength": 21,
+    "strength": 18,
+    "rangedStrength": 25,
     "cost": 120,
     "requiredTech": "Steel-forging",
     "obsoleteTech": "War of the Ring",
@@ -582,7 +510,7 @@
     "replaces": "Longswordsman",
     "uniqueTo": "Khazad-dum",
     "movement": 2,
-    "strength": 24,
+    "strength": 27,
     "cost": 125,
     "requiredTech": "Steel-forging",
     "obsoleteTech": "War of the Ring",
@@ -598,7 +526,7 @@
     "unitType": "Sword",
     "uniqueTo": "Khazad-dum",
     "movement": 2,
-    "strength": 42,
+    "strength": 46,
     "cost": 290,
     "requiredTech": "Mithril-working",
     "requiredResource": "Mithril",
@@ -614,7 +542,7 @@
     "replaces": "Longswordsman",
     "uniqueTo": "Mordor",
     "movement": 2,
-    "strength": 25,
+    "strength": 28,
     "cost": 130,
     "requiredTech": "Steel-forging",
     "obsoleteTech": "War of the Ring",
@@ -629,7 +557,7 @@
     "unitType": "Flying",
     "uniqueTo": "Mordor",
     "movement": 5,
-    "strength": 44,
+    "strength": 48,
     "cost": 320,
     "requiredTech": "Dark Sorcery",
     "requiredResource": "Morgul-steel",
@@ -645,7 +573,7 @@
     "replaces": "Swordsman",
     "uniqueTo": "Numenor",
     "movement": 2,
-    "strength": 17,
+    "strength": 19,
     "cost": 75,
     "requiredTech": "Iron-forging",
     "obsoleteTech": "Steel-forging",
@@ -662,8 +590,8 @@
     "unitType": "Ranged Water",
     "uniqueTo": "Numenor",
     "movement": 6,
-    "strength": 38,
-    "rangedStrength": 46,
+    "strength": 42,
+    "rangedStrength": 50,
     "cost": 310,
     "requiredTech": "Grand Armada",
     "requiredResource": "Mallorn Wood",
@@ -679,8 +607,8 @@
     "replaces": "Crossbowman",
     "uniqueTo": "Arnor",
     "movement": 3,
-    "strength": 15,
-    "rangedStrength": 20,
+    "strength": 18,
+    "rangedStrength": 24,
     "cost": 120,
     "requiredTech": "Steel-forging",
     "obsoleteTech": "War of the Ring",
@@ -699,7 +627,7 @@
     "replaces": "Knight",
     "uniqueTo": "Rohan",
     "movement": 5,
-    "strength": 23,
+    "strength": 26,
     "cost": 120,
     "requiredTech": "Knighthood",
     "obsoleteTech": "War of the Ring",
@@ -715,7 +643,7 @@
     "unitType": "Mounted",
     "uniqueTo": "Rohan",
     "movement": 5,
-    "strength": 38,
+    "strength": 42,
     "cost": 260,
     "requiredTech": "War of the Ring",
     "requiredResource": "Horses",
@@ -731,8 +659,8 @@
     "replaces": "Composite Bowman",
     "uniqueTo": "Dale & Lake-town",
     "movement": 2,
-    "strength": 9,
-    "rangedStrength": 14,
+    "strength": 11,
+    "rangedStrength": 16,
     "cost": 75,
     "requiredTech": "Engineering",
     "obsoleteTech": "Steel-forging",
@@ -748,7 +676,7 @@
     "replaces": "Swordsman",
     "uniqueTo": "House of Beorn",
     "movement": 2,
-    "strength": 16,
+    "strength": 19,
     "cost": 75,
     "requiredTech": "Iron-forging",
     "obsoleteTech": "Steel-forging",
@@ -765,7 +693,7 @@
     "unitType": "Sword",
     "uniqueTo": "House of Beorn",
     "movement": 3,
-    "strength": 32,
+    "strength": 36,
     "cost": 220,
     "requiredTech": "Knighthood",
     "promotions": [
@@ -783,7 +711,7 @@
     "replaces": "Spearman",
     "uniqueTo": "The Shire",
     "movement": 2,
-    "strength": 13,
+    "strength": 15,
     "cost": 50,
     "requiredTech": "Bronze-forging",
     "obsoleteTech": "Fealty & Law",
@@ -800,7 +728,7 @@
     "replaces": "Longswordsman",
     "uniqueTo": "Noldor of Gondolin",
     "movement": 2,
-    "strength": 25,
+    "strength": 28,
     "cost": 120,
     "requiredTech": "Steel-forging",
     "obsoleteTech": "War of the Ring",
@@ -816,7 +744,7 @@
     "unitType": "Sword",
     "uniqueTo": "Noldor of Gondolin",
     "movement": 3,
-    "strength": 42,
+    "strength": 46,
     "cost": 290,
     "requiredTech": "Mithril-working",
     "requiredResource": "Mithril",
@@ -832,8 +760,8 @@
     "replaces": "Composite Bowman",
     "uniqueTo": "Doriath",
     "movement": 2,
-    "strength": 9,
-    "rangedStrength": 14,
+    "strength": 11,
+    "rangedStrength": 16,
     "cost": 75,
     "requiredTech": "Engineering",
     "obsoleteTech": "Steel-forging",
@@ -852,7 +780,7 @@
     "replaces": "Caravel",
     "uniqueTo": "Lindon",
     "movement": 6,
-    "strength": 24,
+    "strength": 27,
     "cost": 120,
     "requiredTech": "Great Navigation",
     "obsoleteTech": "Grand Armada",
@@ -869,7 +797,7 @@
     "replaces": "Pikeman",
     "uniqueTo": "Eregion",
     "movement": 2,
-    "strength": 19,
+    "strength": 22,
     "cost": 90,
     "requiredTech": "Fealty & Law",
     "obsoleteTech": "Mithril-working",
@@ -885,7 +813,7 @@
     "replaces": "Knight",
     "uniqueTo": "Rivendell",
     "movement": 4,
-    "strength": 23,
+    "strength": 26,
     "cost": 120,
     "requiredTech": "Knighthood",
     "obsoleteTech": "War of the Ring",
@@ -902,8 +830,8 @@
     "replaces": "Archer",
     "uniqueTo": "Woodland Realm",
     "movement": 2,
-    "strength": 6,
-    "rangedStrength": 9,
+    "strength": 8,
+    "rangedStrength": 11,
     "cost": 40,
     "requiredTech": "Woodcraft",
     "obsoleteTech": "Engineering",
@@ -921,7 +849,7 @@
     "replaces": "Pikeman",
     "uniqueTo": "Erebor",
     "movement": 2,
-    "strength": 19,
+    "strength": 22,
     "cost": 90,
     "requiredTech": "Fealty & Law",
     "obsoleteTech": "Mithril-working",
@@ -936,7 +864,7 @@
     "unitType": "Mounted",
     "uniqueTo": "Erebor",
     "movement": 4,
-    "strength": 30,
+    "strength": 34,
     "cost": 210,
     "requiredTech": "Steel-forging",
     "requiredResource": "Iron",
@@ -952,7 +880,7 @@
     "replaces": "Knight",
     "uniqueTo": "Iron Hills",
     "movement": 4,
-    "strength": 24,
+    "strength": 27,
     "cost": 125,
     "requiredTech": "Knighthood",
     "obsoleteTech": "War of the Ring",
@@ -969,7 +897,7 @@
     "replaces": "Swordsman",
     "uniqueTo": "Blue Mountains",
     "movement": 2,
-    "strength": 17,
+    "strength": 19,
     "cost": 75,
     "requiredTech": "Iron-forging",
     "obsoleteTech": "Steel-forging",
@@ -986,7 +914,7 @@
     "replaces": "Longswordsman",
     "uniqueTo": "Red Mountains",
     "movement": 2,
-    "strength": 23,
+    "strength": 26,
     "cost": 115,
     "requiredTech": "Steel-forging",
     "obsoleteTech": "War of the Ring",
@@ -1003,7 +931,7 @@
     "replaces": "Knight",
     "uniqueTo": "The Faithful",
     "movement": 4,
-    "strength": 23,
+    "strength": 26,
     "cost": 120,
     "requiredTech": "Knighthood",
     "obsoleteTech": "War of the Ring",
@@ -1020,7 +948,7 @@
     "replaces": "Longswordsman",
     "uniqueTo": "Angband",
     "movement": 2,
-    "strength": 24,
+    "strength": 27,
     "cost": 120,
     "requiredTech": "Steel-forging",
     "obsoleteTech": "War of the Ring",
@@ -1036,7 +964,7 @@
     "unitType": "Sword",
     "uniqueTo": "Angband",
     "movement": 3,
-    "strength": 50,
+    "strength": 56,
     "cost": 360,
     "requiredTech": "Dark Sorcery",
     "requiredResource": "Morgul-steel",
@@ -1053,7 +981,7 @@
     "replaces": "Longswordsman",
     "uniqueTo": "Isengard",
     "movement": 3,
-    "strength": 24,
+    "strength": 27,
     "cost": 115,
     "requiredTech": "Steel-forging",
     "obsoleteTech": "War of the Ring",
@@ -1068,8 +996,8 @@
     "unitType": "Siege",
     "uniqueTo": "Isengard",
     "movement": 2,
-    "strength": 20,
-    "rangedStrength": 34,
+    "strength": 22,
+    "rangedStrength": 38,
     "cost": 200,
     "requiredTech": "Black Powder",
     "requiredResource": "Niter",
@@ -1084,7 +1012,7 @@
     "replaces": "Pikeman",
     "uniqueTo": "Dol Guldur",
     "movement": 2,
-    "strength": 18,
+    "strength": 21,
     "cost": 90,
     "requiredTech": "Fealty & Law",
     "obsoleteTech": "Mithril-working",
@@ -1099,7 +1027,7 @@
     "unitType": "Mounted",
     "uniqueTo": "Dol Guldur",
     "movement": 5,
-    "strength": 40,
+    "strength": 44,
     "cost": 300,
     "requiredTech": "Dark Sorcery",
     "requiredResource": "Morgul-steel",
@@ -1115,7 +1043,7 @@
     "replaces": "Swordsman",
     "uniqueTo": "Angmar",
     "movement": 2,
-    "strength": 17,
+    "strength": 19,
     "cost": 75,
     "requiredTech": "Iron-forging",
     "obsoleteTech": "Steel-forging",
@@ -1130,8 +1058,8 @@
     "unitType": "Mounted",
     "replaces": "Horseman",
     "uniqueTo": "Gundabad",
-    "movement": 4,
-    "strength": 14,
+    "movement": 5,
+    "strength": 17,
     "cost": 70,
     "requiredTech": "Riding",
     "obsoleteTech": "Knighthood",
@@ -1147,7 +1075,7 @@
     "replaces": "Swordsman",
     "uniqueTo": "Shelob's Brood",
     "movement": 3,
-    "strength": 16,
+    "strength": 19,
     "cost": 75,
     "requiredTech": "Iron-forging",
     "obsoleteTech": "Steel-forging",
@@ -1166,15 +1094,15 @@
     "replaces": "Spearman",
     "uniqueTo": "The Southlands",
     "movement": 2,
-    "strength": 13,
+    "strength": 16,
     "cost": 55,
     "requiredTech": "Bronze-forging",
     "obsoleteTech": "Fealty & Law",
     "upgradesTo": "Pikeman",
     "uniques": [
       "[+50]% Strength <vs [Mounted] units>",
-      "[+20]% Strength <when fighting in [Hill] tiles>",
-      "No movement cost to pillage"
+      "[+25]% Strength <when fighting in [Hill] tiles>",
+      "Heals [20] damage if it kills a unit"
     ]
   },
   {
@@ -1183,7 +1111,7 @@
     "replaces": "Pikeman",
     "uniqueTo": "Haradrim",
     "movement": 2,
-    "strength": 19,
+    "strength": 22,
     "cost": 90,
     "requiredTech": "Fealty & Law",
     "obsoleteTech": "Mithril-working",
@@ -1198,7 +1126,7 @@
     "unitType": "Mounted",
     "uniqueTo": "Haradrim",
     "movement": 3,
-    "strength": 30,
+    "strength": 34,
     "cost": 250,
     "requiredTech": "Knighthood",
     "requiredResource": "Ivory",
@@ -1214,8 +1142,8 @@
     "replaces": "Frigate",
     "uniqueTo": "Corsairs of Umbar",
     "movement": 6,
-    "strength": 28,
-    "rangedStrength": 32,
+    "strength": 31,
+    "rangedStrength": 36,
     "cost": 185,
     "requiredTech": "Great Navigation",
     "requiredResource": "Iron",
@@ -1229,16 +1157,17 @@
     "unitType": "Mounted",
     "replaces": "Knight",
     "uniqueTo": "Easterlings of Rhun",
-    "movement": 4,
-    "strength": 24,
+    "movement": 5,
+    "strength": 28,
     "cost": 125,
     "requiredTech": "Knighthood",
     "obsoleteTech": "War of the Ring",
     "requiredResource": "Horses",
     "upgradesTo": "Heavy Lancer",
     "uniques": [
-      "[+25]% Strength <vs [Mounted] units>",
-      "[+15]% Strength <when fighting in [Open terrain] tiles>"
+      "[+33]% Strength <vs [Mounted] units>",
+      "[+25]% Strength <when attacking> <when fighting in [Open terrain] tiles>",
+      "[+1] Sight <in [Desert] tiles>"
     ]
   },
   {
@@ -1247,8 +1176,8 @@
     "replaces": "Chariot Archer",
     "uniqueTo": "Variags of Khand",
     "movement": 4,
-    "strength": 9,
-    "rangedStrength": 13,
+    "strength": 10,
+    "rangedStrength": 15,
     "cost": 56,
     "requiredTech": "Timber-working",
     "obsoleteTech": "Knighthood",
@@ -1265,14 +1194,14 @@
     "replaces": "Swordsman",
     "uniqueTo": "Dunland",
     "movement": 2,
-    "strength": 16,
+    "strength": 19,
     "cost": 70,
     "requiredTech": "Iron-forging",
     "obsoleteTech": "Steel-forging",
     "upgradesTo": "Longswordsman",
     "uniques": [
-      "[+25]% Strength <vs cities> <when attacking>",
-      "No movement cost to pillage"
+      "[+33]% Strength <vs cities> <when attacking>",
+      "[+20]% Strength <when fighting units from a Civilization with more Cities than you>"
     ]
   },
   {
@@ -1281,8 +1210,8 @@
     "replaces": "Archer",
     "uniqueTo": "Woses",
     "movement": 2,
-    "strength": 6,
-    "rangedStrength": 9,
+    "strength": 8,
+    "rangedStrength": 11,
     "cost": 40,
     "requiredTech": "Woodcraft",
     "obsoleteTech": "Engineering",
@@ -1308,6 +1237,7 @@
       "Bane of Shadow"
     ],
     "uniques": [
+      "Unbuildable",
       "Uncapturable",
       "Limited to [1] per Civilization",
       "Only available <if [Council of the Istari] is constructed>",
@@ -1326,6 +1256,7 @@
       "Woodsman"
     ],
     "uniques": [
+      "Unbuildable",
       "Uncapturable",
       "Limited to [1] per Civilization",
       "Only available <if [Council of the Istari] is constructed>",
@@ -1345,6 +1276,7 @@
       "Woodsman"
     ],
     "uniques": [
+      "Unbuildable",
       "Uncapturable",
       "Limited to [1] per Civilization",
       "Only available <if [Hall of Western Kings] is constructed>",
@@ -1362,6 +1294,7 @@
       "Hero"
     ],
     "uniques": [
+      "Unbuildable",
       "Uncapturable",
       "Limited to [1] per Civilization",
       "Only available <if [Hall of Western Kings] is constructed>",
@@ -1380,6 +1313,7 @@
       "Bane of Shadow"
     ],
     "uniques": [
+      "Unbuildable",
       "Uncapturable",
       "Limited to [1] per Civilization",
       "Only available <if [Court of the Eldar] is constructed>"
@@ -1398,6 +1332,7 @@
       "Woodsman"
     ],
     "uniques": [
+      "Unbuildable",
       "Uncapturable",
       "Limited to [1] per Civilization",
       "Only available <if [Court of the Eldar] is constructed>",
@@ -1415,6 +1350,7 @@
       "Hero"
     ],
     "uniques": [
+      "Unbuildable",
       "Uncapturable",
       "Limited to [1] per Civilization",
       "Only available <if [Hall of Durin's Heirs] is constructed>",
@@ -1434,6 +1370,7 @@
       "Terror of Darkness"
     ],
     "uniques": [
+      "Unbuildable",
       "Uncapturable",
       "Limited to [1] per Civilization",
       "Only available <if [Citadel of Dark Champions] is constructed>",
@@ -1452,6 +1389,7 @@
       "Terror of Darkness"
     ],
     "uniques": [
+      "Unbuildable",
       "Uncapturable",
       "Limited to [1] per Civilization",
       "Only available <if [Citadel of Dark Champions] is constructed>"
@@ -1469,6 +1407,7 @@
       "Terror of Darkness"
     ],
     "uniques": [
+      "Unbuildable",
       "Uncapturable",
       "Limited to [1] per Civilization",
       "Only available <if [Citadel of Dark Champions] is constructed>",
@@ -1486,6 +1425,7 @@
       "Hero"
     ],
     "uniques": [
+      "Unbuildable",
       "Uncapturable",
       "Limited to [1] per Civilization",
       "Only available <if [Wilderness Cairn] is constructed>",
@@ -1503,6 +1443,7 @@
       "Hero"
     ],
     "uniques": [
+      "Unbuildable",
       "Uncapturable",
       "Limited to [1] per Civilization",
       "Only available <if [Wilderness Cairn] is constructed>",
@@ -1521,6 +1462,7 @@
       "Terror of Darkness"
     ],
     "uniques": [
+      "Unbuildable",
       "Uncapturable",
       "Limited to [1] per Civilization",
       "Only available <if [Hall of Dark Captains] is constructed>",
@@ -1539,6 +1481,7 @@
       "Terror of Darkness"
     ],
     "uniques": [
+      "Unbuildable",
       "Uncapturable",
       "Limited to [1] per Civilization",
       "Only available <if [Hall of Dark Captains] is constructed>",
@@ -1557,6 +1500,7 @@
       "Bane of Shadow"
     ],
     "uniques": [
+      "Unbuildable",
       "Uncapturable",
       "Limited to [1] per Civilization",
       "Only available <if [Wilderness Cairn] is constructed>",
@@ -1574,12 +1518,176 @@
       "Hero"
     ],
     "uniques": [
+      "Unbuildable",
       "Uncapturable",
       "Limited to [1] per Civilization",
       "Only available <if [Council of the Istari] is constructed>",
       "Only available <if [Kindred of Hobbits] is constructed>",
       "All adjacent units heal [+10] HP when healing",
       "[+25]% Strength <when defending>"
+    ]
+  },
+  {
+    "name": "Flame of Udun",
+    "unitType": "Sword",
+    "movement": 3,
+    "strength": 52,
+    "cost": 400,
+    "promotions": [
+      "Aura of Dread"
+    ],
+    "uniques": [
+      "Unbuildable",
+      "Uncapturable",
+      "[-20]% Strength for enemy [Military] units in adjacent [All] tiles",
+      "Heals [30] damage if it kills a unit",
+      "[+33]% Strength <vs cities> <when attacking>"
+    ]
+  },
+  {
+    "name": "Oathbreaker Host",
+    "unitType": "Sword",
+    "movement": 3,
+    "strength": 26,
+    "cost": 180,
+    "promotions": [
+      "Mountain-strider",
+      "Aura of Dread"
+    ],
+    "uniques": [
+      "Unbuildable",
+      "Uncapturable",
+      "No damage penalty for wounded units"
+    ]
+  },
+  {
+    "name": "Great Wyrm of the Hoard",
+    "unitType": "Archery",
+    "movement": 1,
+    "strength": 65,
+    "rangedStrength": 55,
+    "range": 2,
+    "cost": 500,
+    "promotions": [
+      "Aura of Dread"
+    ],
+    "uniques": [
+      "Unbuildable",
+      "Uncapturable",
+      "Cannot move",
+      "Unit will heal every turn, even if it performs an action",
+      "[-20]% Strength for enemy [Military] units in adjacent [All] tiles"
+    ]
+  },
+  {
+    "name": "Lord of the Barrow-wights",
+    "unitType": "Archery",
+    "movement": 1,
+    "strength": 36,
+    "rangedStrength": 30,
+    "range": 2,
+    "cost": 300,
+    "promotions": [
+      "Aura of Dread"
+    ],
+    "uniques": [
+      "Unbuildable",
+      "Uncapturable",
+      "Cannot move",
+      "Unit will heal every turn, even if it performs an action"
+    ]
+  },
+  {
+    "name": "Goblin King of Gram",
+    "unitType": "Archery",
+    "movement": 1,
+    "strength": 34,
+    "rangedStrength": 28,
+    "range": 2,
+    "cost": 280,
+    "uniques": [
+      "Unbuildable",
+      "Uncapturable",
+      "Cannot move",
+      "Unit will heal every turn, even if it performs an action"
+    ]
+  },
+  {
+    "name": "Narya, Ring of Fire",
+    "unitType": "Civilian",
+    "movement": 2,
+    "cost": 650,
+    "requiredTech": "Forging of the Rings",
+    "uniques": [
+      "Spaceship part",
+      "Cannot be purchased",
+      "Limited to [1] per Civilization",
+      "Only available <if [Great Forge of the Rings] is constructed>"
+    ]
+  },
+  {
+    "name": "Nenya, Ring of Water",
+    "unitType": "Civilian",
+    "movement": 2,
+    "cost": 650,
+    "requiredTech": "Forging of the Rings",
+    "uniques": [
+      "Spaceship part",
+      "Cannot be purchased",
+      "Limited to [1] per Civilization",
+      "Only available <if [Great Forge of the Rings] is constructed>"
+    ]
+  },
+  {
+    "name": "Vilya, Ring of Air",
+    "unitType": "Civilian",
+    "movement": 2,
+    "cost": 650,
+    "requiredTech": "Forging of the Rings",
+    "uniques": [
+      "Spaceship part",
+      "Cannot be purchased",
+      "Limited to [1] per Civilization",
+      "Only available <if [Great Forge of the Rings] is constructed>"
+    ]
+  },
+  {
+    "name": "The Seven Rings",
+    "unitType": "Civilian",
+    "movement": 2,
+    "cost": 700,
+    "requiredTech": "Forging of the Rings",
+    "uniques": [
+      "Spaceship part",
+      "Cannot be purchased",
+      "Limited to [1] per Civilization",
+      "Only available <if [Great Forge of the Rings] is constructed>"
+    ]
+  },
+  {
+    "name": "The Nine Rings",
+    "unitType": "Civilian",
+    "movement": 2,
+    "cost": 700,
+    "requiredTech": "Forging of the Rings",
+    "uniques": [
+      "Spaceship part",
+      "Cannot be purchased",
+      "Limited to [1] per Civilization",
+      "Only available <if [Great Forge of the Rings] is constructed>"
+    ]
+  },
+  {
+    "name": "The One Ring",
+    "unitType": "Civilian",
+    "movement": 2,
+    "cost": 900,
+    "requiredTech": "Dominion of the One",
+    "uniques": [
+      "Spaceship part",
+      "Cannot be purchased",
+      "Limited to [1] per Civilization",
+      "Only available <if [Great Forge of the Rings] is constructed>"
     ]
   }
 ]

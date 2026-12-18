@@ -86,7 +86,9 @@
       {
         "text": "Founded by Isildur and Anárion after the Downfall of Númenor, Gondor is the chief bastion of Men in the West, guarding the crossings of the Anduin against Mordor."
       }
-    ]
+    ],
+    "personality": "Noble Warden",
+    "favoredReligion": "Light of the Valar"
   },
   {
     "name": "Lothlorien",
@@ -118,13 +120,14 @@
       42
     ],
     "uniqueName": "Light of the Golden Wood",
-    "uniqueText": "+1 Culture from Forest tiles, +20% Ranged Combat Strength in Forests, and +25% Great Person generation in all cities.",
+    "uniqueText": "+1 Culture from Forest tiles, +20% Ranged Combat Strength in Forests, and +25% Great Person generation in all cities. +1 Movement for all Land units.",
     "uniques": [
       "Gain a free [Banner of the Free Peoples] [in all cities] <hidden from users>",
       "Gain a free [Kindred of Elves] [in all cities] <hidden from users>",
       "[+1 Culture] from [Forest] tiles [in all cities]",
       "[+20]% Strength <for [Ranged] units> <when fighting in [Forest] tiles>",
-      "[+25]% Great Person generation [in all cities]"
+      "[+25]% Great Person generation [in all cities]",
+      "[+1] Movement <for [Land] units>"
     ],
     "cities": [
       "Caras Galadhon",
@@ -148,7 +151,9 @@
       {
         "text": "Protected by Nenya, the Ring of Adamant, Lothlórien is the fairest realm of the Elves remaining in Middle-earth, hidden amidst towering golden Mallorn trees."
       }
-    ]
+    ],
+    "personality": "Elven Sage",
+    "favoredReligion": "Starlight of Varda"
   },
   {
     "name": "Khazad-dum",
@@ -180,13 +185,14 @@
       245
     ],
     "uniqueName": "Lords of Mithril",
-    "uniqueText": "+1 Production from Hills, double Mithril quantity, and +20% Production when constructing Wonders in all cities.",
+    "uniqueText": "+1 Production from Hills, double Mithril quantity, and +20% Production when constructing Wonders in all cities. All Land units can traverse Mountains and Workers can construct Deep Mines on Mountains.",
     "uniques": [
       "Gain a free [Banner of the Free Peoples] [in all cities] <hidden from users>",
       "Gain a free [Kindred of Dwarves] [in all cities] <hidden from users>",
       "[+1 Production] from [Hill] tiles [in all cities]",
       "[+100]% [Mithril] resource production",
-      "[+20]% Production when constructing [All] wonders [in all cities]"
+      "[+20]% Production when constructing [All] wonders [in all cities]",
+      "[Land] units gain the [Mountain-strider] promotion"
     ],
     "cities": [
       "Halls of Khazad-dum",
@@ -210,7 +216,9 @@
       {
         "text": "The greatest and most ancient kingdom of the Dwarves, Khazad-dûm was famed across all Ages for its subterranean halls, master smiths, and the priceless vein of Mithril."
       }
-    ]
+    ],
+    "personality": "Dwarven Delver",
+    "favoredReligion": "Craft of Aule"
   },
   {
     "name": "Mordor",
@@ -246,6 +254,7 @@
     "uniques": [
       "Gain a free [Banner of the Shadow] [in all cities] <hidden from users>",
       "[+1 Food, +1 Production] from [Mordor Plains] tiles [in all cities]",
+      "Gain a free [Dark Throne of Sauron] [in capital] <hidden from users>",
       "[+25]% Production when constructing [Melee] units [in all cities]",
       "[-25]% unhappiness from the number of cities"
     ],
@@ -271,7 +280,9 @@
       {
         "text": "Ringed by the Mountains of Shadow and the Ash Mountains, Mordor is the dark fortress-realm of Sauron, where the One Ring was forged in the fires of Mount Doom."
       }
-    ]
+    ],
+    "personality": "Dark Overlord",
+    "favoredReligion": "Worship of the Great Eye"
   },
   {
     "name": "Numenor",
@@ -333,7 +344,9 @@
       {
         "text": "The greatest kingdom of Men in the Second Age, Númenor was gifted the island of Elenna by the Valar and commanded the mightiest fleets ever built."
       }
-    ]
+    ],
+    "personality": "Noble Warden",
+    "favoredReligion": "Light of the Valar"
   },
   {
     "name": "Arnor",
@@ -396,7 +409,9 @@
       {
         "text": "Founded by Elendil in Eriador, Arnor was the Northern Kingdom of the Dúnedain, whose Rangers kept watch over the wilds long after its cities fell."
       }
-    ]
+    ],
+    "personality": "Noble Warden",
+    "favoredReligion": "Light of the Valar"
   },
   {
     "name": "Rohan",
@@ -458,7 +473,9 @@
       {
         "text": "Granted the plains of Calenardhon for their timely aid to Gondor, the Rohirrim are famed as the finest cavalry in Middle-earth."
       }
-    ]
+    ],
+    "personality": "Noble Warden",
+    "favoredReligion": "Light of the Valar"
   },
   {
     "name": "Dale & Lake-town",
@@ -521,7 +538,9 @@
       {
         "text": "Rebuilt by Bard after the slaying of Smaug, the twin realms of Dale and Lake-town form the prosperous mercantile hub of northern Rhovanion."
       }
-    ]
+    ],
+    "personality": "Noble Warden",
+    "favoredReligion": "Light of the Valar"
   },
   {
     "name": "House of Beorn",
@@ -583,7 +602,9 @@
       {
         "text": "Led by Beorn and later his son Grimbeorn, the Beornings guarded the High Pass and the Ford of Carrock, keeping Orcs and Wargs out of the upper Anduin."
       }
-    ]
+    ],
+    "personality": "Noble Warden",
+    "favoredReligion": "Light of the Valar"
   },
   {
     "name": "The Shire",
@@ -615,11 +636,14 @@
       145
     ],
     "uniqueName": "Bounty of the Four Farthings",
-    "uniqueText": "+15% Growth in all cities, +1 Food and +1 Gold from Farms, and +20% Combat Strength when defending in Friendly Land.",
+    "uniqueText": "+15% Growth in all cities, -50% Food consumption by Specialists, -25% Unhappiness from Population, +1 Happiness from each Luxury resource, +1 Food and +1 Gold from Farms, and +20% Defense in Friendly Land.",
     "uniques": [
       "Gain a free [Banner of the Free Peoples] [in all cities] <hidden from users>",
       "Gain a free [Kindred of Hobbits] [in all cities] <hidden from users>",
       "[+15]% growth [in all cities]",
+      "[-50]% Food consumption by [Specialists] [in all cities]",
+      "[-25]% Unhappiness from [Population] [in all cities]",
+      "[1] Happiness from each type of luxury resource",
       "[+1 Food, +1 Gold] from [Farm] tiles [in all cities]",
       "[+20]% Strength <when defending> <when fighting in [Friendly Land] tiles>"
     ],
@@ -645,7 +669,9 @@
       {
         "text": "Tucked peacefully in the heart of Eriador, the Shire is the beloved homeland of the Hobbits, famed for its lush farms, cozy smials, and incomparable Pipe-weed."
       }
-    ]
+    ],
+    "personality": "Peaceful Hobbit",
+    "favoredReligion": "Light of the Valar"
   },
   {
     "name": "Noldor of Gondolin",
@@ -678,13 +704,14 @@
       168
     ],
     "uniqueName": "Craft of the Hidden City",
-    "uniqueText": "+10% Science in all cities, +25% Great Person generation, and +20% City Strength from defensive buildings.",
+    "uniqueText": "+10% Science in all cities, +25% Great Person generation, and +20% City Strength from defensive buildings. +1 Movement for all Land units.",
     "uniques": [
       "Gain a free [Banner of the Free Peoples] [in all cities] <hidden from users>",
       "Gain a free [Kindred of Elves] [in all cities] <hidden from users>",
       "[+10]% [Science] [in all cities]",
       "[+25]% Great Person generation [in all cities]",
-      "[+20]% City Strength from defensive buildings"
+      "[+20]% City Strength from defensive buildings",
+      "[+1] Movement <for [Land] units>"
     ],
     "cities": [
       "Caras Gondolin",
@@ -708,7 +735,9 @@
       {
         "text": "Built in secret by King Turgon in the Vale of Tumladen, Gondolin was the last and proudest hidden kingdom of the Noldor in the First Age."
       }
-    ]
+    ],
+    "personality": "Elven Sage",
+    "favoredReligion": "Starlight of Varda"
   },
   {
     "name": "Doriath",
@@ -740,13 +769,14 @@
       208
     ],
     "uniqueName": "Girdle of Melian",
-    "uniqueText": "Enemy Military units must spend 1 extra movement point inside your territory, +20% Combat Strength when defending in Friendly Land, and +1 Culture from Forest tiles.",
+    "uniqueText": "Enemy Military units must spend 1 extra movement point inside your territory, +20% Combat Strength when defending in Friendly Land, and +1 Culture from Forest tiles. +1 Movement for all Land units.",
     "uniques": [
       "Gain a free [Banner of the Free Peoples] [in all cities] <hidden from users>",
       "Gain a free [Kindred of Elves] [in all cities] <hidden from users>",
       "Enemy [Military] units must spend [1] extra movement points when inside your territory",
       "[+20]% Strength <when defending> <when fighting in [Friendly Land] tiles>",
-      "[+1 Culture] from [Forest] tiles [in all cities]"
+      "[+1 Culture] from [Forest] tiles [in all cities]",
+      "[+1] Movement <for [Land] units>"
     ],
     "cities": [
       "Menegroth",
@@ -770,7 +800,9 @@
       {
         "text": "Ruled by King Thingol and Queen Melian the Maia, Doriath was the great forest realm of the Sindar in Beleriand, protected for centuries by an enchanted border."
       }
-    ]
+    ],
+    "personality": "Elven Sage",
+    "favoredReligion": "Starlight of Varda"
   },
   {
     "name": "Lindon",
@@ -802,13 +834,14 @@
       118
     ],
     "uniqueName": "Haven of the White Ships",
-    "uniqueText": "+1 Culture from Water tiles in all cities, +15% Production when constructing Wonders, and +1 Movement for Embarked units.",
+    "uniqueText": "+1 Culture from Water tiles in all cities, +15% Production when constructing Wonders, and +1 Movement for Embarked units. +1 Movement for all Land units.",
     "uniques": [
       "Gain a free [Banner of the Free Peoples] [in all cities] <hidden from users>",
       "Gain a free [Kindred of Elves] [in all cities] <hidden from users>",
       "[+1 Culture] from [Water] tiles [in all cities]",
       "[+15]% Production when constructing [All] wonders [in all cities]",
-      "[+1] Movement <for [Embarked] units>"
+      "[+1] Movement <for [Embarked] units>",
+      "[+1] Movement <for [Land] units>"
     ],
     "cities": [
       "Mithlond",
@@ -832,7 +865,9 @@
       {
         "text": "The last remnant of Beleriand left above the sea, Lindon was ruled by Gil-galad and Círdan the Shipwright as the great coastal sanctuary of the Elves."
       }
-    ]
+    ],
+    "personality": "Elven Sage",
+    "favoredReligion": "Starlight of Varda"
   },
   {
     "name": "Eregion",
@@ -864,13 +899,14 @@
       92
     ],
     "uniqueName": "Gwaith-i-Mirdain",
-    "uniqueText": "+1 Production and +1 Science from Mines, +15% Production when constructing Wonders, and +25% Great Person generation.",
+    "uniqueText": "+1 Production and +1 Science from Mines, +15% Production when constructing Wonders, and +25% Great Person generation. +1 Movement for all Land units.",
     "uniques": [
       "Gain a free [Banner of the Free Peoples] [in all cities] <hidden from users>",
       "Gain a free [Kindred of Elves] [in all cities] <hidden from users>",
       "[+1 Production, +1 Science] from [Mine] tiles [in all cities]",
       "[+15]% Production when constructing [All] wonders [in all cities]",
-      "[+25]% Great Person generation [in all cities]"
+      "[+25]% Great Person generation [in all cities]",
+      "[+1] Movement <for [Land] units>"
     ],
     "cities": [
       "Ost-in-Edhil",
@@ -894,7 +930,9 @@
       {
         "text": "Settled by Noldor craftsmen drawn to the Mithril of nearby Khazad-dûm, Eregion was the realm where the Rings of Power were forged."
       }
-    ]
+    ],
+    "personality": "Elven Sage",
+    "favoredReligion": "Starlight of Varda"
   },
   {
     "name": "Rivendell",
@@ -927,13 +965,14 @@
       108
     ],
     "uniqueName": "Sanctuary of Imladris",
-    "uniqueText": "+2 Science from Mountain tiles in all cities, units adjacent to Rivendell cities heal +10 HP per turn, and +10% Growth in all cities.",
+    "uniqueText": "+2 Science from Mountain tiles in all cities, units adjacent to Rivendell cities heal +10 HP per turn, and +10% Growth in all cities. +1 Movement for all Land units.",
     "uniques": [
       "Gain a free [Banner of the Free Peoples] [in all cities] <hidden from users>",
       "Gain a free [Kindred of Elves] [in all cities] <hidden from users>",
       "[+2 Science] from [Mountain] tiles [in all cities]",
       "[Military] Units adjacent to this city heal [10] HP per turn when healing",
-      "[+10]% growth [in all cities]"
+      "[+10]% growth [in all cities]",
+      "[+1] Movement <for [Land] units>"
     ],
     "cities": [
       "Caras Imladris",
@@ -957,7 +996,9 @@
       {
         "text": "Founded by Elrond in the Second Age as a refuge from Sauron, Rivendell served as the chief seat of lore, healing, and the White Council."
       }
-    ]
+    ],
+    "personality": "Elven Sage",
+    "favoredReligion": "Starlight of Varda"
   },
   {
     "name": "Woodland Realm",
@@ -989,13 +1030,14 @@
       172
     ],
     "uniqueName": "Shadows of Greenwood",
-    "uniqueText": "Units move through friendly Forests as if they have roads, +20% Combat Strength when attacking in Forests, and +1 Gold and +1 Culture from Camps.",
+    "uniqueText": "Units move through friendly Forests as if they have roads, +20% Combat Strength when attacking in Forests, and +1 Gold and +1 Culture from Camps. +1 Movement for all Land units.",
     "uniques": [
       "Gain a free [Banner of the Free Peoples] [in all cities] <hidden from users>",
       "Gain a free [Kindred of Elves] [in all cities] <hidden from users>",
       "All units move through Forest and Jungle Tiles in friendly territory as if they have roads. These tiles can be used to establish City Connections upon researching the Wheel.",
       "[+20]% Strength <when attacking> <when fighting in [Forest] tiles>",
-      "[+1 Gold, +1 Culture] from [Camp] tiles [in all cities]"
+      "[+1 Gold, +1 Culture] from [Camp] tiles [in all cities]",
+      "[+1] Movement <for [Land] units>"
     ],
     "cities": [
       "Halls of Thranduil",
@@ -1019,7 +1061,9 @@
       {
         "text": "Ruled by Oropher and his son Thranduil, the Woodland Realm of northern Mirkwood was home to the fierce and elusive Silvan Elves."
       }
-    ]
+    ],
+    "personality": "Elven Sage",
+    "favoredReligion": "Starlight of Varda"
   },
   {
     "name": "Erebor",
@@ -1051,13 +1095,14 @@
       48
     ],
     "uniqueName": "Hoard of the Lonely Mountain",
-    "uniqueText": "+1 Gold from Mines in all cities, +25% Gold in Capital, and double Gold Ore quantity.",
+    "uniqueText": "+1 Gold from Mines in all cities, +25% Gold in Capital, and double Gold Ore quantity. All Land units can traverse Mountains and Workers can construct Deep Mines on Mountains.",
     "uniques": [
       "Gain a free [Banner of the Free Peoples] [in all cities] <hidden from users>",
       "Gain a free [Kindred of Dwarves] [in all cities] <hidden from users>",
       "[+1 Gold] from [Mine] tiles [in all cities]",
       "[+25]% [Gold] [in capital]",
-      "[+100]% [Gold Ore] resource production"
+      "[+100]% [Gold Ore] resource production",
+      "[Land] units gain the [Mountain-strider] promotion"
     ],
     "cities": [
       "Gate of Erebor",
@@ -1081,7 +1126,9 @@
       {
         "text": "Founded by Thráin I and reclaimed by Thorin Oakenshield, Erebor — the Lonely Mountain — was the wealthiest Dwarven realm of the Third Age."
       }
-    ]
+    ],
+    "personality": "Dwarven Delver",
+    "favoredReligion": "Craft of Aule"
   },
   {
     "name": "Iron Hills",
@@ -1113,13 +1160,14 @@
       178
     ],
     "uniqueName": "Foundries of Gror",
-    "uniqueText": "Double Iron quantity, +20% Production when constructing Melee units, and +25% Combat Strength for Melee units vs Mounted units.",
+    "uniqueText": "Double Iron quantity, +20% Production when constructing Melee units, and +25% Combat Strength for Melee units vs Mounted units. All Land units can traverse Mountains and Workers can construct Deep Mines on Mountains.",
     "uniques": [
       "Gain a free [Banner of the Free Peoples] [in all cities] <hidden from users>",
       "Gain a free [Kindred of Dwarves] [in all cities] <hidden from users>",
       "[+100]% [Iron] resource production",
       "[+20]% Production when constructing [Melee] units [in all cities]",
-      "[+25]% Strength <for [Melee] units> <vs [Mounted] units>"
+      "[+25]% Strength <for [Melee] units> <vs [Mounted] units>",
+      "[Land] units gain the [Mountain-strider] promotion"
     ],
     "cities": [
       "Baruk Gror",
@@ -1143,7 +1191,9 @@
       {
         "text": "Settled by Grór of Durin's Folk, the Iron Hills provided the iron-armored phalanxes that turned the tide at Azanulbizar and the Battle of Five Armies."
       }
-    ]
+    ],
+    "personality": "Dwarven Delver",
+    "favoredReligion": "Craft of Aule"
   },
   {
     "name": "Blue Mountains",
@@ -1175,13 +1225,14 @@
       232
     ],
     "uniqueName": "Guilds of Belegost & Nogrod",
-    "uniqueText": "+1 Production and +1 Gold from every Strategic resource, +15% Production when constructing Buildings, and double Copper quantity.",
+    "uniqueText": "+1 Production and +1 Gold from every Strategic resource, +15% Production when constructing Buildings, and double Copper quantity. All Land units can traverse Mountains and Workers can construct Deep Mines on Mountains.",
     "uniques": [
       "Gain a free [Banner of the Free Peoples] [in all cities] <hidden from users>",
       "Gain a free [Kindred of Dwarves] [in all cities] <hidden from users>",
       "[+1 Production, +1 Gold] from every [Strategic resource]",
       "[+15]% Production when constructing [All] buildings [in all cities]",
-      "[+100]% [Copper] resource production"
+      "[+100]% [Copper] resource production",
+      "[Land] units gain the [Mountain-strider] promotion"
     ],
     "cities": [
       "Belegost",
@@ -1205,7 +1256,9 @@
       {
         "text": "Home to the legendary First Age cities of Belegost and Nogrod, the Blue Mountains were famed for master smiths like Telchar and fierce dragon-fighting warriors."
       }
-    ]
+    ],
+    "personality": "Dwarven Delver",
+    "favoredReligion": "Craft of Aule"
   },
   {
     "name": "Red Mountains",
@@ -1238,13 +1291,14 @@
       152
     ],
     "uniqueName": "Lords of the Orocarni",
-    "uniqueText": "Units ignore terrain costs when moving into Hills, +1 Food and +1 Production from Tundra tiles, and +25% Production when constructing Settlers.",
+    "uniqueText": "Units ignore terrain costs when moving into Hills, +1 Food and +1 Production from Tundra tiles, and +25% Production when constructing Settlers. All Land units can traverse Mountains and Workers can construct Deep Mines on Mountains.",
     "uniques": [
       "Gain a free [Banner of the Independent] [in all cities] <hidden from users>",
       "Gain a free [Kindred of Dwarves] [in all cities] <hidden from users>",
       "Units ignore terrain costs when moving into any tile with Hills",
       "[+1 Food, +1 Production] from [Tundra] tiles [in all cities]",
-      "[+25]% Production when constructing [Settler] units [in all cities]"
+      "[+25]% Production when constructing [Settler] units [in all cities]",
+      "[Land] units gain the [Mountain-strider] promotion"
     ],
     "cities": [
       "Citadel of Orocarni",
@@ -1268,7 +1322,9 @@
       {
         "text": "The Orocarni, or Red Mountains, lie in the far east of Middle-earth and are home to the four eastern clans of Dwarves who seldom meddled in western wars."
       }
-    ]
+    ],
+    "personality": "Dwarven Delver",
+    "favoredReligion": "Craft of Aule"
   },
   {
     "name": "The Faithful",
@@ -1330,7 +1386,9 @@
       {
         "text": "The Elendili, or Faithful of Númenor, remained loyal to the Valar and the Elves during the dark reign of Ar-Pharazôn, establishing colonies such as Pelargir in Middle-earth."
       }
-    ]
+    ],
+    "personality": "Noble Warden",
+    "favoredReligion": "Light of the Valar"
   },
   {
     "name": "Angband",
@@ -1392,7 +1450,9 @@
       {
         "text": "The colossal subterranean fortress of Morgoth beneath the volcanic towers of Thangorodrim, home to Balrogs, Dragons, and the first armies of Orcs."
       }
-    ]
+    ],
+    "personality": "Dark Overlord",
+    "favoredReligion": "Cult of Morgoth"
   },
   {
     "name": "Isengard",
@@ -1454,7 +1514,9 @@
       {
         "text": "Centered on the impenetrable black tower of Orthanc, Isengard was transformed by Saruman into a smoking industrial war-machine producing Uruk-hai and blasting-fire."
       }
-    ]
+    ],
+    "personality": "Dark Overlord",
+    "favoredReligion": "Worship of the Great Eye"
   },
   {
     "name": "Dol Guldur",
@@ -1516,7 +1578,9 @@
       {
         "text": "Built atop Amon Lanc in southern Mirkwood, Dol Guldur served as Sauron's secret stronghold as the Necromancer and later the seat of Khamûl the Easterling."
       }
-    ]
+    ],
+    "personality": "Dark Overlord",
+    "favoredReligion": "Worship of the Great Eye"
   },
   {
     "name": "Angmar",
@@ -1577,7 +1641,9 @@
       {
         "text": "Founded by the Lord of the Nazgûl in the frozen northern marches, the Witch-realm of Angmar waged centuries of bitter war that shattered the kingdom of Arnor."
       }
-    ]
+    ],
+    "personality": "Dark Overlord",
+    "favoredReligion": "Worship of the Great Eye"
   },
   {
     "name": "Gundabad",
@@ -1638,7 +1704,9 @@
       {
         "text": "Originally an ancient Dwarven holy site, Mount Gundabad became the foremost fortress of the Orcs and Wargs of the northern Misty and Grey Mountains."
       }
-    ]
+    ],
+    "personality": "Dark Overlord",
+    "favoredReligion": "Worship of the Great Eye"
   },
   {
     "name": "Shelob's Brood",
@@ -1700,7 +1768,9 @@
       {
         "text": "Dwelling in Torech Ungol above the Pass of Cirith Ungol, Shelob and her monstrous brood of Great Spiders were the last terror descended from Ungoliant."
       }
-    ]
+    ],
+    "personality": "Dark Overlord",
+    "favoredReligion": "Worship of the Great Eye"
   },
   {
     "name": "The Southlands",
@@ -1762,7 +1832,9 @@
       {
         "text": "Once a green borderland watched by Elven garrisons, the Southlands were seized by Adar and his Uruk host before the eruption of Orodruin forged the realm of Mordor."
       }
-    ]
+    ],
+    "personality": "Dark Overlord",
+    "favoredReligion": "Worship of the Great Eye"
   },
   {
     "name": "Haradrim",
@@ -1824,7 +1896,9 @@
       {
         "text": "The proud desert kingdoms of Haradwaith marched to war beneath the banner of the Black Serpent, feared across Middle-earth for their towering Mûmakil."
       }
-    ]
+    ],
+    "personality": "Dark Overlord",
+    "favoredReligion": "Worship of the Great Eye"
   },
   {
     "name": "Corsairs of Umbar",
@@ -1856,13 +1930,13 @@
       36
     ],
     "uniqueName": "Scourge of the Coasts",
-    "uniqueText": "Earn 50% of damage dealt to Military units as Gold, +1 Movement for Naval units, and Military units pillage without spending movement.",
+    "uniqueText": "Earn 75% of damage dealt to Military units as Gold, +1 Movement for Naval units, and +20% Combat Strength for Naval units when attacking.",
     "uniques": [
       "Gain a free [Banner of the Independent] [in all cities] <hidden from users>",
       "Gain a free [Kindred of Men] [in all cities] <hidden from users>",
-      "Earn [50]% of the damage done to [Military] units as [Gold]",
+      "Earn [75]% of the damage done to [Military] units as [Gold]",
       "[+1] Movement <for [Water] units>",
-      "No movement cost to pillage <for [Military] units>"
+      "[+20]% Strength <for [Water] units> <when attacking>"
     ],
     "cities": [
       "Port of Umbar",
@@ -1886,7 +1960,9 @@
       {
         "text": "Originally a great Númenórean fortress, Umbar became the feared stronghold of the Black Númenóreans and Corsair fleets that raided Gondor's coasts for centuries."
       }
-    ]
+    ],
+    "personality": "Borderland Raider",
+    "favoredReligion": "Wild Spirits of Arda"
   },
   {
     "name": "Easterlings of Rhun",
@@ -1895,6 +1971,7 @@
       "Easterling"
     ],
     "startBias": [
+      "Desert",
       "Plains"
     ],
     "preferredVictoryType": "Dominion of Middle-earth",
@@ -1917,14 +1994,15 @@
       204,
       62
     ],
-    "uniqueName": "Wainriders of the Sea of Rhun",
-    "uniqueText": "+1 Gold and +1 Science from Trading Posts, +20% Combat Strength for Mounted units in Plains, and +15% Production when constructing Mounted units.",
+    "uniqueName": "Golden Hordes of Rhun",
+    "uniqueText": "+1 Sight for Military units on Desert tiles, +2 Gold and +1 Science from Trading Posts, +20% Strength for Mounted units in Open terrain, and +15% Strength for Melee units adjacent to friendly Military units.",
     "uniques": [
       "Gain a free [Banner of the Shadow] [in all cities] <hidden from users>",
       "Gain a free [Kindred of Men] [in all cities] <hidden from users>",
-      "[+1 Gold, +1 Science] from [Trading post] tiles [in all cities]",
-      "[+20]% Strength <for [Mounted] units> <when fighting in [Plains] tiles>",
-      "[+15]% Production when constructing [Mounted] units [in all cities]"
+      "[+1] Sight <for [Military] units> <in [Desert] tiles>",
+      "[+2 Gold, +1 Science] from [Trading post] tiles [in all cities]",
+      "[+20]% Strength <for [Mounted] units> <when fighting in [Open terrain] tiles>",
+      "[+15]% Strength <for [Melee] units> <when adjacent to a [Military] unit>"
     ],
     "cities": [
       "Kelepar of Rhun",
@@ -1948,7 +2026,9 @@
       {
         "text": "The disciplined nations of Rhûn — including the Wainriders and Balchoth — fielded gleaming bronze-and-gold armored cavalry and pikes from the shores of the Sea of Rhûn."
       }
-    ]
+    ],
+    "personality": "Dark Overlord",
+    "favoredReligion": "Worship of the Great Eye"
   },
   {
     "name": "Variags of Khand",
@@ -2011,7 +2091,9 @@
       {
         "text": "A fierce nomadic people dwelling south-east of Mordor, the Variags of Khand were renowned horse-archers and charioteers who fought in the War of the Ring."
       }
-    ]
+    ],
+    "personality": "Borderland Raider",
+    "favoredReligion": "Wild Spirits of Arda"
   },
   {
     "name": "Dunland",
@@ -2043,12 +2125,12 @@
       132
     ],
     "uniqueName": "Vengeance of the Hill-clans",
-    "uniqueText": "+20% Combat Strength against civilizations with more Cities than you, Military units pillage without spending movement, and +15% Strength for Melee units in Hills.",
+    "uniqueText": "+20% Combat Strength against civilizations with more Cities than you, earn 100% of killed Military units' Strength as Gold, and +15% Strength for Melee units in Hills.",
     "uniques": [
       "Gain a free [Banner of the Independent] [in all cities] <hidden from users>",
       "Gain a free [Kindred of Men] [in all cities] <hidden from users>",
       "[+20]% Strength <when fighting units from a Civilization with more Cities than you>",
-      "No movement cost to pillage <for [Military] units>",
+      "Earn [100]% of killed [Military] unit's [Strength] as [Gold]",
       "[+15]% Strength <for [Melee] units> <when fighting in [Hill] tiles>"
     ],
     "cities": [
@@ -2073,7 +2155,9 @@
       {
         "text": "Ancient hill-folk of Enedwaith and Dunland who fiercely resisted both Númenórean colonists and the Rohirrim, led to their greatest triumph during Wulf's siege of Edoras."
       }
-    ]
+    ],
+    "personality": "Borderland Raider",
+    "favoredReligion": "Wild Spirits of Arda"
   },
   {
     "name": "Woses",
@@ -2135,7 +2219,9 @@
       {
         "text": "The Drúedain, or Woses, were an ancient, secretive forest-dwelling people famed for their uncanny woodcraft, poisoned darts, and magical Watch-stones."
       }
-    ]
+    ],
+    "personality": "Borderland Raider",
+    "favoredReligion": "Wild Spirits of Arda"
   },
   {
     "name": "Bree",
@@ -2226,7 +2312,7 @@
   },
   {
     "name": "Tom Bombadil's House",
-    "cityStateType": "Cultured",
+    "cityStateType": "Hallowed Sanctuary",
     "declaringWar": "Tom Bombadil's House takes up arms to defend its independence!",
     "attacked": "You will regret striking Tom Bombadil's House!",
     "defeated": "Tom Bombadil's House has fallen.",
@@ -2289,7 +2375,7 @@
   },
   {
     "name": "Rhosgobel",
-    "cityStateType": "Religious",
+    "cityStateType": "Hallowed Sanctuary",
     "declaringWar": "Rhosgobel takes up arms to defend its independence!",
     "attacked": "You will regret striking Rhosgobel!",
     "defeated": "Rhosgobel has fallen.",
@@ -2331,7 +2417,7 @@
   },
   {
     "name": "Tol Morwen",
-    "cityStateType": "Cultured",
+    "cityStateType": "Hallowed Sanctuary",
     "declaringWar": "Tol Morwen takes up arms to defend its independence!",
     "attacked": "You will regret striking Tol Morwen!",
     "defeated": "Tol Morwen has fallen.",
@@ -2373,7 +2459,7 @@
   },
   {
     "name": "Avathar",
-    "cityStateType": "Religious",
+    "cityStateType": "Dark Stronghold",
     "declaringWar": "Avathar takes up arms to defend its independence!",
     "attacked": "You will regret striking Avathar!",
     "defeated": "Avathar has fallen.",
@@ -2516,6 +2602,80 @@
     "cities": [
       "Withywindle Woods",
       "Bonfire Glade"
+    ]
+  },
+  {
+    "name": "Desolation of Smaug",
+    "cityStateType": "Dragon's Hoard",
+    "declaringWar": "Fire and death roar from the Lonely Mountain — Smaug awakens!",
+    "attacked": "My armour is like tenfold shields, my teeth are swords, my claws spears!",
+    "defeated": "The Great Wyrm falls, and the cursed dragon-hoard is claimed!",
+    "outerColor": [
+      15,
+      10,
+      10
+    ],
+    "innerColor": [
+      255,
+      168,
+      28
+    ],
+    "uniques": [
+      "Gain a free [Dragon's Hoard Lair] [in capital] <hidden from users>",
+      "Free [Great Wyrm of the Hoard] appears <upon constructing [Palace]> <hidden from users>",
+      "Enemy [Military] units must spend [2] extra movement points when inside your territory"
+    ],
+    "cities": [
+      "Withered Lair",
+      "Scorched Dale"
+    ]
+  },
+  {
+    "name": "Tyrn Gorthad Barrows",
+    "cityStateType": "Dark Stronghold",
+    "declaringWar": "Cold fog rolls from the Barrow-downs!",
+    "attacked": "Cold be hand and heart and bone, and cold be sleep under stone!",
+    "defeated": "Sunlight scatters the mist of the ancient barrows.",
+    "outerColor": [
+      12,
+      16,
+      22
+    ],
+    "innerColor": [
+      148,
+      218,
+      228
+    ],
+    "uniques": [
+      "Free [Lord of the Barrow-wights] appears <upon constructing [Palace]> <hidden from users>"
+    ],
+    "cities": [
+      "Great Barrow",
+      "Standing Stones"
+    ]
+  },
+  {
+    "name": "Caverns of Mount Gram",
+    "cityStateType": "Dark Stronghold",
+    "declaringWar": "War-wolves and goblins pour down from Mount Gram!",
+    "attacked": "Golfimbul's raiders defend the crags!",
+    "defeated": "The goblin dens of Mount Gram are cleared.",
+    "outerColor": [
+      18,
+      14,
+      12
+    ],
+    "innerColor": [
+      188,
+      208,
+      72
+    ],
+    "uniques": [
+      "Free [Goblin King of Gram] appears <upon constructing [Palace]> <hidden from users>"
+    ],
+    "cities": [
+      "Crags of Gram",
+      "Golfimbul's Den"
     ]
   }
 ]

@@ -2,9 +2,20 @@
   {
     "name": "Dominion of Middle-earth",
     "victoryScreenHeader": "Capture all enemy Capitals to claim Dominion over Middle-earth!",
-    "milestones": ["Capture all capitals"],
+    "milestones": [
+      "Capture all capitals"
+    ],
     "victoryString": "From the shores of Belegaer to the distant wastes of Rhûn, every throne has bowed before your banner. The Dominion of Middle-earth is yours!",
     "defeatString": "Your realm has fallen into shadow and ruin. Songs of your people will linger only in distant memory."
+  },
+  {
+    "name": "Global Threat",
+    "victoryScreenHeader": "War of the Ring Mode! Shadow realms start with massive expansion boosts (-30% Science), while splintered Free Peoples unlock early Alliances. Claim 6 War Banners (by conquering cities or completing the Last Alliance) to triumph!",
+    "milestones": [
+      "Have at least [6] [War Banner]"
+    ],
+    "victoryString": "Against the overwhelming storm of the War of the Ring, your banners stand victorious over Middle-earth! Songs of this Age will echo forever!",
+    "defeatString": "The tide of the Global Threat has swept away your realm."
   },
   {
     "name": "Mastery of the Rings",
@@ -56,7 +67,9 @@
   {
     "name": "Time",
     "hiddenInVictoryScreen": true,
-    "milestones": ["Have highest score after max turns"],
+    "milestones": [
+      "Have highest score after max turns"
+    ],
     "victoryString": "The Fourth Age dawns, and your realm stands above all others in renown and power!",
     "defeatString": "The Age has ended, and another realm holds the highest renown."
   }

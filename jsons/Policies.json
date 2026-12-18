@@ -511,5 +511,114 @@
         ]
       }
     ]
+  },
+  {
+    "name": "Alliance of the Free",
+    "era": "Second Age",
+    "priorities": {
+      "Neutral": 8,
+      "Cultural": 8,
+      "Diplomatic": 10,
+      "Domination": 5,
+      "Scientific": 8
+    },
+    "uniques": [
+      "Only available <if [Banner of the Free Peoples] is constructed>",
+      "Only available <before adopting [Pact of the Shadow]>",
+      "When declaring friendship, both parties gain a [+15]% boost to great person generation",
+      "Resting point for Influence with City-States is increased by [15]"
+    ],
+    "policies": [
+      {
+        "name": "Beacons of Hope",
+        "uniques": [
+          "[+15]% Strength <for [Military] units> <when defending> <when fighting in [Friendly Land] tiles>"
+        ],
+        "row": 1,
+        "column": 2
+      },
+      {
+        "name": "Counsels of the Wise",
+        "uniques": [
+          "Science gained from research agreements [+25]%",
+          "[+2 Culture] [in all cities]"
+        ],
+        "row": 1,
+        "column": 4
+      },
+      {
+        "name": "Oath of Mutual Aid",
+        "uniques": [
+          "Militaristic City-States grant units [2] times as fast when you are at war with a common nation"
+        ],
+        "requires": [
+          "Beacons of Hope",
+          "Counsels of the Wise"
+        ],
+        "row": 2,
+        "column": 3
+      },
+      {
+        "name": "Alliance of the Free Complete",
+        "uniques": [
+          "[+10]% [Production] [in all cities]",
+          "Empire enters a [8]-turn Golden Age"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Pact of the Shadow",
+    "era": "Second Age",
+    "priorities": {
+      "Neutral": 8,
+      "Cultural": 3,
+      "Diplomatic": 2,
+      "Domination": 10,
+      "Scientific": 5
+    },
+    "uniques": [
+      "Only available <if [Banner of the Shadow] is constructed>",
+      "Only available <before adopting [Alliance of the Free]>",
+      "[-20]% maintenance costs <for [Military] units>",
+      "Units are [+50]% more effective at intimidating City-States"
+    ],
+    "policies": [
+      {
+        "name": "Legions of Iron",
+        "uniques": [
+          "[+15]% Production when constructing [Military] units [in all cities]"
+        ],
+        "row": 1,
+        "column": 2
+      },
+      {
+        "name": "Spoils of Conquest",
+        "uniques": [
+          "Gain [100] [Gold] <upon conquering a city>",
+          "[-25]% Unhappiness from [Population] [in all cities]"
+        ],
+        "row": 1,
+        "column": 4
+      },
+      {
+        "name": "Engines of Domination",
+        "uniques": [
+          "[+20]% Strength <for [Military] units> <vs cities> <when attacking>"
+        ],
+        "requires": [
+          "Legions of Iron",
+          "Spoils of Conquest"
+        ],
+        "row": 2,
+        "column": 3
+      },
+      {
+        "name": "Pact of the Shadow Complete",
+        "uniques": [
+          "[+15]% Strength <for [Military] units> <when attacking>"
+        ]
+      }
+    ]
   }
 ]
